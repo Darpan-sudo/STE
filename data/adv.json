@@ -1,0 +1,1585 @@
+[
+  {
+    "word": "absolutely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the latch is absolutely engaged.'"
+  },
+  {
+    "word": "ACCIDENTALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'That does not occur on purpose'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ACCURATELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Exactly'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AFT",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In the direction of the rear of an air or sea vehicle'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AGAIN",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'One more occurrence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ahead",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FORWARD (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you install the antenna, the alignment arrow must point ahead.'"
+  },
+  {
+    "word": "alternately",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'IN ONE (TN) … AND THEN THE OTHER'",
+    "ste_example": "|",
+    "non_ste_example": "'To make pin removal easier, manually turn the canopy alternately in the two directions.'"
+  },
+  {
+    "word": "alternatively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ALTERNATIVE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Alternatively, you can do test B.'"
+  },
+  {
+    "word": "ALWAYS",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'At all times'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "anticlockwise",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'COUNTERCLOCKWISE (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Turn the cap anticlockwise.'"
+  },
+  {
+    "word": "anytime",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'WHEN (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Anytime you use the emergency pump, record the time of operation.'"
+  },
+  {
+    "word": "APART",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'At a distance (not specified) from'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "APPROXIMATELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Almost correct or accurate'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "aurally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'LISTEN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check aurally to ensure fluid flow.'"
+  },
+  {
+    "word": "aurally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'HEAR (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The warning is given aurally in the cockpit.'"
+  },
+  {
+    "word": "AUTOMATICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'That operates without other input'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AXIALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Related to an axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BACK",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To an initial condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'back and forth'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'DIRECTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the sleeve back and forth in the piston.'"
+  },
+  {
+    "word": "backward",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'REARWARD (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the lever backward.'"
+  },
+  {
+    "word": "badly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'INCORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the sleeve is badly attached, adjust it.'"
+  },
+  {
+    "word": "badly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'UNSATISFACTORILY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Discard all seals which are badly bonded.'"
+  },
+  {
+    "word": "badly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'DECREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'A fuel leak can cause the engine to operate badly.'"
+  },
+  {
+    "word": "below",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FOLLOW (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Obey the safety precautions below:'"
+  },
+  {
+    "word": "below",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'THESE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Obey the safety precautions below:'"
+  },
+  {
+    "word": "BRIGHTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a bright manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "briskly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'QUICKLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Rub the surface briskly with a soft, dry cloth.'"
+  },
+  {
+    "word": "CAREFULLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a careful manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "cautiously",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CAREFULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Cautiously feel the heater with your hands to make sure that it operates.'"
+  },
+  {
+    "word": "CHEMICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Related to a chemical'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLEARLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a clear and not ambiguous manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLOCKWISE",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In the direction in which the hands of a clock turn, when seen from the front'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "completely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Allow the first layer of paint to dry completely before applying the second layer.'"
+  },
+  {
+    "word": "consecutively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ONE (TN) AFTER THE OTHER'",
+    "ste_example": "|",
+    "non_ste_example": "'These actions must be done consecutively.'"
+  },
+  {
+    "word": "consecutively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SEQUENCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do the work steps consecutively.'"
+  },
+  {
+    "word": "CONSTANTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Incessantly'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONTINUOUSLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a continuous manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CORRECTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a correct manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COUNTERCLOCK-WISE",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In the opposite direction to clockwise'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIAGONALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a diagonal direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "diametrically",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'OPPOSITE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the two diametrically opposed V-grooves are in line with the rails.'"
+  },
+  {
+    "word": "DIFFERENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a different manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIGITALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Given by digits'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIMLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Not bright'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIRECTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a direct procedure or by direct effect'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "distinctly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CLEARLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'You must adjust the volume until you hear the sound distinctly.'"
+  },
+  {
+    "word": "DOWN",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To a position below'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DOWNSTREAM",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In the direction of the flow'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "downward",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'DOWN (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the air outlet is positioned downward.'"
+  },
+  {
+    "word": "EASILY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Without difficulty'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "efficiently",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SATISFACTORILY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the unit operates efficiently.'"
+  },
+  {
+    "word": "ELECTRICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Related to or operated by electricity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ELECTROMAG-NETICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Related to electromagnetism'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ELECTRONICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Related to or operated by electronics'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "entirely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The system is entirely automatic.'"
+  },
+  {
+    "word": "EQUALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'The same dimension, quality, quantity, or number'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "evenly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'GRADUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Increase the temperature evenly.'"
+  },
+  {
+    "word": "evenly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'EQUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply the load evenly on the area.'"
+  },
+  {
+    "word": "eventually",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SOME TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'If the cable chafes, it will eventually break.'"
+  },
+  {
+    "word": "exactly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ACCURATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the repair sheet exactly on the damaged area.'"
+  },
+  {
+    "word": "exactly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Find the bolt hole that aligns exactly with one of the outer slots.'"
+  },
+  {
+    "word": "exactly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The seal must fit the groove exactly.'"
+  },
+  {
+    "word": "exceptionally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'UNUSUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the tire pressure is exceptionally high, open the valve.'"
+  },
+  {
+    "word": "excessively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'TOO MUCH'",
+    "ste_example": "|",
+    "non_ste_example": "'Be careful not to excessively rotate the inner races.'"
+  },
+  {
+    "word": "excessively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'If oil leaks excessively, reject the unit.'"
+  },
+  {
+    "word": "EXTERNALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Of, or on, the outer side'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "extremely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'VERY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'It is extremely important to observe the safety precautions.'"
+  },
+  {
+    "word": "fast",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'QUICKLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not let the cabin altitude change too fast.'"
+  },
+  {
+    "word": "firmly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'TIGHTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hold the cylinder firmly.'"
+  },
+  {
+    "word": "FIRST",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Before other persons or things'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FORWARD",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In the direction of the front'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FREELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'That can move easily'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FREQUENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'At frequent or short intervals'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FULLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'At or related to maximum travel, length, quantity, or detail'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "further",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'MORE (adv)'",
+    "ste_example": "null",
+    "non_ste_example": "'Cable tension can be further reduced if necessary by means of the turnbuckle.'"
+  },
+  {
+    "word": "generally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'USUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Memory modules are generally replaced during maintenance.'"
+  },
+  {
+    "word": "generously",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply sealant generously to the repair patch.'"
+  },
+  {
+    "word": "generously",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'THICK (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply grease generously.'"
+  },
+  {
+    "word": "gently",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CAREFULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Gently pull out the electrical wire from the rubber seal.'"
+  },
+  {
+    "word": "gently",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'LIGHTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Gently tap the top surface until the parts align.'"
+  },
+  {
+    "word": "GRADUALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Slowly and continuously'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "greatly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'VERY MUCH'",
+    "ste_example": "|",
+    "non_ste_example": "'This method can greatly increase the risk of injury.'"
+  },
+  {
+    "word": "HERE",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In this position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "HORIZONTALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a horizontal position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "HOW",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'By which manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "however",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'BUT (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The drying time is usually 24 hours. However, the procedure in this step will decrease the drying time to 12 hours.'"
+  },
+  {
+    "word": "HYDRAULICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'With hydraulic power'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "IMMEDIATELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Without a gap of time or space'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "improperly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'INCORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the hinge is improperly adjusted, the panel will not close.'"
+  },
+  {
+    "word": "IN",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To, or into a location or position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'IN PROGRESS'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Occurring'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "inadvertently",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ACCIDENTALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the tank is inadvertently overfilled, open the drain valve.'"
+  },
+  {
+    "word": "INBOARD",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In or to a position nearer to the longitudinal axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INCORRECTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In an incorrect manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INDEPENDENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Without a relation with'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INITIALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'At the start'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "instead",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ALTERNATIVE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use a spatula instead.'"
+  },
+  {
+    "word": "INTERMITTENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In an intermittent manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INTERNALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Of, or on, the inner side and inner space'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "inward",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'IN (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the door inward and rearward.'"
+  },
+  {
+    "word": "IRREGULARLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Not regularly'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "just",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'IMMEDIATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Keep the ring just above the jack collars.'"
+  },
+  {
+    "word": "LAST",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'After other persons or things'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "later",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'THEN (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this step first. At a later time, disconnect the cables.'"
+  },
+  {
+    "word": "later",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SUBSEQUENTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the tool is available later for the installation procedure.'"
+  },
+  {
+    "word": "later",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'WHEN (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do steps (3) to (5). Do step (6) later.'"
+  },
+  {
+    "word": "later",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AFTER (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The bar moves down later.'"
+  },
+  {
+    "word": "LATERALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a lateral direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "least",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'MINIMUM (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Repair the least damaged area first.'"
+  },
+  {
+    "word": "'least (at least)'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'MINIMUM (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The time between checks is at least two minutes.'"
+  },
+  {
+    "word": "'least (at least)'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'MINIMUM (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do steps 13 thru 16 at least three times.'"
+  },
+  {
+    "word": "LIGHTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a light manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LINEARLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a straight line'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'little (a little)'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'After you remove the nut, the rib can move down a little.'"
+  },
+  {
+    "word": "LOCALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Applicable to a given location or position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'long (no longer)'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'NOT… AT THIS TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure is no longer applicable.'"
+  },
+  {
+    "word": "'long (no longer)'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'UNTIL…NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'Adjust the potentiometer until the loudspeaker no longer hums.'"
+  },
+  {
+    "word": "LONGITUDINALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a longitudinal direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LOOSELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Not tightly'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MAGNETICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a magnetic manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MANUALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'With your hands'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MODERATELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a moderate manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MOMENTARILY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'For a short time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MORE",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To a larger degree'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MOST",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To the largest degree'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MUCH",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To a great degree or extent'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "nearly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ALMOST (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the pointer until nearly in the green band.'"
+  },
+  {
+    "word": "never",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'DO NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'Never allow the level in the tank to drop below half.'"
+  },
+  {
+    "word": "next",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'THEN (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hold the flange in its position. Next, install the bolt.'"
+  },
+  {
+    "word": "'NO'",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Function word that shows the negative answer to a question'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "normally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'USUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The switch is normally in the STANDBY position.'"
+  },
+  {
+    "word": "normally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the system does not operate normally, refer to the fault isolation procedure.'"
+  },
+  {
+    "word": "NOT",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Adverb of negation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "now",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AT THIS TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not tighten the nuts now.'"
+  },
+  {
+    "word": "OFF",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'1. Not in operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OFF",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'2. Not in contact'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "often",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FREQUENTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If a failure occurs often, do the system test.'"
+  },
+  {
+    "word": "ON",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'1. In operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ON",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'2. In contact'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "once",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ONE (TN) TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'Press the switch once.'"
+  },
+  {
+    "word": "otherwise",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'IF …NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the rods are adjusted correctly, otherwise adjust them as follows:'"
+  },
+  {
+    "word": "otherwise",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'DIFFERENTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Unless the instructions tell you otherwise, do repair scheme No. 4.'"
+  },
+  {
+    "word": "OUT",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'To a position away from the inside'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OUTBOARD",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In, or to, a position farther from the longitudinal axis of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OUTDOORS",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Not in a building'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "outside",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'OUTDOORS (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this procedure outside.'"
+  },
+  {
+    "word": "outwards",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'OUT (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the door outwards and forwards.'"
+  },
+  {
+    "word": "OVERBOARD",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Out of a vessel'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "particularly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'VERY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'This precaution is particularly important.'"
+  },
+  {
+    "word": "partly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'NOT FULLY'",
+    "ste_example": "|",
+    "non_ste_example": "'If the valve opens only partly, examine the positions of the end stops on the actuator.'"
+  },
+  {
+    "word": "PNEUMATICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'With pneumatic power'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "POSSIBLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'That can occur'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "precisely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'ACCURATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The angle of the camera must be adjusted precisely.'"
+  },
+  {
+    "word": "preferably",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'IF IT IS POSSIBLE'",
+    "ste_example": "|",
+    "non_ste_example": "'Preferably, apply this adhesive outdoors.'"
+  },
+  {
+    "word": "prematurely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'BEFORE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the valve opens prematurely, stop the test.'"
+  },
+  {
+    "word": "progressively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'GRADUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Torque the bolts progressively.'"
+  },
+  {
+    "word": "properly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Close the doors properly.'"
+  },
+  {
+    "word": "proportionally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'RELATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The cable tension changes proportionally with temperature.'"
+  },
+  {
+    "word": "quarterly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'INTERVAL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Send reports to the authorities quarterly.'"
+  },
+  {
+    "word": "QUICKLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a fast manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RADIALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Along a radius'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RANDOMLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Not regularly'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "rapidly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'QUICKLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Rapidly turn the handle clockwise.'"
+  },
+  {
+    "word": "REARWARD",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In the direction of the rear'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "repeatedly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AGAIN AND AGAIN'",
+    "ste_example": "|",
+    "non_ste_example": "'If voltage drops repeatedly, adjust the voltage regulator.'"
+  },
+  {
+    "word": "respectively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'RELATED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Engines 1 and 2 supply the left and right wings respectively with hot air.'"
+  },
+  {
+    "word": "SAFELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a safe manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SATISFACTORILY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a satisfactory manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "securely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the brackets are securely attached.'"
+  },
+  {
+    "word": "securely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SAFELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the ladder is securely attached.'"
+  },
+  {
+    "word": "securely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'TIGHT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the bolts are securely installed.'"
+  },
+  {
+    "word": "separately",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'INDEPENDENTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The system monitors the condition of the parts separately.'"
+  },
+  {
+    "word": "sharply",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'QUICKLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Sharply pull the cables to disengage them.'"
+  },
+  {
+    "word": "sharply",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SUDDENLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the control column forward sharply.'"
+  },
+  {
+    "word": "sideways",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SIDE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Push the unit out and then move it sideways.'"
+  },
+  {
+    "word": "simultaneously",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AT THE SAME TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'Do these two steps simultaneously.'"
+  },
+  {
+    "word": "slightly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the adapter slightly forward.'"
+  },
+  {
+    "word": "SLOWLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a slow manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SMOOTHLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a smooth manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "soon",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'TIME (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you stop the power supply, the temperature will decrease soon.'"
+  },
+  {
+    "word": "soon",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'If it is possible, give the time.'",
+    "ste_example": "|",
+    "non_ste_example": "'When you stop the power supply, the temperature will decrease soon.'"
+  },
+  {
+    "word": "sparingly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'QUANTITY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply grease sparingly.'"
+  },
+  {
+    "word": "SPECIALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a special manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "specifically",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SPECIALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'These materials are specifically designed for plastic surfaces.'"
+  },
+  {
+    "word": "steadily",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CONTINUOUSLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the temperature increases steadily, stop the engine.'"
+  },
+  {
+    "word": "still",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'STAY (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the “OVHT” light is still illuminated.'"
+  },
+  {
+    "word": "still",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CONTINUE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the rotor still turns.'"
+  },
+  {
+    "word": "strictly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Strictly obey the safety precautions.'"
+  },
+  {
+    "word": "STRUCTURALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Related to the structure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUBSEQUENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'After an unspecified time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUBSEQUENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'THEN (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Lift the cover and subsequently pull the handle.'"
+  },
+  {
+    "word": "SUDDENLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a sudden manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUFFICIENTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Not less (or more) than necessary'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "suitably",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'SUFFICIENTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'When the paint is suitably soft, remove it with a plastic spatula.'"
+  },
+  {
+    "word": "SYMMETRICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a symmetrical manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TEMPORARILY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a temporary manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THEN",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Immediately after in time or sequence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THERE",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In that position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "therefore",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'THUS (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'This torque shaft cannot move inboard. Therefore, before you remove it, remove the outboard torque shaft.'"
+  },
+  {
+    "word": "therefore",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AS A RESULT'",
+    "ste_example": "|",
+    "non_ste_example": "'This torque shaft cannot move inboard. Therefore, before you remove it, remove the outboard torque shaft.'"
+  },
+  {
+    "word": "thoroughly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Dry the surface thoroughly.'"
+  },
+  {
+    "word": "THROUGH",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Function word that shows movement into one end or side and out of the other'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THUS",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'For that reason'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THUS",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FOLLOW (v)'",
+    "ste_example": "|",
+    "CALCULATE THE THICKNESS OF THE SHIM AS FOLLOWS": "T=X-Y.",
+    "non_ste_example": "'The thickness of the shim is thus calculated: T=X-Y.'"
+  },
+  {
+    "word": "TIGHTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a tight manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TOGETHER",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In one group or position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TOGETHER",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AT THE SAME TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'Disassemble the bypass valve and the dump valve together.'"
+  },
+  {
+    "word": "TOO",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'More than is necessary or correct'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "twice",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'TWO (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this procedure twice.'"
+  },
+  {
+    "word": "UNSATISFAC-TORILY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In an unsatisfactory manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNUSUALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In an unusual manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "uppermost",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'UP (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the bolts with their heads uppermost.'"
+  },
+  {
+    "word": "UPSTREAM",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a direction opposite to the flow'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "upward",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'UP (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the lever upward.'"
+  },
+  {
+    "word": "urgently",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'IMMEDIATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Seek medical aid urgently.'"
+  },
+  {
+    "word": "USUALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'In a usual manner'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "VERTICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'At 90 degrees to the horizon'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "vigorously",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FORCE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not move the control wheel too vigorously.'"
+  },
+  {
+    "word": "VISUALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'With the eyes'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "well",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the bearing is well seated.'"
+  },
+  {
+    "word": "well",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'GOOD (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The work area must be well ventilated.'"
+  },
+  {
+    "word": "well",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'All laboratory equipment must be well cleaned.'"
+  },
+  {
+    "word": "wholly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'FULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The system is wholly automatic.'"
+  },
+  {
+    "word": "wrongly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'INCORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Damage can occur if hoses are wrongly installed.'"
+  },
+  {
+    "word": "YES",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'Function word that shows the positive answer to a question'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "yet",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "'AT THIS TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not remove the fixture cover yet.'"
+  }
+]

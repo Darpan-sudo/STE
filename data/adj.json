@@ -1,0 +1,4319 @@
+[
+  {
+    "word": "able",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CAN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you are able to start the engine, do the applicable tests.'"
+  },
+  {
+    "word": "abnormal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNUSUAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Listen for abnormal noises.'"
+  },
+  {
+    "word": "abnormal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you find an abnormal quantity of air from the vent mast, do a system test.'"
+  },
+  {
+    "word": "absent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MISSING (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If one or more blades are absent, make an entry in the engine logbook.'"
+  },
+  {
+    "word": "absent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NO (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If contamination is absent from the fuel sample, continue the procedure.'"
+  },
+  {
+    "word": "abundant",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean your skin with abundant clean water.'"
+  },
+  {
+    "word": "acceptable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PERMITTED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A value of 2 mm is acceptable.'"
+  },
+  {
+    "word": "acceptable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SATISFACTORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the cap if its condition is not acceptable.'"
+  },
+  {
+    "word": "acceptable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before installation, make sure that the unit is acceptable.'"
+  },
+  {
+    "word": "accessible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ACCESS (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Rotate the cover until the jacks marked by + and - are accessible.'"
+  },
+  {
+    "word": "ACCIDENTAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That does not occur on purpose'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ACCURATE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Exact'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "acrid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'On contact with hot surfaces, this material produces acrid fumes.'"
+  },
+  {
+    "word": "ACTIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'A system, function, or feature in a state of action'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "additional",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MORE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This chapter gives additional information about safety.'"
+  },
+  {
+    "word": "adequate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SUFFICIENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that containers have adequate capacity and diameter.'"
+  },
+  {
+    "word": "ADJACENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That which is near to an object, with no other object of the same type between the two'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "adjoining",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ADJACENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Align the brackets with the adjoining components.'"
+  },
+  {
+    "word": "ADJUSTABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That you can adjust'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "adverse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BAD (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'For parking in adverse weather conditions, refer to Chapter 6.'"
+  },
+  {
+    "word": "adverse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'give accurate and correct conditions.'",
+    "ste_example": "|",
+    "non_ste_example": "'This medication can cause adverse reactions.'"
+  },
+  {
+    "word": "advisable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RECOMMEND (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'According to the Design Authority, it is advisable to retorque the bolts at intervals of six months.'"
+  },
+  {
+    "word": "AFT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'At or nearer to the rear of an air or sea vehicle'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AIRBORNE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'In, or used in, flight'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ALL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Full quantity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "alternate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALTERNATIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'An alternate repair is available.'"
+  },
+  {
+    "word": "alternate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EACH SECOND'",
+    "ste_example": "|",
+    "non_ste_example": "'Alternate squares are red.'"
+  },
+  {
+    "word": "ALTERNATIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That gives a choice'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ANALOG",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of data given by pointers and dials'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ancillary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AUXILIARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The engine and all ancillary equipment use the same lubricant.'"
+  },
+  {
+    "word": "ancillary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SECONDARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an operational check of the ancillary controls.'"
+  },
+  {
+    "word": "ANGULAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has one or more angles'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "another",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ONE (TN) MORE'",
+    "ste_example": "|",
+    "non_ste_example": "'Install another washer between the nut and the surface.'"
+  },
+  {
+    "word": "another",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIFFERENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Refer to detail C on Fig. 4 for another way of attaching the cable.'"
+  },
+  {
+    "word": "another",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AGAIN (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before you try another engine start, make sure that the area is safe.'"
+  },
+  {
+    "word": "any",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Frequently, an alternative for this word is not necessary.'",
+    "ste_example": "|",
+    "non_ste_example": "'If you have any questions about this document, send an e-mail to the address that follows:'"
+  },
+  {
+    "word": "apparent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SEE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If discoloration is apparent, replace the part.'"
+  },
+  {
+    "word": "apparent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FIND (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If a crack is apparent, do the applicable repair procedure.'"
+  },
+  {
+    "word": "APPLICABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Correct or satisfactory for the task'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "appropriate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPLICABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Lock the washer with the appropriate tabs.'"
+  },
+  {
+    "word": "APPROVED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Permitted by an authority'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "APPROXIMATE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Almost correct or accurate'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the dump valve with the associated gasket.'"
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RELATED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the panels from the associated doors.'"
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ITS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the bolt and the associated washer.'"
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THEIR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the eight bolts and the associated washers.'"
+  },
+  {
+    "word": "audible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'HEAR (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the alarm is not audible, adjust the volume control.'"
+  },
+  {
+    "word": "audible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LISTEN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the lines for audible air leakage.'"
+  },
+  {
+    "word": "authentic",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ACCURATE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the adjustment of the stops is not correct, the results of the test will not be authentic.'"
+  },
+  {
+    "word": "authorized",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPROVED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Only authorized persons are permitted to stay in this area.'"
+  },
+  {
+    "word": "AUTOMATIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That operates without other input'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AUXILIARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'1. That operates in a secondary function'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AUXILIARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'2. That gives help'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AVAILABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Prepared or supplied for you to use'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "aware",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'KNOW (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'All personnel must be aware of the health risks.'"
+  },
+  {
+    "word": "aware",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TELL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'All personnel must be aware of the new rules.'"
+  },
+  {
+    "word": "AXIAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to an axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "back",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Disconnect the cable from the back side of the instrument.'"
+  },
+  {
+    "word": "BAD",
+    "part_of_speech": "'adj (WORSE, WORST)'",
+    "meaning_alternatives": "'Not satisfactory'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BAD",
+    "part_of_speech": "'adj (WORSE, WORST)'",
+    "meaning_alternatives": "'Not satisfactory'",
+    "ste_example": "|",
+    "non_ste_example": "'If the crack is bad, replace the part.'"
+  },
+  {
+    "word": "BARE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Without a surface layer or protection'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "bared",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BARE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Give temporary protection to areas of bared metal.'"
+  },
+  {
+    "word": "BASIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Approved minimum'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "big",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the bigger bolts.'"
+  },
+  {
+    "word": "BLOCKED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That prevents correct operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BLUNT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not sharp'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "blunted",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BLUNT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Inspect the static dischargers for bent and blunted pins.'"
+  },
+  {
+    "word": "both",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THE TWO (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Attach both ends of the hose.'"
+  },
+  {
+    "word": "BOTTOM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That is lowermost'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "capable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPROVED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Vital checks are to be carried out by a capable person.'"
+  },
+  {
+    "word": "capable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CAN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The power unit is capable of producing 28 V DC.'"
+  },
+  {
+    "word": "CAREFUL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'With precaution'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "certain",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SURE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you are not certain that the results are correct, do the test again.'"
+  },
+  {
+    "word": "certain",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SOME (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Certain functions are not available.'"
+  },
+  {
+    "word": "certain",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SPECIFIED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Certain functions are not available.'"
+  },
+  {
+    "word": "chafed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'WORN (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the tubing for chafed areas.'"
+  },
+  {
+    "word": "CHEMICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to a chemical'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CIRCULAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has the shape of a circle'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLEAN",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That does not include dirt or unwanted material'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'1. Without blockage or interference'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'2. Easy to understand and without ambiguity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TRANSPARENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the unit in a clear plastic bag.'"
+  },
+  {
+    "word": "CLOGGED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Blocked with unwanted material.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "close",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NEAR (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not use solvents in close contact with flames or sparks.'"
+  },
+  {
+    "word": "coincident",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SYNCHRONIZED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the movement of the two surfaces is coincident.'"
+  },
+  {
+    "word": "coincident",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALIGN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the two surfaces are coincident.'"
+  },
+  {
+    "word": "COLD",
+    "part_of_speech": "'adj (COLDER, COLDEST)'",
+    "meaning_alternatives": "'At low temperature'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "colored",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'COLOR (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The scale is divided into two colored areas.'"
+  },
+  {
+    "word": "combustible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FLAMMABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Keep combustible materials at a minimum distance of 50 feet from the work area.'"
+  },
+  {
+    "word": "COMPATIBLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can operate together satisfactorily or be used together safely'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COMPLETE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Successfully brought to an end'",
+    "ste_example": "COMPLETED",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COMPLETED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Successfully brought to an end'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "complicated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT EASY'",
+    "ste_example": "|",
+    "non_ste_example": "'This test procedure is complicated without the right equipment.'"
+  },
+  {
+    "word": "comprehensive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FULL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do a comprehensive inspection of the fairing.'"
+  },
+  {
+    "word": "compulsory",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MANDATORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before you install a new component, it is compulsory to replace the filter.'"
+  },
+  {
+    "word": "CONCENTRIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has a common center'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "concurrently",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AT THE SAME TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'These two procedures must be applied concurrently.'"
+  },
+  {
+    "word": "consecutive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ONE (TN) AFTER THE OTHER'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not do more than three consecutive starts.'"
+  },
+  {
+    "word": "considerable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean your skin with a considerable quantity of water.'"
+  },
+  {
+    "word": "considerable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'IMPORTANT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Contamination of cabin air can be a considerable problem.'"
+  },
+  {
+    "word": "considerable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hydraulic fluid can cause considerable eye injury.'"
+  },
+  {
+    "word": "consistent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AGREE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the indications are consistent with the position of the flaps.'"
+  },
+  {
+    "word": "CONSTANT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That continues to be the same, without change'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "contaminated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIRTY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Contaminated oil must be replaced.'"
+  },
+  {
+    "word": "contaminated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CONTAMINATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Filter the contaminated hydraulic fluid through a Class 5 filter.'"
+  },
+  {
+    "word": "CONTINUOUS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That continues'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "conventional",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'STANDARD (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Pull the vehicle to a safe location where more conventional procedures can be applied.'"
+  },
+  {
+    "word": "converse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OPPOSITE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The reset device operates in the converse direction.'"
+  },
+  {
+    "word": "COOL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Moderately cold'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CORRECT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That agrees with all that is necessary to the maximum'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "corresponding",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RELATED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The corresponding caution light shall go off after 30 seconds.'"
+  },
+  {
+    "word": "critical",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY IMPORTANT'",
+    "ste_example": "|",
+    "non_ste_example": "'The condition of the unit is critical to its performance.'"
+  },
+  {
+    "word": "critical",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CAREFUL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make a critical estimate of the damaged area.'"
+  },
+  {
+    "word": "DAMAGED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has or can be affected by damage'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "damp",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MOIST (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all dirt from the seat with a damp cloth.'"
+  },
+  {
+    "word": "deadly",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'KILL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'High voltages are deadly.'"
+  },
+  {
+    "word": "DEDICATED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That is used only for one purpose'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DEEP",
+    "part_of_speech": "'adj (DEEPER, DEEPEST)'",
+    "meaning_alternatives": "'That has a specified depth'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DEFECTIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Unserviceable for operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "deformed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DAMAGED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The cover on the gun camera is deformed.'"
+  },
+  {
+    "word": "deformed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DEFORMATION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the tubes are not deformed.'"
+  },
+  {
+    "word": "delicate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EASILY DAMAGED'",
+    "ste_example": "|",
+    "non_ste_example": "'Be careful with delicate parts.'"
+  },
+  {
+    "word": "desired",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NECESSARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Add the desired quantity of oil.'"
+  },
+  {
+    "word": "desired",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Tighten the turnbuckle until you have the desired tension in the cable.'"
+  },
+  {
+    "word": "detrimental",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hydraulic fluid is detrimental to health.'"
+  },
+  {
+    "word": "detrimental",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DAMAGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Light surface blooming, which can occur on items in storage, is not detrimental to the component.'"
+  },
+  {
+    "word": "DIFFERENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not the same'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "difficult",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT EASY'",
+    "ste_example": "|",
+    "non_ste_example": "'If the rigging pin is difficult to install, adjust the length of the rod.'"
+  },
+  {
+    "word": "difficult",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT EASILY'",
+    "ste_example": "|",
+    "non_ste_example": "'If the rigging pin is difficult to install, adjust the length of the rod.'"
+  },
+  {
+    "word": "DIGITAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to digits'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIM",
+    "part_of_speech": "'adj (DIMMER, DIMMEST)'",
+    "meaning_alternatives": "'Not bright'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIRTY",
+    "part_of_speech": "'adj (DIRTIER, DIRTIEST)'",
+    "meaning_alternatives": "'Not clean'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "distinct",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLEAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the sound is distinct.'"
+  },
+  {
+    "word": "DOWN",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'In a position below'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DOWNSTREAM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'In the direction of the flow'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DRY",
+    "part_of_speech": "'adj (DRIER, DRIEST)'",
+    "meaning_alternatives": "'Without liquid or moisture'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "dull",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIM (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The lamp comes on with a dull light.'"
+  },
+  {
+    "word": "dull",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MATT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The letters will be dull black on a white background.'"
+  },
+  {
+    "word": "EACH",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Every one of two or more objects or persons, seen together as a group but identified separately'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "early",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SHORT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the filters clog at an unusually early stage, send them to the laboratory for analysis of the contamination.'"
+  },
+  {
+    "word": "EASY",
+    "part_of_speech": "'adj (EASIER, EASIEST)'",
+    "meaning_alternatives": "'Without difficulty'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "either",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ONE (TN) OF THE TWO (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is mercury spillage in either compartment, clean the area immediately.'"
+  },
+  {
+    "word": "ELECTRIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Operated by electricity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ELECTRICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to electricity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ELECTROMAG-NETIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to electromagnetism'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ELECTRONIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to or operated by electronics'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EMPTY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Without contents'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "enclosed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLOSED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The work area must be well-ventilated if solvent is used in an enclosed space.'"
+  },
+  {
+    "word": "enough",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SUFFICIENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that there is enough pressure in the accumulator.'"
+  },
+  {
+    "word": "entire",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FULL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The antenna makes a scan of the entire range of frequencies.'"
+  },
+  {
+    "word": "entire",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the entire system to determine the cause of interference.'"
+  },
+  {
+    "word": "EQUAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'The same dimension, quality, quantity, or number'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "equipped",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'HAVE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Be careful when handling jet pipes or exhaust cones equipped with insulating blankets.'"
+  },
+  {
+    "word": "EQUIVALENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Has the same properties, functions, or values'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "erratic",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'IRREGULAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The compass is erratic.'"
+  },
+  {
+    "word": "even",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMOOTH (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A guide rod is attached to the metal bellows disc for an even movement of the bellows.'"
+  },
+  {
+    "word": "even",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SAME (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Braking must be even on the two brakes.'"
+  },
+  {
+    "word": "even",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FLAT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the surface is even.'"
+  },
+  {
+    "word": "even",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FLUSH (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the fastener heads are even with the skin.'"
+  },
+  {
+    "word": "even",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LEVEL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the mark on the bolt is even with the mark on the handle.'"
+  },
+  {
+    "word": "evident",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FIND (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If no damage is evident, continue the inspection.'"
+  },
+  {
+    "word": "exact",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ACCURATE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the indication is not exact, do the test again.'"
+  },
+  {
+    "word": "exact",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the indication is not exact, do the test again.'"
+  },
+  {
+    "word": "every",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Every safety pin must be removed before flight.'"
+  },
+  {
+    "word": "every",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EACH (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'It is necessary to set the BTRY switch to ON every time.'"
+  },
+  {
+    "word": "exceptional",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNUSUAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If exceptional force is needed to open the unit, examine the control linkage.'"
+  },
+  {
+    "word": "excess",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TOO MUCH'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not apply excess adhesive on the gasket.'"
+  },
+  {
+    "word": "excess",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not put excess weight on the trolley.'"
+  },
+  {
+    "word": "excess",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNWANTED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Wipe excess compound from the gasket.'"
+  },
+  {
+    "word": "excess",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT NECESSARY'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all the excess sealant.'"
+  },
+  {
+    "word": "excessive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TOO MUCH'",
+    "ste_example": "|",
+    "non_ste_example": "'Excessive force can damage the seal.'"
+  },
+  {
+    "word": "excessive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'If the pressure is excessive, stop the test.'"
+  },
+  {
+    "word": "exempt",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NO (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the oil is exempt from metal particles.'"
+  },
+  {
+    "word": "exempt",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT SHOW'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the seals are exempt from signs of deterioration.'"
+  },
+  {
+    "word": "exhaustive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'An exhaustive list of test conditions is given at paragraph 2.0.'"
+  },
+  {
+    "word": "exhaustive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FULL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The list is not exhaustive.'"
+  },
+  {
+    "word": "EXPIRED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'More than the permitted life'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EXPLOSIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can cause an explosion'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EXTERNAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of, or on, the outer side'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "extra",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MORE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This material provides extra protection.'"
+  },
+  {
+    "word": "extreme",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY HIGH (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not apply extreme loads.'"
+  },
+  {
+    "word": "extreme",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY BAD (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'In extreme weather conditions, keep these parts in a dry area.'"
+  },
+  {
+    "word": "extreme",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY COLD (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that you know the risks related to extreme cold temperatures.'"
+  },
+  {
+    "word": "extreme",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY HOT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that you know the risks related to extreme hot temperatures.'"
+  },
+  {
+    "word": "failed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DEFECTIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the failed pump.'"
+  },
+  {
+    "word": "failed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the failed valve.'"
+  },
+  {
+    "word": "false",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that there are no false indications on the instruments.'"
+  },
+  {
+    "word": "familiar",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'KNOW (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'All personnel must be thoroughly familiar with the safety precautions.'"
+  },
+  {
+    "word": "FAR",
+    "part_of_speech": "'adj (FARTHER, FARTHEST)'",
+    "meaning_alternatives": "'At or to a relatively large distance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FAST",
+    "part_of_speech": "'adj (FASTER, FASTEST)'",
+    "meaning_alternatives": "'At high speed'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "fatal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'KILL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'High voltage in the electronic system can be fatal.'"
+  },
+  {
+    "word": "faulty",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DEFECTIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'All faulty electronic components must be replaced.'"
+  },
+  {
+    "word": "faulty",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Faulty adjustment of the pressure regulator can be dangerous.'"
+  },
+  {
+    "word": "faulty",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the faulty control unit.'"
+  },
+  {
+    "word": "faulty",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSATISFACTORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Faulty operation of the system can cause damage.'"
+  },
+  {
+    "word": "feasible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'POSSIBLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If it is not feasible to use the automatic control, do the manual procedure.'"
+  },
+  {
+    "word": "feasible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CAN (CANNOT) (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If it is not feasible to remove the bolt, you must cut it.'"
+  },
+  {
+    "word": "few",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL NUMBER'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure is only for repairs that include very few rivets.'"
+  },
+  {
+    "word": "'few (a few)'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SOME (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Let the engine run for a few minutes.'"
+  },
+  {
+    "word": "'few (a few)'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'If this alternative is not sufficient, give the range, number, or quantity.'",
+    "ste_example": "|",
+    "non_ste_example": "'After a few seconds, the light comes on again.'"
+  },
+  {
+    "word": "FILTERED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has gone through a filter'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "final",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LAST (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The final action will open the valve.'"
+  },
+  {
+    "word": "fine",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Only particles finer than 5 microns can go through the filter.'"
+  },
+  {
+    "word": "FLAMMABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That burns easily'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLAT",
+    "part_of_speech": "'adj (FLATTER, FLATTEST)'",
+    "meaning_alternatives": "'That has a continuous surface in the same plane'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLEXIBLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can easily bend again and again'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLUSH",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of a surface that is level or continuous with another surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "following",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THESE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the following circuit breakers are closed.'"
+  },
+  {
+    "word": "following",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FOLLOW (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Obey the following precautions.'"
+  },
+  {
+    "word": "forbidden",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DO NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'It is forbidden to install more than two washers for each bolt.'"
+  },
+  {
+    "word": "forbidden",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT PERMITTED'",
+    "ste_example": "|",
+    "non_ste_example": "'Sharp objects are forbidden in this area.'"
+  },
+  {
+    "word": "foreign",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNWANTED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This cover will prevent dirt, particles, or other foreign material from entering the system.'"
+  },
+  {
+    "word": "foremost",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FRONT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The foremost half clamp is not removable.'"
+  },
+  {
+    "word": "FORWARD",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Nearer to the front'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "fouled",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIRTY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all fouled igniter plugs.'"
+  },
+  {
+    "word": "fouled",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLOGGED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all fouled filter elements.'"
+  },
+  {
+    "word": "fouled",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CATCH (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the levers are not fouled by the cables.'"
+  },
+  {
+    "word": "fragile",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EASILY DAMAGED'",
+    "ste_example": "|",
+    "non_ste_example": "'The water quantity transmitter is fragile.'"
+  },
+  {
+    "word": "FREE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can move easily'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FREQUENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That occurs or is found often at short intervals'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "fresh",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLEAN (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Flush the tubes with fresh water.'"
+  },
+  {
+    "word": "fresh",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NEW (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Recharge with fresh desiccant.'"
+  },
+  {
+    "word": "FRONT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Nearer to the person that looks or a reference point'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FULL",
+    "part_of_speech": "'adj (FULLER, FULLEST)'",
+    "meaning_alternatives": "'At or related to maximum travel, length, quantity, or detail'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "fundamental",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'IMPORTANT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Cleanliness of all parts is fundamental in this procedure.'"
+  },
+  {
+    "word": "further",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MORE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you do not get the correct dimension, add further gaskets.'"
+  },
+  {
+    "word": "garbled",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLEAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the radio signal is garbled, adjust the frequency.'"
+  },
+  {
+    "word": "garbled",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLEARLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the announcement is not garbled.'"
+  },
+  {
+    "word": "gaseous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'GAS (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The tool cylinder contains a gaseous mixture of 10% helium and 90% nitrogen.'"
+  },
+  {
+    "word": "GENERAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of, or related to something as a whole, not detailed'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "generous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A generous amount of compound will be necessary.'"
+  },
+  {
+    "word": "generous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THICK (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply a generous amount of grease.'"
+  },
+  {
+    "word": "gentle",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CAREFULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Rotate the potentiometer with a gentle movement.'"
+  },
+  {
+    "word": "gentle",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LIGHTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Give the surface a gentle tap.'"
+  },
+  {
+    "word": "genuine",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "GLOSSY",
+    "part_of_speech": "'adj (GLOSSIER, GLOSSIEST)'",
+    "meaning_alternatives": "'Smooth and shiny'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "gradual",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'GRADUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make a gradual adjustment to the temperature.'"
+  },
+  {
+    "word": "grave",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hydraulic fluid can cause grave skin problems.'"
+  },
+  {
+    "word": "great",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A great amount of fuel indicates incorrect setting of the float switch.'"
+  },
+  {
+    "word": "great",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'If the pressure is greater than 200 psi, close the valve.'"
+  },
+  {
+    "word": "great",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Take the greatest care when you release the pressure.'"
+  },
+  {
+    "word": "'hand-tight'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TIGHTEN … WITH YOUR HAND'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the filter case hand-tight.'"
+  },
+  {
+    "word": "HARD",
+    "part_of_speech": "'adj (HARDER, HARDEST)'",
+    "meaning_alternatives": "'Not easy to cut, not easy to go into or through'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "harmful",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Solvent fumes are harmful to your health.'"
+  },
+  {
+    "word": "harmful",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INJURY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'This adhesive compound is harmful to your skin.'"
+  },
+  {
+    "word": "hazardous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'All personnel who work with hazardous materials must obey the following safety instructions.'"
+  },
+  {
+    "word": "hazy",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'HAZE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the weather is hazy, do not do the test.'"
+  },
+  {
+    "word": "HEAVY",
+    "part_of_speech": "'adj (HEAVIER, HEAVIEST)'",
+    "meaning_alternatives": "'That has a large mass, weight, or force'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "helpful",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'HELP (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Record the lockwire positions. This will be helpful during the assembly procedure.'"
+  },
+  {
+    "word": "HORIZONTAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Parallel to the horizon or a baseline'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "HOT",
+    "part_of_speech": "'adj (HOTTER, HOTTEST)'",
+    "meaning_alternatives": "'At a high temperature'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "huge",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LARGE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'To remove the paint stripper, flush the surface with huge quantities of water.'"
+  },
+  {
+    "word": "HYDRAULIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to, or operated by, pressurized liquid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "identical",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SAME (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The procedure is identical for both VHF sets.'"
+  },
+  {
+    "word": "immediate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'IMMEDIATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the speedbrake for immediate retraction.'"
+  },
+  {
+    "word": "IMPORTANT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has a significant effect'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "impossible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT POSSIBLE'",
+    "ste_example": "|",
+    "non_ste_example": "'Thus, it is impossible to give a standard value.'"
+  },
+  {
+    "word": "impossible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CANNOT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'It is impossible to recharge containers while installed on aircraft.'"
+  },
+  {
+    "word": "improper",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Improper adjustment of the stop bolts on the rudder pedals can cause damage.'"
+  },
+  {
+    "word": "inactive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT ACTIVE'",
+    "ste_example": "|",
+    "non_ste_example": "'The autothrust system is engaged but inactive.'"
+  },
+  {
+    "word": "inadvertent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ACCIDENTAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Inadvertent operation of the system could cause fatal injuries.'"
+  },
+  {
+    "word": "INBOARD",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Nearer to the longitudinal axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "incompatible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT COMPATIBLE'",
+    "ste_example": "|",
+    "non_ste_example": "'This software is incompatible with other operating systems. This coolant is incompatible with aluminum alloys.'"
+  },
+  {
+    "word": "incomplete",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT FULL'",
+    "ste_example": "|",
+    "non_ste_example": "'If the actuator travel is incomplete, readjust the rods.'"
+  },
+  {
+    "word": "incomplete",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT COMPLETED'",
+    "ste_example": "|",
+    "non_ste_example": "'If the adjustment is incomplete, the values shown on the indicator will be incorrect.'"
+  },
+  {
+    "word": "incomplete",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the results are incomplete, do the test again.'"
+  },
+  {
+    "word": "INCORRECT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not correct'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "independent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INDEPENDENTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The operation of this unit is independent.'"
+  },
+  {
+    "word": "ineffective",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the pump is ineffective, replace it.'"
+  },
+  {
+    "word": "ineffective",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSATISFACTORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the operation of the pump is ineffective, replace it.'"
+  },
+  {
+    "word": "ineffective",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT OPERATE'",
+    "ste_example": "|",
+    "non_ste_example": "'If the pump is ineffective, replace it.'"
+  },
+  {
+    "word": "inflammable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FLAMMABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Solvent is highly inflammable.'"
+  },
+  {
+    "word": "INITIAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That is related to the start'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INNER",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Nearer to the center of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "inoperative",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OFF (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before you drain the fuel, make sure that the system is inoperative.'"
+  },
+  {
+    "word": "inoperative",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT OPERATE'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the demisting system is inoperative.'"
+  },
+  {
+    "word": "inside",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INNER (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the inside surface of the container.'"
+  },
+  {
+    "word": "insufficient",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT SUFFICIENT'",
+    "ste_example": "|",
+    "non_ste_example": "'If this step is insufficient to stop the leakage, replace the actuator.'"
+  },
+  {
+    "word": "intact",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT DAMAGED'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the windscreen is intact.'"
+  },
+  {
+    "word": "integral",
+    "part_of_speech": "adj"
+  },
+  {
+    "word": "integral",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PART (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The pin is integral with the pump.'"
+  },
+  {
+    "word": "INTERCHANGE-ABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That you can interchange'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "intermediate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MIDDLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the lever in intermediate position.'"
+  },
+  {
+    "word": "intermediate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BETWEEN (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'When the input lever is in an intermediate position, measure the piston extension.'"
+  },
+  {
+    "word": "INTERMITTENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That stops and starts again, not continuous'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INTERNAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of, or on, the inner side and inner space'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "inward",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INNER (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the inward diameter of the hole.'"
+  },
+  {
+    "word": "IRREGULAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not regular'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ITS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Belonging to a thing'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LAMINATED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Made of laminations'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LARGE",
+    "part_of_speech": "'adj (LARGER, LARGEST)'",
+    "meaning_alternatives": "'More than average in dimension, quantity, or capacity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LAST",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That comes at the end'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "later",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SUBSEQUENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A later repair will be for the new configuration.'"
+  },
+  {
+    "word": "LATERAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to or on the side'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LEFT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'On the west side when you look north'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'left-hand'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LEFT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Set the left-hand switch to ON.'"
+  },
+  {
+    "word": "legible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'READ (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make certain that the identification plates are legible.'"
+  },
+  {
+    "word": "LESS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of smaller dimension, value, quantity, volume, or number'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIGHT",
+    "part_of_speech": "'adj (LIGHTER, LIGHTEST)'",
+    "meaning_alternatives": "'That has a small mass, weight, or force'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIGHT",
+    "part_of_speech": "'adj (LIGHTER, LIGHTEST)'",
+    "meaning_alternatives": "'THIN (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply a light layer of sealant on the sealing surfaces of the container.'"
+  },
+  {
+    "word": "LIGHT",
+    "part_of_speech": "'adj (LIGHTER, LIGHTEST)'",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply a light quantity of lubricant on the moving parts.'"
+  },
+  {
+    "word": "limited",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'There is only a limited number of repairs that you can do.'"
+  },
+  {
+    "word": "LINEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'In a straight line'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIQUID",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has the properties of a liquid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "little",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The diameter of the tube is too little.'"
+  },
+  {
+    "word": "little",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SHORT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install a little length of new tube.'"
+  },
+  {
+    "word": "little",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT SUFFICIENT'",
+    "ste_example": "|",
+    "non_ste_example": "'If the pressure is too little, the test will stop.'"
+  },
+  {
+    "word": "'little (a little)'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL QUANTITY'",
+    "ste_example": "|",
+    "non_ste_example": "'Add a little disinfectant to the solution.'"
+  },
+  {
+    "word": "LIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That includes explosive material'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ENERGIZE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The system has live electrical power.'"
+  },
+  {
+    "word": "LOCAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Applicable to a given location or position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LONG",
+    "part_of_speech": "'adj (LONGER, LONGEST)'",
+    "meaning_alternatives": "'That has a specified or large length, or a specified or large duration'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LONGITUDINAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to the longitudinal axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LOOSE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'1. On, in, but not attached'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LOOSE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'2. Not tight'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LOOSE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TENSION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the cables are not loose.'"
+  },
+  {
+    "word": "lost",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DECREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the pressure is lost rapidly, the shear pins in the latch will break.'"
+  },
+  {
+    "word": "lost",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT FIND'",
+    "ste_example": "|",
+    "non_ste_example": "'The rubber bushings may be lost.'"
+  },
+  {
+    "word": "LOW",
+    "part_of_speech": "'adj (LOWER, LOWEST)'",
+    "meaning_alternatives": "'That is of small value'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "lowermost",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BOTTOM (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The lowermost mark on the board is red.'"
+  },
+  {
+    "word": "lukewarm",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'WARM (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Soak the area with lukewarm water.'"
+  },
+  {
+    "word": "MAGNETIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to the properties of a magnet'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "main",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PRIMARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The main cause of valve failure is contamination of the fluid.'"
+  },
+  {
+    "word": "major",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PRIMARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The major function of the power unit is to supply electrical power.'"
+  },
+  {
+    "word": "maladjusted",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECTLY ADJUSTED'",
+    "ste_example": "|",
+    "non_ste_example": "'If the warning light is on when the door is closed, the microswitch is maladjusted.'"
+  },
+  {
+    "word": "MANDATORY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That which you must do, use, or obey'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MANUAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Operated with the hands'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MANY",
+    "part_of_speech": "'adj (MORE, MOST)'",
+    "meaning_alternatives": "'Of a large number'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MATING",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Made to touch'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'MATT (or MATTE)'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not glossy'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MAXIMUM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to the largest dimension, quantity, number, or value'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "meteorological",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'WEATHER (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Carry out the test in good meteorological conditions.'"
+  },
+  {
+    "word": "mid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MIDDLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Place the throttle lever in mid position.'"
+  },
+  {
+    "word": "MIDDLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'At a point that is between two other points'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "mild",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'WEAK (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use a mild soap solution to clean the sidewall panel.'"
+  },
+  {
+    "word": "MINIMUM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to the smallest dimension, quantity, number, or value'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "minor",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Minor differences in temperature can be ignored.'"
+  },
+  {
+    "word": "miscellaneous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OTHER (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the tools and the related miscellaneous items.'"
+  },
+  {
+    "word": "miscellaneous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove miscellaneous equipment.'"
+  },
+  {
+    "word": "misrigged",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECTLY ADJUSTED'",
+    "ste_example": "|",
+    "non_ste_example": "'If the marks are not aligned, the linkage is misrigged.'"
+  },
+  {
+    "word": "MISSING",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That is not there'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MOBILE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That is made to move easily'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MODERATE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Between low and high values'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MOIST",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Moderately wet'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "momentary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MOMENTARILY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check for momentary increase in speed.'"
+  },
+  {
+    "word": "MORE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'A large quantity of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MOST",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'To the largest quantity of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MOVABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can move if necessary'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MUCH",
+    "part_of_speech": "'adj (MORE, MOST)'",
+    "meaning_alternatives": "'Of relatively large dimension, value, quantity, or volume'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NEAR",
+    "part_of_speech": "'adj (NEARER, NEAREST)'",
+    "meaning_alternatives": "'At or to a relatively short distance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NECESSARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That must be'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "neither",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TWO (TN) … NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'Neither unit must operate.'"
+  },
+  {
+    "word": "NEUTRAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'1. That has no effect'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NEUTRAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'2. That is not acid or alkaline'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NEW",
+    "part_of_speech": "'adj (NEWER, NEWEST)'",
+    "meaning_alternatives": "'Not used before'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NEXT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'The first occurrence that follows immediately after in time or sequence.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'NO'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not any'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "noisy",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOISE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If pump operation is noisy, check the pump filter for unwanted particles.'"
+  },
+  {
+    "word": "normal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'USUAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The ARMED position is the normal position of the switch.'"
+  },
+  {
+    "word": "normal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Normal operating pressure is 3000 psi.'"
+  },
+  {
+    "word": "obstructed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BLOCKED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the drain hole is obstructed, remove the unwanted material.'"
+  },
+  {
+    "word": "obstructed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLOGGED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the drain hole is obstructed, clean it.'"
+  },
+  {
+    "word": "OFF",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not in operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'oil-free'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OIL (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use an oil-free solution.'"
+  },
+  {
+    "word": "old",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REMAINING (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the old sealant.'"
+  },
+  {
+    "word": "old",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'USED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Drain the old oil into a container.'"
+  },
+  {
+    "word": "old",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EXPIRED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the material is not too old.'"
+  },
+  {
+    "word": "ON",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'In operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "operable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OPERATE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the valve is operable.'"
+  },
+  {
+    "word": "operable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MAKE SURE THAT YOU CAN OPERATE THE VALVE.'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the valve is operable.'"
+  },
+  {
+    "word": "operational",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the other microswitch is operational.'"
+  },
+  {
+    "word": "operational",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OPERATE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the ground-proximity warning system is operational.'"
+  },
+  {
+    "word": "operational",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'This word can be part of a technical noun.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OPPOSITE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'1. In the other direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OPPOSITE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'2. Across from'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OPTIONAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not mandatory'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "original",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INITIAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The slide returns to the original position.'"
+  },
+  {
+    "word": "OTHER",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not the same as that given before'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OUT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Away from, or not in, a location or position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OUTBOARD",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Farther from the longitudinal axis of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OUTER",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Located on the outside or farther from the center of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "outside",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EXTERNAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The outside temperature is indicated on the central display unit.'"
+  },
+  {
+    "word": "outside",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OUTER (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the outside surface with warm water.'"
+  },
+  {
+    "word": "overfull",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TOO FULL'",
+    "ste_example": "|",
+    "non_ste_example": "'If the tank is overfull, you cannot pressurize it correctly.'"
+  },
+  {
+    "word": "PARALLEL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Along lines that stay a constant distance apart at all points'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "particular",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ONLY APPLICABLE'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure is particular to type A parts.'"
+  },
+  {
+    "word": "particular",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'This step is of particular importance.'"
+  },
+  {
+    "word": "persistent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CONTINUOUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you hear persistent background noise, find the cause.'"
+  },
+  {
+    "word": "PNEUMATIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to, or operated by gas pressure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "POISONOUS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That contains poison'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "poor",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSATISFACTORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If system performance is poor, examine circuit A.'"
+  },
+  {
+    "word": "poor",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DEFECTIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Poor contacts can cause a failure of the unit.'"
+  },
+  {
+    "word": "poor",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNSERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the condition of the part is poor, replace it.'"
+  },
+  {
+    "word": "port",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LEFT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the wing tip brake from the port wing.'"
+  },
+  {
+    "word": "potential",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'POSSIBLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put barriers around all the potential danger areas.'"
+  },
+  {
+    "word": "POSSIBLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can occur'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "precautionary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PRECAUTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Take these precautionary measures.'"
+  },
+  {
+    "word": "precise",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ACCURATE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The gyro requires precise adjustment.'"
+  },
+  {
+    "word": "preferable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RECOMMEND (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'It is possible to mix approved engine oils of the same type, but. according to the Standard Practices Manual. it is always preferable to use the same type of engine oil.'"
+  },
+  {
+    "word": "premature",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BEFORE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the valve opening is premature, stop the test.'"
+  },
+  {
+    "word": "preventive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PREVENT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'This coating is a preventive measure for corrosion.'"
+  },
+  {
+    "word": "PREVIOUS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That goes before in an unspecified time or sequence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PREVIOUS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LAST (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do the previous inspection again.'"
+  },
+  {
+    "word": "principal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PRIMARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The principal function of the system is to supply electrical power to the control panel .'"
+  },
+  {
+    "word": "probable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VERY POSSIBLE'",
+    "ste_example": "|",
+    "non_ste_example": "'If you do not safety the door, damage to the structure due to strong winds is probable.'"
+  },
+  {
+    "word": "probable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RISK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you do not safety the door, damage to the structure due to strong winds is probable.'"
+  },
+  {
+    "word": "progressive",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'GRADUALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply progressive torque to the nut.'"
+  },
+  {
+    "word": "prolonged",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LONG (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Prolonged motor operation can cause damage.'"
+  },
+  {
+    "word": "proper",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the unit for proper operation.'"
+  },
+  {
+    "word": "proportional",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RELATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Movement of the center of gravity is proportional to the loads on the wings.'"
+  },
+  {
+    "word": "proportional",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PROPORTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Mix the correct quantity of pigment proportional to the quantity of solvent.'"
+  },
+  {
+    "word": "qualified",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPROVED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A qualified person must do the important checks.'"
+  },
+  {
+    "word": "questionable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT SURE'",
+    "ste_example": "|",
+    "non_ste_example": "'Reject the parts that are in a questionable condition.'"
+  },
+  {
+    "word": "quick",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'QUICKLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that there is no quick movement of the rod.'"
+  },
+  {
+    "word": "RADIAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Along a radius'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RADIOACTIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to radioactivity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RANDOM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not regular'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "rapid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FAST (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Chemical agents cause rapid deterioration of painted surfaces.'"
+  },
+  {
+    "word": "real",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AGREE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the gauge shows the real quantity of fuel that is in the tank.'"
+  },
+  {
+    "word": "REAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Away from the person who looks or from a reference point'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "rearmost",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REAR (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The rearmost half clamp is not removable.'"
+  },
+  {
+    "word": "referenced",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SHOW (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that this point is referenced on the graph.'"
+  },
+  {
+    "word": "RELATED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has a relation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "relevant",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RELATED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Withdraw the rod end from the relevant pivot.'"
+  },
+  {
+    "word": "relevant",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THEIR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the bolts in the relevant holes.'"
+  },
+  {
+    "word": "relevant",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ITS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the computer in the relevant rack.'"
+  },
+  {
+    "word": "REMAINING",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That continues to stay'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "removable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REMOVE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Find the removable part of the barrel.'"
+  },
+  {
+    "word": "repairable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REPAIR (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'This damage is repairable.'"
+  },
+  {
+    "word": "repeated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AGAIN AND AGAIN'",
+    "ste_example": "|",
+    "non_ste_example": "'If repeated signals are heard, check the AP ENGAGE button on the flight mode panel.'"
+  },
+  {
+    "word": "residual",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REMAINING (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all residual grease.'"
+  },
+  {
+    "word": "RESISTANT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That will help to prevent something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "respective",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RELATED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Attach the cables to their respective shackles.'"
+  },
+  {
+    "word": "respective",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the bolts in their respective positions.'"
+  },
+  {
+    "word": "retractable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RETRACT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The aircraft has a retractable landing gear.'"
+  },
+  {
+    "word": "reusable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'USE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The mixture is reusable.'"
+  },
+  {
+    "word": "reverse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'OPPOSITE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the control in the reverse direction.'"
+  },
+  {
+    "word": "reverse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'This word is part of a technical noun when it refers to rearward thrust.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RIGHT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'On the east side when you look north'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'right-hand'",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RIGHT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The fuel connector is in the right-hand wing.'"
+  },
+  {
+    "word": "RIGID",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That cannot easily bend or change shape'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ripped",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DAMAGED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the seat cover is ripped, replace it.'"
+  },
+  {
+    "word": "rotary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TURN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use a rotary movement to align the gears.'"
+  },
+  {
+    "word": "rotational",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TURN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use a rotational movement to align the gears.'"
+  },
+  {
+    "word": "ROUGH",
+    "part_of_speech": "'adj (ROUGHER, ROUGHEST)'",
+    "meaning_alternatives": "'Not smooth'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "round",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CIRCULAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Repair the damage with a round patch.'"
+  },
+  {
+    "word": "ROUNDED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not angular'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "routine",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'USUAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If such failures become routine, replace the unit.'"
+  },
+  {
+    "word": "running",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FLUSH (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the pipes with running water.'"
+  },
+  {
+    "word": "SAFE",
+    "part_of_speech": "'adj (SAFER, SAFEST)'",
+    "meaning_alternatives": "'Not dangerous, disarmed'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SAME",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Agrees in all details'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SATISFACTORY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Agrees with all that is necessary'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "scored",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SCORE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the bearing race is scored, replace it.'"
+  },
+  {
+    "word": "scratched",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SCRATCH (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Repair the scratched surfaces.'"
+  },
+  {
+    "word": "SECONDARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Second in importance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "secure",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TIGHT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the bolts are secure.'"
+  },
+  {
+    "word": "secure",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SAFE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the platform is secure before you lift it.'"
+  },
+  {
+    "word": "secure",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the brackets for secure attachment.'"
+  },
+  {
+    "word": "seized",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CATCH (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the control cable is seized in the pulley, release the cable tension.'"
+  },
+  {
+    "word": "seized",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MOVE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the bolts are seized, apply some penetrating oil.'"
+  },
+  {
+    "word": "seized",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TURN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the flap control motor is seized, use the alternate mode.'"
+  },
+  {
+    "word": "SEMICIRCULAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has the shape of half a circle'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SENSITIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That can sense small changes'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "separable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DISASSEMBLE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'This unit is separable into two parts.'"
+  },
+  {
+    "word": "separable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DISCONNECT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'These line fittings are separable.'"
+  },
+  {
+    "word": "separate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ISOLATED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'All hydraulic systems are completely separate.'"
+  },
+  {
+    "word": "separate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIFFERENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the remaining parts in a separate container.'"
+  },
+  {
+    "word": "separate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT CONNECTED'",
+    "ste_example": "|",
+    "non_ste_example": "'These two tracks are separate from the other two.'"
+  },
+  {
+    "word": "separate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT ATTACHED'",
+    "ste_example": "|",
+    "non_ste_example": "'The cap is separate from the coupling.'"
+  },
+  {
+    "word": "serious",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'IMPORTANT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Virus contamination is a serious problem.'"
+  },
+  {
+    "word": "serious",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hydraulic fluid can cause serious eye injury.'"
+  },
+  {
+    "word": "serrated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SERRATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use gloves when handling parts with serrated edges.'"
+  },
+  {
+    "word": "SERVICEABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Correct or satisfactory'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "several",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SOME (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Several functions are not available.'"
+  },
+  {
+    "word": "several",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'If this alternative is not sufficient, give the range, quantity, number, or minimum value.'",
+    "ste_example": "|",
+    "non_ste_example": "'Soak the filler caps in distilled water for several hours.'"
+  },
+  {
+    "word": "severe",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This antiseptic can cause severe skin problems.'"
+  },
+  {
+    "word": "SHARP",
+    "part_of_speech": "'adj (SHARPER, SHARPEST)'",
+    "meaning_alternatives": "'That can cut or make a hole'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SHORT",
+    "part_of_speech": "'adj (SHORTER, SHORTEST)'",
+    "meaning_alternatives": "'That has small length or duration'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SHORT",
+    "part_of_speech": "'adj (SHORTER, SHORTEST)'",
+    "meaning_alternatives": "'That has small length or duration'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "significant",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'IMPORTANT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure is significant for the correct operation of the unit.'"
+  },
+  {
+    "word": "similar",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EQUIVALENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use the specified material or a similar one.'"
+  },
+  {
+    "word": "similar",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALMOST THE SAME'",
+    "ste_example": "|",
+    "non_ste_example": "'The two items are similar in shape.'"
+  },
+  {
+    "word": "simultaneous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AT THE SAME TIME'",
+    "ste_example": "|",
+    "non_ste_example": "'Simultaneous removal of the filter element and the filter housing is obligatory.'"
+  },
+  {
+    "word": "situated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INSTALL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The trim control knob is situated on the control pedestal.'"
+  },
+  {
+    "word": "situated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The trim control knob is situated on the control pedestal.'"
+  },
+  {
+    "word": "slack",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TENSION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check for slack control cables.'"
+  },
+  {
+    "word": "slight",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SMALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If slight leakage is found, torque the connection to 4.0 Nm. Then repeat the test.'"
+  },
+  {
+    "word": "slight",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'LIGHT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply a slight force to compress the spring.'"
+  },
+  {
+    "word": "SLOW",
+    "part_of_speech": "'adj (SLOWER, SLOWEST)'",
+    "meaning_alternatives": "'At low speed'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "sluggish",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SLOW (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the movement of the needle is sluggish, replace the sensor.'"
+  },
+  {
+    "word": "SMALL",
+    "part_of_speech": "'adj (SMALLER, SMALLEST)'",
+    "meaning_alternatives": "'Less than average in dimension, quantity, quality, or capacity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SMOOTH",
+    "part_of_speech": "'adj (SMOOTHER, SMOOTHEST)'",
+    "meaning_alternatives": "'1. That has a continuous uniform surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SMOOTH",
+    "part_of_speech": "'adj (SMOOTHER, SMOOTHEST)'",
+    "meaning_alternatives": "'2. That has a constant rate of movement'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "soapy",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SOAP (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the surface using soapy water.'"
+  },
+  {
+    "word": "SOFT",
+    "part_of_speech": "'adj (SOFTER, SOFTEST)'",
+    "meaning_alternatives": "'Flexible, not hard'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "soiled",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIRTY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Scrap the soiled rags.'"
+  },
+  {
+    "word": "SOLID",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has the properties of a solid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOME",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to a quantity not specified'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "spanwise",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SPAN (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check for signs of spanwise movement.'"
+  },
+  {
+    "word": "SPECIAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'For a specified function'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "specific",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPROVED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use specific tools to preclude the possibility of damage.'"
+  },
+  {
+    "word": "specific",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SPECIFIED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'These areas have specific damage limits.'"
+  },
+  {
+    "word": "SPECIFIED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Given in, identified in, or related to a specification, regulation, or procedure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SPHERICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has the shape of a sphere'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "splined",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SPLINE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'The drive shaft is splined.'"
+  },
+  {
+    "word": "split",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DAMAGED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Split covers must be replaced.'"
+  },
+  {
+    "word": "spurious",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNWANTED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'In the event of spurious indications, do a test'"
+  },
+  {
+    "word": "STABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That does not change or move'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "stained",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIRTY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the carpet is stained, clean it with Material No. 8.'"
+  },
+  {
+    "word": "stained",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'STAIN (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the cover is stained by hydraulic fluid, check line couplings.'"
+  },
+  {
+    "word": "STANDARD",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to equipment and procedures that are normally used'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "starboard",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'RIGHT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'On the starboard wing, move the ailerons up.'"
+  },
+  {
+    "word": "stationary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'STABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'When the pressure is stationary, close the valve.'"
+  },
+  {
+    "word": "stationary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'STOP (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'When the fan is stationary, measure the temperature.'"
+  },
+  {
+    "word": "steady",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'STABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the system pressure is steady.'"
+  },
+  {
+    "word": "sticky",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TACKY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the patch on the surface when the cement is sticky.'"
+  },
+  {
+    "word": "stiff",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MOVE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the piston is stiff, check the dimensions of the piston and sleeve.'"
+  },
+  {
+    "word": "STRAIGHT",
+    "part_of_speech": "'adj (STRAIGHTER, STRAIGHTEST)'",
+    "meaning_alternatives": "'Without curves or bends'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "striped",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'STRIPE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The flag is striped red and white.'"
+  },
+  {
+    "word": "STRONG",
+    "part_of_speech": "'adj (STRONGER, STRONGEST)'",
+    "meaning_alternatives": "'With much strength, power, or concentration'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "STRUCTURAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to the structure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUBSEQUENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Following in an unspecified time or sequence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUBSEQUENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NEXT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do the immediately subsequent inspection.'"
+  },
+  {
+    "word": "substitute",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EQUIVALENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A substitute material may be used if the specified one is not available.'"
+  },
+  {
+    "word": "substitute",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALTERNATIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If this special tool is not available, use a substitute method.'"
+  },
+  {
+    "word": "successful",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the test is not successful, replace the unit.'"
+  },
+  {
+    "word": "successful",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SATISFACTORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the test is not successful, replace the unit.'"
+  },
+  {
+    "word": "SUCH",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Of the same group'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUDDEN",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That occurs in a short time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUFFICIENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not less (or more) than necessary'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "suitable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPLICABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put a suitable screwdriver in the slot.'"
+  },
+  {
+    "word": "suitable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put suitable plugs on the disconnected lines.'"
+  },
+  {
+    "word": "SURE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Certain'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "surplus",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNWANTED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Wipe off surplus grease.'"
+  },
+  {
+    "word": "surrounding",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ADJACENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the mounting and the surrounding area.'"
+  },
+  {
+    "word": "surrounding",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AROUND (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all sealant surrounding the hole.'"
+  },
+  {
+    "word": "suspect",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THINK (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the suspect valve.'"
+  },
+  {
+    "word": "SYMMETRICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has or is with symmetry'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SYNCHRONIZED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'1. That operates at the same time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SYNCHRONIZED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'2. That agrees with'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TACKY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Sticky when you touch it'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "taut",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TENSION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the cables are taut.'"
+  },
+  {
+    "word": "TELESCOPIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to items that retract into each other'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TEMPORARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'For a short time only, not permanent'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TERTIARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Third in importance'",
+    "ste_example": "|",
+    "THERE ARE THREE CLASSES OF STRUCTURE": "PRIMARY, SECONDARY, AND TERTIARY.",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THEIR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Belonging to persons or things'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THESE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Refers to specified persons or things'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THICK",
+    "part_of_speech": "'adj (THICKER, THICKEST)'",
+    "meaning_alternatives": "'That has a specified or large thickness'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THIN",
+    "part_of_speech": "'adj (THINNER, THINNEST)'",
+    "meaning_alternatives": "'That has a small thickness'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THIS",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Refers to a specified person or thing'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "thorough",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FULL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do a thorough check of the control system.'"
+  },
+  {
+    "word": "threaded",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THREAD (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the threaded end of the rod in the fitting.'"
+  },
+  {
+    "word": "TIGHT",
+    "part_of_speech": "'adj (TIGHTER, TIGHTEST)'",
+    "meaning_alternatives": "'Not free'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TIGHT",
+    "part_of_speech": "'adj (TIGHTER, TIGHTEST)'",
+    "meaning_alternatives": "'SEAL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the fuel tank is tight.'"
+  },
+  {
+    "word": "TIGHT",
+    "part_of_speech": "'adj (TIGHTER, TIGHTEST)'",
+    "meaning_alternatives": "'TENSION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the lockwire is tight.'"
+  },
+  {
+    "word": "TOP",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That is uppermost'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TOTAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'All of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "toxic",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'POISONOUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This compound is toxic.'"
+  },
+  {
+    "word": "trained",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPROVED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Only trained personnel can operate the brakes.'"
+  },
+  {
+    "word": "TRANSPARENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Easy to see through'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "trapped",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CAUGHT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the cable is not trapped.'"
+  },
+  {
+    "word": "true",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the indicator reading is true.'"
+  },
+  {
+    "word": "true",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'AGREE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the gauge shows the true quantity of fuel that is in the tank.'"
+  },
+  {
+    "word": "TYPICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That has the important qualities of a group'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "unable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CANNOT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you are unable to turn the pulley, make sure that the pin is removed.'"
+  },
+  {
+    "word": "unauthorized",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT APPROVED'",
+    "ste_example": "|",
+    "non_ste_example": "'If you are unauthorized, do not do this engine test.'"
+  },
+  {
+    "word": "uncontaminated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLEAN (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the hydraulic fluid is uncontaminated.'"
+  },
+  {
+    "word": "uncontaminated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CONTAMINATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the fuel tanks are uncontaminated.'"
+  },
+  {
+    "word": "uncovered",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'COVER (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Leave the container uncovered.'"
+  },
+  {
+    "word": "undamaged",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT DAMAGED'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the skin is undamaged.'"
+  },
+  {
+    "word": "UNDEMANDED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That occurs without an apparent cause'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "undue",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UNWANTED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'To prevent undue friction, polish the surface.'"
+  },
+  {
+    "word": "uneven",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'EQUAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Avoid uneven fuel load about the aircraft centerline.'"
+  },
+  {
+    "word": "uneven",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ROUGH (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the slide valve if its surface is uneven.'"
+  },
+  {
+    "word": "uneven",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'REMOVE THE FLUID WITH SOLVENT.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNKNOWN",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not known'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "unnecessary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT NECESSARY'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the unnecessary ground equipment.'"
+  },
+  {
+    "word": "unobstructed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLOGGED (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the drain openings are unobstructed.'"
+  },
+  {
+    "word": "unobstructed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CLEAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'An attendant must have an unobstructed view of the person in the tank.'"
+  },
+  {
+    "word": "unpainted",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'BARE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Protect the unpainted surfaces.'"
+  },
+  {
+    "word": "unprotected",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'PROTECTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you remove the cover, the contacts are unprotected.'"
+  },
+  {
+    "word": "unrestricted",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FREE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ball bearing rotation must be unrestricted.'"
+  },
+  {
+    "word": "unsafe",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'In these conditions, it is unsafe to remove the cartridges from the fire extinguisher bottle.'"
+  },
+  {
+    "word": "UNSATISFAC-TORY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not satisfactory'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNSERVICEABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not fit for its purpose'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "unstable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NOT STABLE'",
+    "ste_example": "|",
+    "non_ste_example": "'If the surface is unstable, an accident can occur.'"
+  },
+  {
+    "word": "unused",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'NEW (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fill the tank with unused oil.'"
+  },
+  {
+    "word": "UNUSUAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Not usual'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNWANTED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That must not be there'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNWANTED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That must not be there'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "upper",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MAXIMUM (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fill the container to the upper level.'"
+  },
+  {
+    "word": "upper",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'TOP (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The airflow then passes over the upper and lower surfaces of the slats.'"
+  },
+  {
+    "word": "uppermost",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'UP (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the bolts with their heads in uppermost position.'"
+  },
+  {
+    "word": "UPSTREAM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'In a direction opposite to the flow'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "USUAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That you use or that occurs most frequently'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "valid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the test results are valid.'"
+  },
+  {
+    "word": "valid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'APPLICABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure is only valid in digital mode.'"
+  },
+  {
+    "word": "valid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'This word becomes part of a technical noun when it refers to an official document.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "variable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'CHANGE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the humidity is variable, put a cover on the unit.'"
+  },
+  {
+    "word": "various",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'DIFFERENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Refer to Table 5 for the various torque values that are applicable to the unit.'"
+  },
+  {
+    "word": "VERTICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'At 90 degrees to the horizon'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "vigorous",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FORCE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Vigorous cleaning with a brush can cause damage to the carpet.'"
+  },
+  {
+    "word": "visible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SEE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make certain that the oil level is visible through the sight gauge.'"
+  },
+  {
+    "word": "visible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'VIEW (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'When the indicator is visible, stop the test procedure.'"
+  },
+  {
+    "word": "VISUAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'That you can see'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "vital",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'MANDATORY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'It is vital to obey the supplier’s maintenance intervals.'"
+  },
+  {
+    "word": "volatile",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Use a different construction. Tell the reader what the risk or effect is.'",
+    "ste_example": "|",
+    "non_ste_example": "'Be careful with the solvent (this solvent is volatile and can be dangerous).'"
+  },
+  {
+    "word": "WARM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Moderately hot'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "watertight",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'SEAL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the tank is watertight.'"
+  },
+  {
+    "word": "WET",
+    "part_of_speech": "'adj (WETTER, WETTEST)'",
+    "meaning_alternatives": "'That has liquid on it, in it, or absorbed into it'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "whichever",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'THAT (pron)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use whichever adhesive is available.'"
+  },
+  {
+    "word": "whole",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'FULL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The whole procedure must be done.'"
+  },
+  {
+    "word": "whole",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'ALL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the whole system to find the cause of interference.'"
+  },
+  {
+    "word": "WIDE",
+    "part_of_speech": "'adj (WIDER, WIDEST)'",
+    "meaning_alternatives": "'That has a specified or large width'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "windy",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'WIND (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Take special precautions in very windy conditions.'"
+  },
+  {
+    "word": "wrong",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'INCORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Mark the bellcrank and shaft to prevent wrong installation.'"
+  },
+  {
+    "word": "YOUR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "'Related to the reader or the user'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  }
+]

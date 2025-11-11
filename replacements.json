@@ -1,0 +1,146 @@
+[
+  {
+    "original": "commence",
+    "replacement": "start (v)",
+    "pos": "VERB",
+    "line": 3
+  },
+  {
+    "original": "verify",
+    "replacement": "make sure (v)",
+    "pos": "VERB",
+    "line": 3
+  },
+  {
+    "original": "Next",
+    "replacement": "Then (adv)",
+    "pos": "ADV",
+    "line": 5
+  },
+  {
+    "original": "affected",
+    "replacement": "effect (n)/be accurate.",
+    "pos": "VERB",
+    "line": 7
+  },
+  {
+    "original": "rendering",
+    "replacement": "make (v)",
+    "pos": "VERB",
+    "line": 7
+  },
+  {
+    "original": "finish",
+    "replacement": "complete (v)",
+    "pos": "VERB",
+    "line": 9
+  },
+  {
+    "original": "reset",
+    "replacement": "set (v)",
+    "pos": "VERB",
+    "line": 9
+  },
+  {
+    "original": "proceeding",
+    "replacement": "continue (v)",
+    "pos": "VERB",
+    "line": 13
+  },
+  {
+    "original": "ensure",
+    "replacement": "make sure (v)",
+    "pos": "VERB",
+    "line": 13
+  },
+  {
+    "original": "Check",
+    "replacement": "Make sure (v)/Measure (v)/Examine (v)/Check (n)",
+    "pos": "VERB",
+    "line": 13
+  },
+  {
+    "original": "confirm",
+    "replacement": "make sure (v)",
+    "pos": "VERB",
+    "line": 13
+  },
+  {
+    "original": "verify",
+    "replacement": "make sure (v)",
+    "pos": "VERB",
+    "line": 13
+  },
+  {
+    "original": "functioning",
+    "replacement": "operate (v)/move (v)",
+    "pos": "VERB",
+    "line": 13
+  },
+  {
+    "original": "further",
+    "replacement": "more (adv)",
+    "pos": "ADV",
+    "line": 16
+  },
+  {
+    "original": "check",
+    "replacement": "make sure (v)/measure (v)/examine (v)/check (n)",
+    "pos": "VERB",
+    "line": 16
+  },
+  {
+    "original": "old",
+    "replacement": "remaining (adj)/used (adj)/expired (adj)",
+    "pos": "ADJ",
+    "line": 16
+  },
+  {
+    "original": "now",
+    "replacement": "at this time",
+    "pos": "ADV",
+    "line": 16
+  },
+  {
+    "original": "ensure",
+    "replacement": "make sure (v)",
+    "pos": "VERB",
+    "line": 16
+  },
+  {
+    "original": "acceptable",
+    "replacement": "permitted (adj)/satisfactory (adj)/serviceable (adj)",
+    "pos": "ADJ",
+    "line": 16
+  },
+  {
+    "original": "secure",
+    "replacement": "tight (adj)/safe (adj)/correctly (adv)",
+    "pos": "ADJ",
+    "line": 16
+  },
+  {
+    "original": "however",
+    "replacement": "but (conj)",
+    "pos": "ADV",
+    "line": 16
+  },
+  {
+    "original": "avoid",
+    "replacement": "prevent (v)/do not",
+    "pos": "VERB",
+    "line": 16
+  },
+  {
+    "original": "using",
+    "replacement": "move (v)/calibrate (v)",
+    "pos": "VERB",
+    "line": 16
+  },
+  {
+    "original": "fit",
+    "replacement": "install (v)/attach (v)/correct (adj)",
+    "pos": "VERB",
+    "line": 16
+  }
+]

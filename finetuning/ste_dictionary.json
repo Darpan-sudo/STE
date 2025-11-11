@@ -1,0 +1,3033 @@
+[
+  {
+    "word": "A",
+    "part_of_speech": "art",
+    "meaning_alternatives": "Function word: indefinite article",
+    "ste_example": "A FUEL PUMP IS INSTALLED IN ZONE 10.\n",
+    "non_ste_example": "THE CONTROL UNIT IS The control unit is"
+  },
+  {
+    "word": "abaft",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "AFT OF (prep)",
+    "ste_example": "THE CONTROL UNIT IS INSTALLED AFT OF THE FLIGHT COMPARTMENT.\n",
+    "non_ste_example": "installed abaft the flight compartment."
+  },
+  {
+    "word": "abandon",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GO (v)",
+    "ste_example": "IF THERE IS A FIRE, IMMEDIATELY GO TO A SAFE AREA.\n",
+    "non_ste_example": "If there is a fire, immediately abandon the area."
+  },
+  {
+    "word": "abandon",
+    "part_of_speech": "v",
+    "meaning_alternatives": "STOP (v)",
+    "ste_example": "IF THE VALUES ARE INCORRECT, STOP THE TEST PROCEDURE.\n",
+    "non_ste_example": "If the values are incorrect, abandon the test procedure."
+  },
+  {
+    "word": "abate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DECREASE (v)",
+    "ste_example": "WHEN THE WIND SPEED DECREASES TO LESS THAN 30 KNOTS, YOU CAN OPEN THE CARGO DOOR.\n",
+    "non_ste_example": "When the wind speed abates to less than 30 knots, you can open the cargo door."
+  },
+  {
+    "word": "ability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CAN (v)",
+    "ste_example": "ONE GENERATOR CAN SUPPLY POWER FOR ALL THE SYSTEMS.\n",
+    "non_ste_example": "One generator has the ability to supply power for all the systems."
+  },
+  {
+    "word": "able",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "CAN (v)",
+    "ste_example": "IF YOU CAN START THE ENGINE, DO THE APPLICABLE TESTS.\n",
+    "non_ste_example": "If you are able to start the engine, do the applicable tests."
+  },
+  {
+    "word": "abnormal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "UNUSUAL (adj)",
+    "ste_example": "LISTEN FOR UNUSUAL NOISES.\n",
+    "non_ste_example": "Listen for abnormal noises."
+  },
+  {
+    "word": "abnormal",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "INCORRECT (adj)",
+    "ste_example": "IF YOU FIND AN INCORRECT QUANTITY OF AIR FROM THE VENT MAST, DO A SYSTEM TEST.\n",
+    "non_ste_example": "If you find an abnormal quantity of air from the vent mast, do a system test."
+  },
+  {
+    "word": "abnormality",
+    "part_of_speech": "n",
+    "meaning_alternatives": "DEFECT (TN)",
+    "ste_example": "EXAMINE THE SEAL FOR DEFECTS.\n",
+    "non_ste_example": "Examine the seal for abnormalities."
+  },
+  {
+    "word": "ABOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "Concerned with",
+    "ste_example": "FOR DATA ABOUT THE LOCATION OF CIRCUIT BREAKERS, REFER TO THE WIRING LIST.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ABOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "APPROXIMATELY (adv)",
+    "ste_example": "DRAIN APPROXIMATELY 2 LITERS OF FUEL FROM THE TANK.\n",
+    "non_ste_example": "Drain about 2 liters of fuel from the tank."
+  },
+  {
+    "word": "ABOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "AROUND (prep)",
+    "ste_example": "TURN THE SHAFT AROUND ITS AXIS.\n",
+    "non_ste_example": "Rotate the shaft about its axis."
+  },
+  {
+    "word": "ABOVE",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "In (or to) a position farther up than something",
+    "ste_example": "LIFT THE CYLINDER ABOVE ITS INSTALLED POSITION.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "NONE (pron)",
+    "ste_example": "IF NONE OF THE BRACKETS ARE DAMAGED, CONTINUE THE PROCEDURE.\n",
+    "non_ste_example": "In the absence of damage to the brackets, continue the procedure."
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "NOT (adv)",
+    "ste_example": "IF THE BRACKETS ARE NOT DAMAGED, CONTINUE THE PROCEDURE.\n",
+    "non_ste_example": "In the absence of damage to the brackets, continue the procedure."
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "NO (adj)",
+    "ste_example": "IF THERE IS NO CONTAMINATION IN THE FUEL SAMPLE, CONTINUE THE PROCEDURE.\n",
+    "non_ste_example": "In the absence of contamination in the fuel sample, continue the procedure."
+  },
+  {
+    "word": "absent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "MISSING (adj)",
+    "ste_example": "IF ONE OR MORE BLADES ARE MISSING, MAKE AN ENTRY IN THE ENGINE LOGBOOK.\n",
+    "non_ste_example": "If one or more blades are absent, make an entry in the engine logbook."
+  },
+  {
+    "word": "absent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "NO (adj)",
+    "ste_example": "IF THERE IS NO CONTAMINATION IN THE FUEL SAMPLE, CONTINUE THE PROCEDURE.\n",
+    "non_ste_example": "If contamination is absent from the fuel sample, continue the procedure."
+  },
+  {
+    "word": "absolutely",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "FULLY (adv)",
+    "ste_example": "MAKE SURE THAT THE LATCH IS FULLY ENGAGED.\n",
+    "non_ste_example": "Ensure the latch is absolutely engaged."
+  },
+  {
+    "word": "ABSORB",
+    "part_of_speech": "v, ABSORBS, ABSORBED, ABSORBED",
+    "meaning_alternatives": "1. To take up or into",
+    "ste_example": "ABSORB THE FLUID WITH A CLEAN CLOTH.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ABSORB",
+    "part_of_speech": "v, ABSORBS, ABSORBED, ABSORBED",
+    "meaning_alternatives": "2. To decrease the effect of",
+    "ste_example": "THE SHOCK MOUNT ABSORBS THE VIBRATION.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "absorption",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ABSORB (v)",
+    "ste_example": "MEASURE THE TIME THAT IS NECESSARY FOR THE SILICA GEL TO ABSORB THE MOISTURE.\n",
+    "non_ste_example": "Measure the rate of absorption of the moisture by the silica gel."
+  },
+  {
+    "word": "abundant",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "LARGE (adj)",
+    "ste_example": "CLEAN YOUR SKIN WITH A LARGE QUANTITY OF CLEAN WATER.\n",
+    "non_ste_example": "Clean your skin with abundant clean water."
+  },
+  {
+    "word": "abut",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TOUCH (v)",
+    "ste_example": "THE BIN TOUCHES THE FORWARD HINGE SURFACE.\n",
+    "non_ste_example": "The bin abuts the forward hinge surface."
+  },
+  {
+    "word": "accelerate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "INCREASE (v)",
+    "ste_example": "A HIGHER TEMPERATURE INCREASES THE SPEED OF EVAPORATION.\n",
+    "non_ste_example": "Evaporation is accelerated by a higher temperature."
+  },
+  {
+    "word": "accelerate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "FASTER (adj)",
+    "ste_example": "TO MAKE THE CURING PROCESS FASTER, APPLY HEAT TO THE COMPOUND.\n",
+    "non_ste_example": "The curing process of the compound can be accelerated by heating."
+  },
+  {
+    "word": "ACCEPT",
+    "part_of_speech": "v, ACCEPTS, ACCEPTED, ACCEPTED",
+    "meaning_alternatives": "To make a decision that something is satisfactory",
+    "ste_example": "ACCEPT THE RELAY IF IT IS SERVICEABLE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "acceptable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "PERMITTED (adj)",
+    "ste_example": "A VALUE OF 2 mm IS PERMITTED.\n",
+    "non_ste_example": "A value of 2 mm is acceptable."
+  },
+  {
+    "word": "acceptable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SATISFACTORY (adj)",
+    "ste_example": "IF THE CONDITION OF THE CAP IS NOT SATISFACTORY, REPLACE IT.\n",
+    "non_ste_example": "Replace the cap if its condition is not acceptable."
+  },
+  {
+    "word": "acceptable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SERVICEABLE (adj)",
+    "ste_example": "BEFORE YOU INSTALL THE UNIT, MAKE SURE THAT IT IS SERVICEABLE.\n",
+    "non_ste_example": "Before installation, make sure that the unit is acceptable."
+  },
+  {
+    "word": "acceptance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ACCEPT (v)",
+    "ste_example": "BEFORE YOU ACCEPT THE UNIT, DO THE SPECIFIED TEST PROCEDURE.\n",
+    "non_ste_example": "Before acceptance of the unit, do the specified test procedure."
+  },
+  {
+    "word": "ACCESS",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The ability to go into or near",
+    "ste_example": "GET ACCESS TO THE ACCUMULATOR FOR THE No. 1 HYDRAULIC SYSTEM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "accessible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ACCESS (n)",
+    "ste_example": "TURN THE COVER UNTIL YOU CAN GET ACCESS TO THE JACKS THAT HAVE\n",
+    "non_ste_example": "Rotate the cover until the jacks marked by + and - are accessible."
+  },
+  {
+    "word": "ACCIDENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "An occurrence that causes injury or damage",
+    "ste_example": "TO PREVENT ACCIDENTS, MAKE SURE THAT THE PINS ARE INSTALLED.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ACCIDENTAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That does not occur on purpose",
+    "ste_example": "TO PREVENT ACCIDENTAL OPERATION OF THE SYSTEM, INSTALL THE SAFETY LOCK.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ACCIDENTALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "That does not occur on purpose",
+    "ste_example": "IF YOU ACCIDENTALLY MOVE THE LEVER, SET THE SYSTEM TO THE NEUTRAL POSITION AGAIN.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "accommodate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "LET (v)",
+    "ste_example": "DIFFERENT LENGTHS OF STUDS LET YOU ATTACH DIFFERENT THICKNESSES OF SKIN.\n",
+    "non_ste_example": "Studs are available in different lengths to accommodate different thicknesses of skin."
+  },
+  {
+    "word": "accomplish",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DO (v)",
+    "ste_example": "DO THIS TASK FIRST.\n",
+    "non_ste_example": "This task must be accomplished first."
+  },
+  {
+    "word": "accuracy",
+    "part_of_speech": "n",
+    "meaning_alternatives": "PRECISION (n)",
+    "ste_example": "THE PRECISION OF THE ADJUSTMENT CAN CHANGE.\n",
+    "non_ste_example": "The accuracy of the adjustment can vary."
+  },
+  {
+    "word": "ACCURATE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Exact",
+    "ste_example": "THE ADJUSTMENT MUST BE ACCURATE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ACCURATELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "Exactly",
+    "ste_example": "PUT THE REPAIR SHEET ACCURATELY ON THE DAMAGED AREA.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "achieve",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GET (v)",
+    "ste_example": "SET THE CONTROL TO GET MAXIMUM THRUST.\n",
+    "non_ste_example": "Set the control to achieve maximum thrust."
+  },
+  {
+    "word": "acquire",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GET (v)",
+    "ste_example": "THE COMPUTER GETS THIS DATA FROM FIVE SENSORS.\n",
+    "non_ste_example": "The computer acquires this data from five sensors."
+  },
+  {
+    "word": "acrid",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "DANGEROUS (adj)",
+    "ste_example": "THIS MATERIAL RELEASES DANGEROUS FUMES WHEN IT TOUCHES HOT SURFACES.\n",
+    "non_ste_example": "On contact with hot surfaces, this material produces acrid fumes."
+  },
+  {
+    "word": "ACROSS",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "From one side to the other side",
+    "ste_example": "SAFETY THE CLAMP BLOCK ACROSS THE CONTROL LEVER FORKS WITH SAFETY WIRE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "act",
+    "part_of_speech": "v",
+    "meaning_alternatives": "Use an accurate verb.",
+    "ste_example": "THE HYDRAULIC FLUID FLOW OPENS THE VALVE.\n",
+    "non_ste_example": "The hydraulic fluid flow acts on the valve."
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n",
+    "meaning_alternatives": "STEP (n)",
+    "ste_example": "DO THE STEPS THAT FOLLOW:\n",
+    "non_ste_example": "Do the following actions:"
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n",
+    "meaning_alternatives": "PROCEDURE (n)",
+    "ste_example": "DO NOT DO THIS PROCEDURE IN THE HANGAR.\n",
+    "non_ste_example": "This action must not be done in the hangar:"
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n",
+    "meaning_alternatives": "TASK (n)",
+    "ste_example": "DO THIS TASK OUTDOORS.\n",
+    "non_ste_example": "Do this action outdoors."
+  },
+  {
+    "word": "ACTIVATE",
+    "part_of_speech": "v",
+    "meaning_alternatives": "To make a system, function, or feature ready for operation",
+    "ste_example": "THE AUTOPILOT ACTIVATES THE APPROACH MODE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ACTIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "A system, function, or feature in a state of action",
+    "ste_example": "DOWNLOAD THE EXPORT FILE FROM THE ACTIVE SERVER UNIT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "TASK (n)",
+    "ste_example": "A SUBCONTRACTOR CAN DO THESE MAINTENANCE TASKS.\n",
+    "non_ste_example": "These maintenance activities can be done by a subcontractor."
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "PROCEDURE (n)",
+    "ste_example": "DO THIS PROCEDURE AT THE AMBIENT TEMPERATURE.\n",
+    "non_ste_example": "Do this activity at the ambient temperature."
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "WORK (n)",
+    "ste_example": "DO THIS WORK IN A CLEAN AREA.\n",
+    "non_ste_example": "Do this activity in a clean area."
+  },
+  {
+    "word": "actuate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "START (v)",
+    "ste_example": "START THE MOTOR.\n",
+    "non_ste_example": "Actuate the motor."
+  },
+  {
+    "word": "actuate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "OPERATE (v)",
+    "ste_example": "OPERATE THE HAND PUMP.\n",
+    "non_ste_example": "Actuate the hand pump."
+  },
+  {
+    "word": "actuate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "PUSH (v)",
+    "ste_example": "PUSH THE PUSHBUTTON SWITCH.\n",
+    "non_ste_example": "Actuate the pushbutton switch."
+  },
+  {
+    "word": "actuation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "OPERATION (n)",
+    "ste_example": "MONITOR THE OPERATION OF THE STEERING MOTOR.\n",
+    "non_ste_example": "Monitor the actuation of the steering motor."
+  },
+  {
+    "word": "ADAPT",
+    "part_of_speech": "v, ADAPTS, ADAPTED, ADAPTED",
+    "meaning_alternatives": "To change or adjust to that which is necessary",
+    "ste_example": "ADAPT THE PRESSURE CONNECTION TO THE PITOT HEAD.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ADAPT",
+    "part_of_speech": "v, ADAPTS, ADAPTED, ADAPTED",
+    "meaning_alternatives": "To change or adjust to that which is necessary",
+    "ste_example": "THE SYSTEM INTERFACE CIRCUITS ADAPT TO THE PHYSICAL PROPERTIES OF THE CONNECTED SYSTEMS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ADD",
+    "part_of_speech": "v, ADDS, ADDED, ADDED",
+    "meaning_alternatives": "To increase the number, dimension, or quantity",
+    "ste_example": "ADD 5 ml OF HARDENER TO THE COMPOUND.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "addition",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ADD (v)",
+    "ste_example": "TO GET THE CORRECT CLEARANCE, ADD SPECIAL SHIMS, AS NECESSARY.\n",
+    "non_ste_example": "Adjust the clearance by the addition of special shims, as necessary."
+  },
+  {
+    "word": "additional",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "MORE (adj)",
+    "ste_example": "THIS CHAPTER GIVES MORE INFORMATION ABOUT SAFETY.\n",
+    "non_ste_example": "This chapter gives additional information about safety."
+  },
+  {
+    "word": "adequate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SUFFICIENT (adj)",
+    "ste_example": "MAKE SURE THAT CONTAINERS HAVE SUFFICIENT CAPACITY AND DIAMETER.\n",
+    "non_ste_example": "Make sure that containers have adequate capacity and diameter."
+  },
+  {
+    "word": "adhere",
+    "part_of_speech": "v",
+    "meaning_alternatives": "BOND (v)",
+    "ste_example": "THE SEAL MUST BOND CORRECTLY.\n",
+    "non_ste_example": "The seal must adhere correctly."
+  },
+  {
+    "word": "adhere",
+    "part_of_speech": "v",
+    "meaning_alternatives": "OBEY (v)",
+    "ste_example": "OBEY THE SAFETY INSTRUCTIONS.\n",
+    "non_ste_example": "Adhere to the safety instructions."
+  },
+  {
+    "word": "adhesion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "BOND (n)",
+    "ste_example": "CLEAN THE SURFACE TO MAKE SURE THAT THE BOND IS SATISFACTORY.\n",
+    "non_ste_example": "Clean the surface to ensure there will be good adhesion."
+  },
+  {
+    "word": "ADJACENT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That which is near to an object, with no other object of the same type between the two",
+    "ste_example": "DO NOT OPERATE THE ADJACENT CONTROL.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ADJACENT TO",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "To be near to an object, with no other object of the same type between the two",
+    "ste_example": "THE FUEL PUMP IS INSTALLED ADJACENT TO THE BULKHEAD.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "adjoining",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ADJACENT (adj)",
+    "ste_example": "ALIGN THE BRACKETS WITH THE ADJACENT COMPONENTS.\n",
+    "non_ste_example": "Align the brackets with the adjoining components."
+  },
+  {
+    "word": "ADJUST",
+    "part_of_speech": "v, ADJUSTS, ADJUSTED, ADJUSTED",
+    "meaning_alternatives": "To put in or come to a specified position or value",
+    "ste_example": "ADJUST THE FREQUENCY TO THE VALUE GIVEN IN TABLE 1.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ADJUST",
+    "part_of_speech": "v, ADJUSTS, ADJUSTED, ADJUSTED",
+    "meaning_alternatives": "To put in or come to a specified position or value",
+    "ste_example": "THE INTERNAL LOGIC ADJUSTS TO SUDDEN CHANGES IN TEMPERATURE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ADJUSTABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That you can adjust",
+    "ste_example": "THE TWO STOP BOLTS ARE ADJUSTABLE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ADJUSTMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The effect of adjusting",
+    "ste_example": "MAKE SURE THAT THE ADJUSTMENT IS IN THE LIMITS GIVEN IN TABLE 1.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "admit",
+    "part_of_speech": "v",
+    "meaning_alternatives": "LET (v)",
+    "ste_example": "OPEN THE VALVE TO LET NITROGEN GO INTO THE OLEO STRUT.\n",
+    "non_ste_example": "Open the valve to admit nitrogen into the oleo strut."
+  },
+  {
+    "word": "adopt",
+    "part_of_speech": "v",
+    "meaning_alternatives": "USE (v)",
+    "ste_example": "IF THE UNIT IS DAMAGED, USE THIS PROCEDURE.\n",
+    "non_ste_example": "Adopt this procedure if the unit is damaged."
+  },
+  {
+    "word": "advance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "FORWARD (adj)",
+    "ste_example": "THE FORWARD MOVEMENT OF THE CONTROL LEVER MUST BE SLOW AND CONTINUOUS.\n",
+    "non_ste_example": "The advance of the control lever must be slow and continuous."
+  },
+  {
+    "word": "advance",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SET (v)",
+    "ste_example": "SET THE THROTTLE TO MAXIMUM POWER.\n",
+    "non_ste_example": "Advance the throttle to maximum power."
+  },
+  {
+    "word": "advance",
+    "part_of_speech": "v",
+    "meaning_alternatives": "FORWARD (adv)",
+    "ste_example": "MOVE THE LEVER FORWARD.\n",
+    "non_ste_example": "Advance the lever."
+  },
+  {
+    "word": "adverse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "BAD (adj)",
+    "ste_example": "REFER TO CHAPTER 6 FOR INSTRUCTIONS ABOUT HOW TO PARK IN BAD WEATHER CONDITIONS.\n",
+    "non_ste_example": "For parking in adverse weather conditions, refer to Chapter 6."
+  },
+  {
+    "word": "adverse",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "give accurate and correct conditions.",
+    "ste_example": "THIS MEDICATION CAN CAUSE DERMATITIS.\n",
+    "non_ste_example": "This medication can cause adverse reactions."
+  },
+  {
+    "word": "advisable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "RECOMMEND (v)",
+    "ste_example": "THE DESIGN AUTHORITY RECOMMENDS THAT YOU TORQUE THE BOLTS AGAIN AT INTERVALS OF SIX MONTHS.\n",
+    "non_ste_example": "According to the Design Authority, it is advisable to retorque the bolts at intervals of six months."
+  },
+  {
+    "word": "advise",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL THE RAMP AGENT THAT THE BRAKES ARE SET.\n",
+    "non_ste_example": "Advise the ramp agent that the brakes are set."
+  },
+  {
+    "word": "advise",
+    "part_of_speech": "v",
+    "meaning_alternatives": "RECOMMEND (v)",
+    "ste_example": "THE SAFETY OFFICER RECOMMENDS THE APPLICABLE PERSONAL PROTECTIVE EQUIPMENT.\n",
+    "non_ste_example": "The safety officer advises on applicable personal protective equipment."
+  },
+  {
+    "word": "affect",
+    "part_of_speech": "v",
+    "meaning_alternatives": "EFFECT (n)",
+    "ste_example": "MAGNETIC TOOLS HAVE AN UNWANTED EFFECT ON THE COMPASS SYSTEM.\n",
+    "non_ste_example": "Magnetic tools affect the compass system."
+  },
+  {
+    "word": "affect",
+    "part_of_speech": "v",
+    "meaning_alternatives": "be accurate.",
+    "ste_example": "THIS MEDICATION CAN CAUSE DERMATITIS\n",
+    "non_ste_example": "This medication can affect your skin."
+  },
+  {
+    "word": "AFT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "At or nearer to the rear of an air or sea vehicle",
+    "ste_example": "THE PUMP IS IN THE AFT CELL OF THE FUSELAGE TANK.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AFT",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "In the direction of the rear of an air or sea vehicle",
+    "ste_example": "MOVE THE THROTTLE AFT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AFTER",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "That follows a specified time, sequence, or operation",
+    "ste_example": "AFTER YOU INSTALL THE COMPONENT, DO A FUNCTIONAL TEST.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AFTER",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "That follows a specified time, sequence, or operation",
+    "ste_example": "THE BAR MOVES DOWN AFTER 20 SECONDS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AFT OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "At a position nearer to the rear",
+    "ste_example": "THE CONTROL UNIT IS INSTALLED AFT OF THE FLIGHT COMPARTMENT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AGAIN",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "One more occurrence",
+    "ste_example": "MOVE THE CONTROL STICK BACK TO THE CENTER, AND THEN MOVE IT FORWARD AGAIN.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AGAINST",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "In contact with",
+    "ste_example": "PUT THE ADAPTER IN POSITION AGAINST ITS SUPPORT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AGENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "One of a group of materials made to do a specified task",
+    "ste_example": "DO NOT USE THESE CLEANING AGENTS ON HOT SURFACES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "aggravate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "INCREASE (v)",
+    "ste_example": "TIRE WEAR INCREASES WITH HIGH SPEED.\n",
+    "non_ste_example": "Tire wear is aggravated by high speed."
+  },
+  {
+    "word": "agitate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SHAKE (v)",
+    "ste_example": "SHAKE THE SOLUTION.\n",
+    "non_ste_example": "Agitate the solution."
+  },
+  {
+    "word": "agitation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "SHAKE (v)",
+    "ste_example": "IF YOU SHAKE THE SOLUTION, DO NOT USE IT FOR ONE HOUR.\n",
+    "non_ste_example": "After agitation, do not use the solution for one hour."
+  },
+  {
+    "word": "AGREE",
+    "part_of_speech": "v, AGREES, AGREED, AGREED",
+    "meaning_alternatives": "To be consistent with",
+    "ste_example": "THE INDICATIONS MUST AGREE WITH THE VALUES IN TABLE 1001\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ahead",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "FORWARD (adv)",
+    "ste_example": "WHEN YOU INSTALL THE ANTENNA, THE ALIGNMENT ARROW MUST POINT FORWARD.\n",
+    "non_ste_example": "When you install the antenna, the alignment arrow must point ahead."
+  },
+  {
+    "word": "AID",
+    "part_of_speech": "n",
+    "meaning_alternatives": "Help that is given",
+    "ste_example": "IF YOU GET THIS CHEMICAL SOLUTION INTO YOUR EYES, GET MEDICAL AID IMMEDIATELY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "aid",
+    "part_of_speech": "v",
+    "meaning_alternatives": "HELP (v)",
+    "ste_example": "APPLY SAND TO THE PLANKS TO HELP WITH TIRE TRACTION.\n",
+    "non_ste_example": "Apply sand to the planks to aid tire traction."
+  },
+  {
+    "word": "aim",
+    "part_of_speech": "v",
+    "meaning_alternatives": "POINT (v)",
+    "ste_example": "DO NOT POINT THE HOSE AT PERSONS.\n",
+    "non_ste_example": "Do not aim the hose at persons."
+  },
+  {
+    "word": "AIRBORNE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "In, or used in, flight",
+    "ste_example": "POSITION 2 OF THE SWITCH GIVES A SIGNAL OF THE AIRCRAFT AIRBORNE CONDITION.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "air-dry",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DRY (v)",
+    "ste_example": "DRY THE FILTER IN THE AIR.\n",
+    "non_ste_example": "Air-dry the filter."
+  },
+  {
+    "word": "AIRFLOW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A flow of air",
+    "ste_example": "MAKE SURE THAT THE AIRFLOW IS NOT MORE THAN 10 LITERS/MINUTE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "alert",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL ALL PERSONS TO GO AWAY FROM THE AREA.\n",
+    "non_ste_example": "Alert all persons to go away from the area."
+  },
+  {
+    "word": "ALIGN",
+    "part_of_speech": "v, ALIGNS, ALIGNED, ALIGNED",
+    "meaning_alternatives": "To put or come into a specified position in relation to a line",
+    "ste_example": "ALIGN THE FLANGE HOLES WITH THE STUDS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ALIGN",
+    "part_of_speech": "v, ALIGNS, ALIGNED, ALIGNED",
+    "meaning_alternatives": "To put or come into a specified position in relation to a line",
+    "ste_example": "ALL THREE BRACKET HOLES MUST ALIGN WITH THE FUEL TUBE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "alignment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ALIGN (v)",
+    "ste_example": "MAKE SURE THAT THE KEYWAY IS AT THE TOP AND ALIGNS WITH THE PEG.\n",
+    "non_ste_example": "Ensure that the keyway is at the top and in alignment with the peg."
+  },
+  {
+    "word": "ALL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Full quantity",
+    "ste_example": "DRAIN ALL THE FLUIDS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "allocate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GIVE (v)",
+    "ste_example": "GIVE THE DIFFERENT MAINTENANCE TASKS TO THE APPROVED TECHNICIANS.\n",
+    "non_ste_example": "Allocate the different maintenance tasks to the approved technicians."
+  },
+  {
+    "word": "allow",
+    "part_of_speech": "v",
+    "meaning_alternatives": "LET (v)",
+    "ste_example": "DO NOT LET THE CABLE TOUCH THE FLOOR.\n",
+    "non_ste_example": "Do not allow the cable to touch the floor."
+  },
+  {
+    "word": "alter",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CHANGE (v)",
+    "ste_example": "IT IS POSSIBLE THAT THE INSTALLATION OF THE CONNECTOR PINS CHANGED THE ROUTING OF THE CABLE LOOM.\n",
+    "non_ste_example": "It is possible that the installation of the connector pins altered the routing of the cable loom."
+  },
+  {
+    "word": "alteration",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CHANGE (v)",
+    "ste_example": "IF YOU CHANGE THIS REPAIR PROCEDURE, GET APPROVAL OF THE DESIGN AUTHORITY.\n",
+    "non_ste_example": "The alteration to this repair procedure must get approval of the Design Authority."
+  },
+  {
+    "word": "alternate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ALTERNATIVE (adj)",
+    "ste_example": "AN ALTERNATIVE REPAIR IS AVAILABLE.\n",
+    "non_ste_example": "An alternate repair is available."
+  },
+  {
+    "word": "alternate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "EACH SECOND",
+    "ste_example": "EACH SECOND SQUARE IS RED.\n",
+    "non_ste_example": "Alternate squares are red."
+  },
+  {
+    "word": "alternate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "THEN (adv)",
+    "ste_example": "DO THE PILOT\u2019S INSTRUMENT TEST AND THEN THE COPILOT\u2019S TEST.\n",
+    "non_ste_example": "Alternate between pilot\u2019s and copilot\u2019s instrument test."
+  },
+  {
+    "word": "alternately",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "IN ONE (TN) \u2026 AND THEN THE OTHER",
+    "ste_example": "TO MAKE PIN REMOVAL EASIER, MANUALLY TURN THE CANOPY IN ONE DIRECTION AND THEN IN THE OTHER.\n",
+    "non_ste_example": "To make pin removal easier, manually turn the canopy alternately in the two directions."
+  },
+  {
+    "word": "ALTERNATIVE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That gives a choice",
+    "ste_example": "YOU CAN USE ALTERNATIVE MATERIALS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ALTERNATIVE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "One of two or more objects or processes that have the same or almost the same properties or functions",
+    "ste_example": "A BIO-BASED FUEL CAN BE AN ALTERNATIVE TO FUELS JET-A1 AND JET-A.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "alternatively",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "ALTERNATIVE (n)",
+    "ste_example": "YOU CAN DO TEST B AS AN ALTERNATIVE.\n",
+    "non_ste_example": "Alternatively, you can do test B."
+  },
+  {
+    "word": "ALTHOUGH",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "In spite of the fact that",
+    "ste_example": "ALTHOUGH THE PRESSURE DECREASES, THE VALVE MUST STAY CLOSED.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ALWAYS",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "At all times",
+    "ste_example": "ALWAYS KEEP THE BRIGHTNESS CONTROL ON THE LCD DISPLAY AT MAXIMUM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "amend",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CHANGE (v)",
+    "ste_example": "IF IT IS NECESSARY TO CHANGE THE REPAIR SCHEME, GET THE APPROVAL OF THE DESIGN AUTHORITY.\n",
+    "non_ste_example": "If it is necessary to amend the Repair Scheme, get the approval of the Design Authority."
+  },
+  {
+    "word": "amendment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CHANGE (n)",
+    "ste_example": "THE DESIGN AUTHORITY MUST GIVE APPROVAL TO THE CHANGES THAT YOU MAKE TO THE REPAIR SCHEME.\n",
+    "non_ste_example": "The Design Authority must approve the amendments that you make to the Repair Scheme."
+  },
+  {
+    "word": "amendment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CHANGE (v)",
+    "ste_example": "IF IT IS NECESSARY TO CHANGE THE REPAIR SCHEME, GET THE APPROVAL OF THE DESIGN AUTHORITY.\n",
+    "non_ste_example": "If an amendment to the Repair Scheme is necessary, get the approval of the Design Authority."
+  },
+  {
+    "word": "among",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "IN (prep)",
+    "ste_example": "IF THERE ARE METAL PARTICLES IN THE SAMPLES, REPLACE THE PUMP.\n",
+    "non_ste_example": "If there are metal particles among the samples, replace the pump."
+  },
+  {
+    "word": "amount",
+    "part_of_speech": "n",
+    "meaning_alternatives": "QUANTITY (n)",
+    "ste_example": "MAKE SURE THAT THE QUANTITY OF FUEL IN THE TANK IS NOT MORE THAN 500 LITERS.\n",
+    "non_ste_example": "Make sure that the amount of fuel in the tank is not more than 500 liters."
+  },
+  {
+    "word": "AN",
+    "part_of_speech": "art",
+    "meaning_alternatives": "Function word: indefinite article",
+    "ste_example": "MAKE AN ENTRY IN THE LOGBOOK.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ANALOG",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Of data given by pointers and dials",
+    "ste_example": "THE PRE-MOD UNIT HAS ANALOG INDICATORS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "analyze",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ANALYSIS (TN)",
+    "ste_example": "MAKE AN ANALYSIS OF THE OIL.\n",
+    "non_ste_example": "Analyze the oil sample."
+  },
+  {
+    "word": "anchor",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ATTACH (v)",
+    "ste_example": "THE STRAPS ARE ATTACHED TO A FULL-LENGTH RAIL.\n",
+    "non_ste_example": "The straps are anchored to a full-length rail."
+  },
+  {
+    "word": "ancillary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "AUXILIARY (adj)",
+    "ste_example": "THE ENGINE AND ALL AUXILIARY EQUIPMENT USE THE SAME LUBRICANT.\n",
+    "non_ste_example": "The engine and all ancillary equipment use the same lubricant."
+  },
+  {
+    "word": "ancillary",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SECONDARY (adj)",
+    "ste_example": "DO AN OPERATIONAL CHECK OF THE SECONDARY CONTROLS.\n",
+    "non_ste_example": "Do an operational check of the ancillary controls."
+  },
+  {
+    "word": "AND",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "Function word used to connect words, phrases, or clauses",
+    "ste_example": "MAKE SURE THAT THE FLAPS ARE RETRACTED AND THE AILERON TRIM HANDWHEEL IS IN THE ZERO POSITION.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ANGULAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That has one or more angles",
+    "ste_example": "MAKE SURE THAT THE ANGULAR POSITION IS CORRECT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "annotation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "WRITE (v)",
+    "ste_example": "WRITE THE TEMPERATURE VALUE ON THE ENGINE LOG CARD.\n",
+    "non_ste_example": "Make an annotation of the temperature on the Engine Log Card."
+  },
+  {
+    "word": "annotation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "RECORD (v)",
+    "ste_example": "RECORD THE TEMPERATURE VALUE ON THE ENGINE LOG CARD.\n",
+    "non_ste_example": "Make an annotation of the temperature on the Engine Log Card."
+  },
+  {
+    "word": "annunciate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SHOW (v)",
+    "ste_example": "THE DISPLAY SHOWS A FAULT MESSAGE.\n",
+    "non_ste_example": "The display annunciates a fault message."
+  },
+  {
+    "word": "another",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ONE (TN) MORE",
+    "ste_example": "INSTALL ONE MORE WASHER BETWEEN THE NUT AND THE SURFACE.\n",
+    "non_ste_example": "Install another washer between the nut and the surface."
+  },
+  {
+    "word": "another",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "DIFFERENT (adj)",
+    "ste_example": "REFER TO DETAIL C ON FIG. 4 FOR A DIFFERENT PROCEDURE TO ATTACH THE CABLE.\n",
+    "non_ste_example": "Refer to detail C on Fig. 4 for another way of attaching the cable."
+  },
+  {
+    "word": "another",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "AGAIN (adv)",
+    "ste_example": "BEFORE YOU TRY TO START THE ENGINE AGAIN, MAKE SURE THAT THE AREA IS SAFE.\n",
+    "non_ste_example": "Before you try another engine start, make sure that the area is safe."
+  },
+  {
+    "word": "anticlockwise",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "COUNTERCLOCKWISE (adv)",
+    "ste_example": "TURN THE CAP COUNTERCLOCKWISE.\n",
+    "non_ste_example": "Turn the cap anticlockwise."
+  },
+  {
+    "word": "any",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Frequently, an alternative for this word is not necessary.",
+    "ste_example": "IF YOU HAVE QUESTIONS ABOUT THIS DOCUMENT, SEND AN E-MAIL TO THE ADDRESS THAT FOLLOWS:\n",
+    "non_ste_example": "If you have any questions about this document, send an e-mail to the address that follows:"
+  },
+  {
+    "word": "any",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "ONE (TN)",
+    "ste_example": "REMOVE ONE OF THE FOUR BOLTS.\n",
+    "non_ste_example": "Remove any of the four bolts."
+  },
+  {
+    "word": "anytime",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "WHEN (conj)",
+    "ste_example": "WHEN YOU USE THE EMERGENCY PUMP, RECORD THE TIME OF OPERATION.\n",
+    "non_ste_example": "Anytime you use the emergency pump, record the time of operation."
+  },
+  {
+    "word": "APART",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "At a distance (not specified) from",
+    "ste_example": "MOVE THE CABLE STRANDS APART.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "aperture",
+    "part_of_speech": "n",
+    "meaning_alternatives": "OPENING (n)",
+    "ste_example": "GET ACCESS TO THE CONTROL UNIT THROUGH THE OPENING IN THE SIDE OF THE TANK.\n",
+    "non_ste_example": "Get access to the control unit through the aperture in the side of the tank."
+  },
+  {
+    "word": "apparent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SEE (v)",
+    "ste_example": "IF YOU SEE DISCOLORATION, REPLACE THE PART.\n",
+    "non_ste_example": "If discoloration is apparent, replace the part."
+  },
+  {
+    "word": "apparent",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "FIND (v)",
+    "ste_example": "IF YOU FIND A CRACK, DO THE APPLICABLE REPAIR PROCEDURE.\n",
+    "non_ste_example": "If a crack is apparent, do the applicable repair procedure."
+  },
+  {
+    "word": "appear",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SHOW (v)",
+    "ste_example": "A WARNING FLAG SHOWS IN THE WINDOW.\n",
+    "non_ste_example": "A warning flag appears in the window."
+  },
+  {
+    "word": "appear",
+    "part_of_speech": "v",
+    "meaning_alternatives": "VIEW (n)",
+    "ste_example": "WHEN YOU PULL THE LOWER BEARING DOWN, THE LOWER SEAL COMES INTO VIEW.\n",
+    "non_ste_example": "The lower seal appears when you pull the lower bearing down."
+  },
+  {
+    "word": "appear",
+    "part_of_speech": "v",
+    "meaning_alternatives": "THINK (v)",
+    "ste_example": "IF YOU THINK THAT THE ENGINE IS TOO HOT, TURN THE SWITCH TO \u201cOFF.\u201d\n",
+    "non_ste_example": "If the engine appears to be too hot, turn the switch to off."
+  },
+  {
+    "word": "appear",
+    "part_of_speech": "v",
+    "meaning_alternatives": "POSSIBLE (adj)",
+    "ste_example": "IF IT IS POSSIBLE THAT THE TEMPERATURE VALUES ARE INCORRECT, DECREASE THE POWER.\n",
+    "non_ste_example": "If it appears that the temperature values are incorrect, decrease the power."
+  },
+  {
+    "word": "application",
+    "part_of_speech": "n",
+    "meaning_alternatives": "APPLY (v)",
+    "ste_example": "APPLY THE SEALANT WITH A WOODEN SPATULA.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "APPLY",
+    "part_of_speech": "v, APPLIES, APPLIED, APPLIED",
+    "meaning_alternatives": "1. To put or spread something on",
+    "ste_example": "APPLY THE SEALING COMPOUND.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "APPLY",
+    "part_of_speech": "v, APPLIES, APPLIED, APPLIED",
+    "meaning_alternatives": "2. To use something (for example, pressure, force, load) to cause an effect",
+    "ste_example": "APPLY A FORCE OF 100 N ON THE END OF THE LEVER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "APPLICABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Correct or satisfactory for the task",
+    "ste_example": "REFER TO THE TABLE THAT FOLLOWS FOR THE APPLICABLE TORQUE VALUES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "application",
+    "part_of_speech": "n",
+    "meaning_alternatives": "APPLY (v)",
+    "ste_example": "APPLY THE SEALANT WITH A WOODEN SPATULA.\n",
+    "non_ste_example": "The application of sealant must be carried out with a wooden spatula."
+  },
+  {
+    "word": "appoint",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL TWO PERSONS TO BE PREPARED TO OPERATE THE FIRE EXTINGUISHERS.\n",
+    "non_ste_example": "Appoint two persons to be prepared to operate the fire extinguishers."
+  },
+  {
+    "word": "approach",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GO NEAR",
+    "ste_example": "IF IT IS NECESSARY TO GO NEAR THE ENGINE EXHAUST, USE EAR PROTECTION.\n",
+    "non_ste_example": "If it is necessary to approach the engine exhaust, use ear protection."
+  },
+  {
+    "word": "appropriate",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "APPLICABLE (adj)",
+    "ste_example": "LOCK THE WASHER WITH THE APPLICABLE TABS.\n",
+    "non_ste_example": "Lock the washer with the appropriate tabs."
+  },
+  {
+    "word": "APPROVAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "That which permits a person or a thing to do something",
+    "ste_example": "BEFORE YOU REPAIR THIS UNIT, GET THE APPROVAL OF THE MANUFACTURER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "approve",
+    "part_of_speech": "v",
+    "meaning_alternatives": "APPROVAL (n)",
+    "ste_example": "APPROVAL FROM THE DESIGN AUTHORITY IS MANDATORY FOR ALL MODIFICATIONS.\n",
+    "non_ste_example": "All modifications must be approved by the Design Authority."
+  },
+  {
+    "word": "APPROVED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Permitted by an authority",
+    "ste_example": "DO THE PROCEDURE IN AN APPROVED AREA.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "APPROXIMATE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Almost correct or accurate",
+    "ste_example": "AN APPROXIMATE VALUE IS SATISFACTORY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "APPROXIMATELY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "Almost correct or accurate",
+    "ste_example": "DRAIN APPROXIMATELY 2 LITERS OF FUEL.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AREA",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A specified surface or location",
+    "ste_example": "DO NOT SMOKE IN THE WORK AREA.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "arise",
+    "part_of_speech": "v",
+    "meaning_alternatives": "OCCUR (v)",
+    "ste_example": "SHOCK LOADING OF THE ENGINE CAN OCCUR DURING A HEAVY LANDING.\n",
+    "non_ste_example": "Shock loading of the engine can arise from a heavy landing."
+  },
+  {
+    "word": "arise",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CAUSE (v)",
+    "ste_example": "A HEAVY LANDING CAN CAUSE SHOCK LOADING OF THE ENGINE.\n",
+    "non_ste_example": "Shock loading of the engine can arise from a heavy landing."
+  },
+  {
+    "word": "ARM",
+    "part_of_speech": "v, ARMS",
+    "meaning_alternatives": "1. To install armaments",
+    "ste_example": "ARM THE AIRCRAFT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "arrive",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GET (v)",
+    "ste_example": "TO GET THE CORRECT VALUE, SET THE SWITCH TO POSITION 2.\n",
+    "non_ste_example": "To arrive at the correct value, set the switch to position 2."
+  },
+  {
+    "word": "ARROW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A mark that has a point to show direction",
+    "ste_example": "MAKE SURE THAT THE ARROW POINTS IN THE DIRECTION OF THE FUEL FLOW.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "article",
+    "part_of_speech": "n",
+    "meaning_alternatives": "OBJECT (n)",
+    "ste_example": "MAKE SURE THAT THERE ARE NO LOOSE OBJECTS IN THE ENGINE AIR INTAKES.\n",
+    "non_ste_example": "Ensure that there are no loose articles in the engine air intakes."
+  },
+  {
+    "word": "AS",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "In the manner of, to the same quantity, equally",
+    "ste_example": "DO NOT USE THE CYLINDER AS A SUPPORT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "BECAUSE (conj)",
+    "ste_example": "THE PUMP DID NOT OPERATE BECAUSE THE SHAFT WAS BROKEN.\n",
+    "non_ste_example": "The pump did not operate as the shaft was broken."
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "WHILE (conj)",
+    "ste_example": "WHILE YOU DO EACH STEP OF THE VALVE TEST, MAKE SURE THAT THERE IS NO LEAKAGE.\n",
+    "non_ste_example": "As you do each step of the valve test, make sure that there is no leakage."
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "AS FOLLOWS",
+    "ste_example": "ASSEMBLE THE VALVE AS FOLLOWS:\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "AS NECESSARY",
+    "ste_example": "SET THE LENGTH OF THE CONTROL ROD AS NECESSARY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "AS SHOWN",
+    "ste_example": "MEASURE THE DEPTH OF THE DENT AS SHOWN IN FIGURE 4.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AS ... AS",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "Construction used to show comparison or relation",
+    "ste_example": "MOVE THE LEVER AS FAST AS POSSIBLE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ask",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL THE DRIVER TO SET THE SWITCH TO OFF.\n",
+    "non_ste_example": "Ask the driver to set the switch to off."
+  },
+  {
+    "word": "ask",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SPEAK (v)",
+    "ste_example": "SPEAK TO THE LOCAL AIR TRAFFIC CONTROLLER.\n",
+    "non_ste_example": "Ask the local air traffic controller."
+  },
+  {
+    "word": "ASSEMBLE",
+    "part_of_speech": "v, ASSEMBLES, ASSEMBLED, ASSEMBLED",
+    "meaning_alternatives": "To attach, connect, or put together the parts of something",
+    "ste_example": "ASSEMBLE THE VALVE AS FOLLOWS:\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ASSEMBLY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "Items that are connected for a specified function",
+    "ste_example": "REMOVE THE WHEEL BRAKE ASSEMBLY FROM THE AXLE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "assess",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CALCULATE (v)",
+    "ste_example": "CALCULATE THE QUANTITY OF FUEL THAT IS NECESSARY.\n",
+    "non_ste_example": "Assess the quantity of fuel that is necessary."
+  },
+  {
+    "word": "assess",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ESTIMATE (n)",
+    "ste_example": "MAKE AN ESTIMATE OF THE DAMAGE.\n",
+    "non_ste_example": "Assess the damage."
+  },
+  {
+    "word": "assessment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ESTIMATE (n)",
+    "ste_example": "MAKE AN ESTIMATE OF THE DAMAGE.\n",
+    "non_ste_example": "Carry out an assessment of the damage."
+  },
+  {
+    "word": "assessment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CALCULATE (v)",
+    "ste_example": "CALCULATE THE NUMBER OF SHIMS THAT ARE NECESSARY.\n",
+    "non_ste_example": "Do an assessment of the number of shims that are necessary."
+  },
+  {
+    "word": "assign",
+    "part_of_speech": "v",
+    "meaning_alternatives": "GIVE (v)",
+    "ste_example": "GIVE A CODE TO EACH CONNECTOR.\n",
+    "non_ste_example": "Assign a code to each connector."
+  },
+  {
+    "word": "assist",
+    "part_of_speech": "v",
+    "meaning_alternatives": "HELP (v)",
+    "ste_example": "KEEP THE DATA TO HELP YOU WITH SUBSEQUENT PROCEDURES.\n",
+    "non_ste_example": "Keep the data to assist subsequent procedures."
+  },
+  {
+    "word": "assistance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "AID (n)",
+    "ste_example": "FOR THIS STEP, MAKE SURE THAT YOU HAVE THE AID OF ONE MORE PERSON.\n",
+    "non_ste_example": "For this step, you must have the assistance of one more person."
+  },
+  {
+    "word": "assistance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "HELP (v)",
+    "ste_example": "FOR THIS STEP, MAKE SURE THAT ONE PERSON HELPS YOU.\n",
+    "non_ste_example": "For this step, you must have the assistance of one person."
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "CORRECT (adj)",
+    "ste_example": "INSTALL THE DUMP VALVE AND THE CORRECT GASKET.\n",
+    "non_ste_example": "Install the dump valve with the associated gasket."
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "RELATED (adj)",
+    "ste_example": "REMOVE THE PANELS FROM THE RELATED DOORS.\n",
+    "non_ste_example": "Remove the panels from the associated doors."
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ITS (adj)",
+    "ste_example": "REMOVE THE BOLT AND ITS WASHER.\n",
+    "non_ste_example": "Remove the bolt and the associated washer."
+  },
+  {
+    "word": "associated",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "THEIR (adj)",
+    "ste_example": "REMOVE THE EIGHT BOLTS AND THEIR WASHERS.\n",
+    "non_ste_example": "Remove the eight bolts and the associated washers."
+  },
+  {
+    "word": "assume",
+    "part_of_speech": "v",
+    "meaning_alternatives": "THINK (v)",
+    "ste_example": "IF YOU THINK THAT YOU CAN REPAIR THE DAMAGE, REFER TO THE REPAIR SECTION.\n",
+    "non_ste_example": "If damage is assumed to be repairable, refer to the repair section."
+  },
+  {
+    "word": "ATTACH",
+    "part_of_speech": "v, ATTACHES, ATTACHED, ATTACHED",
+    "meaning_alternatives": "To stay together or to cause different items to stay together",
+    "ste_example": "MAKE SURE THAT THE LABEL FULLY ATTACHES TO THE SURFACE AND THAT THERE ARE NO BUBBLES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "ATTACH",
+    "part_of_speech": "v, ATTACHES, ATTACHED, ATTACHED",
+    "meaning_alternatives": "To stay together or to cause different items to stay together",
+    "ste_example": "TEMPORARILY ATTACH THE CABLE TO THE ADJACENT STRUCTURE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "audible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "HEAR (v)",
+    "ste_example": "IF YOU CANNOT HEAR THE ALARM, ADJUST THE VOLUME CONTROL.\n",
+    "non_ste_example": "If the alarm is not audible, adjust the volume control."
+  },
+  {
+    "word": "audible",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "LISTEN (v)",
+    "ste_example": "LISTEN FOR AIR LEAKAGE FROM THE LINES.\n",
+    "non_ste_example": "Check the lines for audible air leakage."
+  },
+  {
+    "word": "augment",
+    "part_of_speech": "v",
+    "meaning_alternatives": "INCREASE (v)",
+    "ste_example": "A MIXTURE OF WATER AND METHANOL INCREASES THE POWER OF THE ENGINE.\n",
+    "non_ste_example": "A mixture of water and methanol augments the power of the engine."
+  },
+  {
+    "word": "aurally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "LISTEN (v)",
+    "ste_example": "LISTEN TO MAKE SURE THAT THE FLUID FLOWS.\n",
+    "non_ste_example": "Check aurally to ensure fluid flow."
+  },
+  {
+    "word": "aurally",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "HEAR (v)",
+    "ste_example": "YOU CAN HEAR THE WARNING IN THE COCKPIT.\n",
+    "non_ste_example": "The warning is given aurally in the cockpit."
+  },
+  {
+    "word": "authentic",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ACCURATE (adj)",
+    "ste_example": "IF THE ADJUSTMENT OF THE STOPS IS NOT CORRECT, THE RESULTS OF THE TEST WILL NOT BE ACCURATE.\n",
+    "non_ste_example": "If the adjustment of the stops is not correct, the results of the test will not be authentic."
+  },
+  {
+    "word": "AUTHORITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "An official organization that gives approval to something",
+    "ste_example": "BEFORE YOU CHANGE THE PROCEDURE, GET THE APPROVAL OF THE DESIGN AUTHORITY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "authorized",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "APPROVED (adj)",
+    "ste_example": "ONLY APPROVED PERSONS ARE PERMITTED TO STAY IN THIS AREA.\n",
+    "non_ste_example": "Only authorized persons are permitted to stay in this area."
+  },
+  {
+    "word": "AUTOMATIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That operates without other input",
+    "ste_example": "THE AUTOMATIC SYSTEM WILL OPEN THE DOORS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AUTOMATICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "That operates without other input",
+    "ste_example": "THE FUEL FLOW STOPS AUTOMATICALLY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AUXILIARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "1. That operates in a secondary function",
+    "ste_example": "LUBRICANTS FOR THE ENGINE AND THE AUXILIARY EQUIPMENT ARE THE SAME.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AUXILIARY",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "2. That gives help",
+    "ste_example": "USE AUXILIARY SCREWS TO ASSEMBLE THE UNIT TEMPORARILY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AVAILABLE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Prepared or supplied for you to use",
+    "ste_example": "IF ELECTRICAL POWER IS AVAILABLE, DO A CONTINUITY CHECK.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "avert",
+    "part_of_speech": "v",
+    "meaning_alternatives": "PREVENT (v)",
+    "ste_example": "IF THE MICROSWITCH BECOMES UNSERVICEABLE, DEACTIVATE THE ACTUATOR TO PREVENT DAMAGE TO THE VALVE.\n",
+    "non_ste_example": "If the microswitch becomes unserviceable, deactivate the actuator to avert damage to the valve."
+  },
+  {
+    "word": "avoid",
+    "part_of_speech": "v",
+    "meaning_alternatives": "PREVENT (v)",
+    "ste_example": "TURN THE CONTROLS SLOWLY TO PREVENT DAMAGE.\n",
+    "non_ste_example": "Turn the controls slowly to avoid damage."
+  },
+  {
+    "word": "avoid",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DO NOT",
+    "ste_example": "DO NOT PUSH ON THE SEALS.\n",
+    "non_ste_example": "Avoid pushing on the seals."
+  },
+  {
+    "word": "aware",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "KNOW (v)",
+    "ste_example": "ALL PERSONNEL MUST KNOW THE HEALTH RISKS.\n",
+    "non_ste_example": "All personnel must be aware of the health risks."
+  },
+  {
+    "word": "aware",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL ALL PERSONNEL ABOUT THE NEW RULES.\n",
+    "non_ste_example": "All personnel must be aware of the new rules."
+  },
+  {
+    "word": "AWAY FROM",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "In or to a different position or direction",
+    "ste_example": "DO THE WORK IN AN AREA AWAY FROM EQUIPMENT OR METAL FRAME BUILDINGS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AXIAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Related to an axis",
+    "ste_example": "DO STEPS 1 THRU 4 TO MAKE SURE THAT NO AXIAL LOAD IS ON THE ROD.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "AXIALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "Related to an axis",
+    "ste_example": "APPLY THE LOAD AXIALLY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "back",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "REAR (adj)",
+    "ste_example": "DISCONNECT THE CABLE FROM THE REAR SIDE OF THE INSTRUMENT.\n",
+    "non_ste_example": "Disconnect the cable from the back side of the instrument."
+  },
+  {
+    "word": "BACK",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "To an initial condition",
+    "ste_example": "MOVE THE ENGINE THROTTLE BACK TO 60% RPM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "back",
+    "part_of_speech": "n",
+    "meaning_alternatives": "REAR (n)",
+    "ste_example": "THE CONTROL UNIT IS AT THE REAR.\n",
+    "non_ste_example": "The control unit is at the back."
+  },
+  {
+    "word": "back and forth",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "DIRECTION (n)",
+    "ste_example": "MOVE THE SLEEVE IN THE PISTON TO ONE DIRECTION AND THEN BACK AGAIN.\n",
+    "non_ste_example": "Move the sleeve back and forth in the piston."
+  },
+  {
+    "word": "back off",
+    "part_of_speech": "v",
+    "meaning_alternatives": "LOOSEN (v)",
+    "ste_example": "DO NOT LOOSEN THE NUT TO ALIGN IT.\n",
+    "non_ste_example": "Do not back off the nut to obtain alignment."
+  },
+  {
+    "word": "backup",
+    "part_of_speech": "n",
+    "meaning_alternatives": "EMERGENCY (n)",
+    "ste_example": "IN AN EMERGENCY, THE ONE-SHOT BATTERY SUPPLIES DC POWER.\n",
+    "non_ste_example": "The one-shot battery is a backup for the DC electrical supply."
+  },
+  {
+    "word": "backup",
+    "part_of_speech": "n",
+    "meaning_alternatives": "AUXILIARY (adj)",
+    "ste_example": "USE AUXILIary SCREWS TO ASSEMBLE THE UNIT TEMPORARILY.\n",
+    "non_ste_example": "Use some screws as a backup to assemble the unit temporarily."
+  },
+  {
+    "word": "backward",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "REARWARD (adv)",
+    "ste_example": "MOVE THE LEVER REARWARD.\n",
+    "non_ste_example": "Move the lever backward."
+  },
+  {
+    "word": "BAD",
+    "part_of_speech": "adj (WORSE, WORST)",
+    "meaning_alternatives": "Not satisfactory",
+    "ste_example": "REFER TO CHAPTER 6 FOR INSTRUCTIONS ABOUT HOW TO PARK IN BAD WEATHER CONDITIONS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BAD",
+    "part_of_speech": "adj (WORSE, WORST)",
+    "meaning_alternatives": "Not satisfactory",
+    "ste_example": "IF THE LENGTH OF THE CRACK IS MORE THAN THE PERMITTED LIMIT, REPLACE THE PART.\n",
+    "non_ste_example": "If the crack is bad, replace the part."
+  },
+  {
+    "word": "badly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "INCORRECTLY (adv)",
+    "ste_example": "IF THE SLEEVE IS INCORRECTLY ATTACHED, ADJUST IT.\n",
+    "non_ste_example": "If the sleeve is badly attached, adjust it."
+  },
+  {
+    "word": "badly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "UNSATISFACTORILY (adv)",
+    "ste_example": "DISCARD ALL SEALS WHICH ARE UNSATISFACTORILY BONDED.\n",
+    "non_ste_example": "Discard all seals which are badly bonded."
+  },
+  {
+    "word": "badly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "DECREASE (v)",
+    "ste_example": "FUEL LEAKS CAN DECREASE ENGINE PERFORMANCE.\n",
+    "non_ste_example": "A fuel leak can cause the engine to operate badly."
+  },
+  {
+    "word": "BALANCE",
+    "part_of_speech": "v, BALANCES, BALANCED, BALANCED",
+    "meaning_alternatives": "To make equal",
+    "ste_example": "BALANCE THE ELECTRICAL LOADS ON EACH GENERATOR.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "bank",
+    "part_of_speech": "v",
+    "meaning_alternatives": "BANK (TN)",
+    "ste_example": "THE V-BARS GIVE THE INDICATION FOR A BANK.\n",
+    "non_ste_example": "The V-BARS indicate the command to bank."
+  },
+  {
+    "word": "BARE",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Without a surface layer or protection",
+    "ste_example": "BARE METAL SURFACES ARE USUALLY SATISFACTORY FOR AN ELECTRICAL BOND.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "bared",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "BARE (adj)",
+    "ste_example": "GIVE TEMPORARY PROTECTION TO AREAS OF BARE METAL.\n",
+    "non_ste_example": "Give temporary protection to areas of bared metal."
+  },
+  {
+    "word": "base",
+    "part_of_speech": "n",
+    "meaning_alternatives": "BOTTOM (n)",
+    "ste_example": "MAKE SURE THAT THE TWO SPIGOTS AT THE BOTTOM OF THE UNIT ENGAGE.\n",
+    "non_ste_example": "Make sure that the two spigots at the base of the unit engage."
+  },
+  {
+    "word": "base",
+    "part_of_speech": "v",
+    "meaning_alternatives": "USE (v)",
+    "ste_example": "USE THE TORQUE VALUES GIVEN IN CHAPTER 10.\n",
+    "non_ste_example": "Base the torque values on those given in Chapter 10."
+  },
+  {
+    "word": "BASIC",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Approved minimum",
+    "ste_example": "THIS MODIFICATION CHANGES THE BASIC CONFIGURATION OF THE SYSTEM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BE",
+    "part_of_speech": "v IS, WAS, (also ARE, WERE)",
+    "meaning_alternatives": "1. To occur, exist",
+    "ste_example": "IF THERE IS CORROSION ON THE PUMP VANES, REPLACE THE PUMP.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BE",
+    "part_of_speech": "v IS, WAS, (also ARE, WERE)",
+    "meaning_alternatives": "2. To have a property, to be equal to",
+    "ste_example": "ACID SOLUTIONS ARE DANGEROUS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BECAUSE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "As a result of",
+    "ste_example": "BECAUSE THE FLUID LEVEL IS INCORRECT, THE SYSTEM WILL NOT OPERATE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BECAUSE OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "As a result of",
+    "ste_example": "IF YOU CANNOT REMOVE A BOLT BECAUSE OF CORROSION, APPLY PENETRATING OIL.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BECOME",
+    "part_of_speech": "v, BECOMES, BECAME",
+    "meaning_alternatives": "To come to be",
+    "ste_example": "THE SCREEN BECOMES AVAILABLE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BEFORE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "That precedes a specified time, sequence, or operation",
+    "ste_example": "BEFORE YOU DISCONNECT THE COMPONENTS, BLEED THE SYSTEM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BEFORE",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "That precedes a specified time, sequence, or operation",
+    "ste_example": "THE BAR MOVES DOWN BEFORE 20 SECONDS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "begin",
+    "part_of_speech": "v",
+    "meaning_alternatives": "START (v)",
+    "ste_example": "INCREASE THE PRESSURE UNTIL THE FLOW STARTS AGAIN.\n",
+    "non_ste_example": "Increase pressure until the flow begins again."
+  },
+  {
+    "word": "beginning",
+    "part_of_speech": "n",
+    "meaning_alternatives": "START (n)",
+    "ste_example": "YOU CAN GET SLOW MOVEMENT AT THE START.\n",
+    "non_ste_example": "You can get slow movement at the beginning."
+  },
+  {
+    "word": "beginning",
+    "part_of_speech": "n",
+    "meaning_alternatives": "SOURCE (n)",
+    "ste_example": "FIND THE SOURCE OF THE FUEL LEAKAGE.\n",
+    "non_ste_example": "Find the beginning of the fuel leak."
+  },
+  {
+    "word": "beginning",
+    "part_of_speech": "n",
+    "meaning_alternatives": "START (v)",
+    "ste_example": "WHEN THE LEVER STARTS TO MOVE, THE MICROSWITCH OPERATES.\n",
+    "non_ste_example": "At the beginning of the lever movement, the microswitch will operate."
+  },
+  {
+    "word": "BEHIND",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "In a position at the rear of",
+    "ste_example": "THE PUMP IS INSTALLED BEHIND THE HYDRAULIC MOTOR.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "below",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "FOLLOW (v)",
+    "ste_example": "OBEY THE SAFETY PRECAUTIONS THAT FOLLOW:\n",
+    "non_ste_example": "Obey the safety precautions below:"
+  },
+  {
+    "word": "below",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "THESE (adj)",
+    "ste_example": "OBEY THESE SAFETY PRECAUTIONS:\n",
+    "non_ste_example": "Obey the safety precautions below:"
+  },
+  {
+    "word": "BELOW",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "In (or to) a position farther down than something",
+    "ste_example": "THE DATE IS WRITTEN BELOW THE CYLINDER NECK.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "beside",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "ADJACENT TO",
+    "ste_example": "THE FUEL PUMP IS ADJACENT TO THE STRUCTURAL SUPPORT.\n",
+    "non_ste_example": "The fuel pump is beside the structural support."
+  },
+  {
+    "word": "BETWEEN",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "Related to something before and after in time or position",
+    "ste_example": "MAKE SURE THAT THE STOPWATCH INDICATION IS BETWEEN 2 AND 4 MINUTES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "beware",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CAREFUL (adj)",
+    "ste_example": "BE CAREFUL OF DANGEROUS VOLTAGES.\n",
+    "non_ste_example": "Beware of dangerous voltages."
+  },
+  {
+    "word": "beyond",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "MORE THAN",
+    "ste_example": "REPLACE ALL COMPONENTS THAT ARE WORN MORE THAN THE MAXIMUM LIMITS.\n",
+    "non_ste_example": "Replace all components that are worn beyond their maximum limits."
+  },
+  {
+    "word": "big",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "LARGE (adj)",
+    "ste_example": "INSTALL THE LARGER BOLTS.\n",
+    "non_ste_example": "Install the bigger bolts."
+  },
+  {
+    "word": "bind",
+    "part_of_speech": "v",
+    "meaning_alternatives": "FREELY (adv)",
+    "ste_example": "MAKE SURE THAT THE VALVES MOVE FREELY.\n",
+    "non_ste_example": "Check that valves do not bind."
+  },
+  {
+    "word": "bind",
+    "part_of_speech": "v",
+    "meaning_alternatives": "WIND AROUND",
+    "ste_example": "WIND TWO LAYERS OF TAPE AROUND THE PIPE JOINTS.\n",
+    "non_ste_example": "Bind the pipe joints with two layers of tape."
+  },
+  {
+    "word": "blank",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SEAL (v)",
+    "ste_example": "SEAL THE HOSE.\n",
+    "non_ste_example": "Blank the hose."
+  },
+  {
+    "word": "blank",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CAP (TN)",
+    "ste_example": "PUT A CAP ON THE CONNECTOR.\n",
+    "non_ste_example": "Blank the connector."
+  },
+  {
+    "word": "blank",
+    "part_of_speech": "v",
+    "meaning_alternatives": "COVER (TN)",
+    "ste_example": "PUT A COVER ON THE OUTLET PORT.\n",
+    "non_ste_example": "Blank the outlet port."
+  },
+  {
+    "word": "BLEED",
+    "part_of_speech": "v, BLEEDS, BLED, BLED",
+    "meaning_alternatives": "To let a gas out of",
+    "ste_example": "BLEED THE SPEEDBRAKE HYDRAULIC SYSTEM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "blend",
+    "part_of_speech": "v",
+    "meaning_alternatives": "MIX (v)",
+    "ste_example": "MIX THE ADHESIVE WITH THE HARDENER.\n",
+    "non_ste_example": "Blend the adhesive with the hardener."
+  },
+  {
+    "word": "block",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CAUSE A BLOCKAGE",
+    "ste_example": "MAKE SURE THAT THE SEALANT DOES NOT CAUSE A BLOCKAGE OF THE DRAIN.\n",
+    "non_ste_example": "Check that the sealant does not block the drain."
+  },
+  {
+    "word": "BLOCKAGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "That which prevents correct operation",
+    "ste_example": "MAKE SURE THAT THERE IS NO BLOCKAGE OF THE PIPE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BLOCKED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That prevents correct operation",
+    "ste_example": "A BLOCKED OIL JET CAN CAUSE INCORRECT OPERATION.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "blot",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DRY (v)",
+    "ste_example": "DRY THE SURFACE WITH A TOWEL.\n",
+    "non_ste_example": "Blot the surface with a towel."
+  },
+  {
+    "word": "BLOW",
+    "part_of_speech": "v, BLOWS, BLEW, BLOWN",
+    "meaning_alternatives": "To cause gas to move",
+    "ste_example": "BLOW DRY AIR THROUGH THE FEED TUBES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BLUNT",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Not sharp",
+    "ste_example": "REMOVE THE SEALANT WITH A BLUNT SCRAPER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "blunted",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "BLUNT (adj)",
+    "ste_example": "EXAMINE THE STATIC DISCHARGERS FOR BENT AND BLUNT PINS.\n",
+    "non_ste_example": "Inspect the static dischargers for bent and blunted pins."
+  },
+  {
+    "word": "bolt",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ATTACH (v) (WITH A BOLT [TN] OR BOLTS [TN])",
+    "ste_example": "ATTACH THE TRACK TO THE CHANNELS WITH THE BOLTS.\n",
+    "non_ste_example": "Bolt the track to the channels."
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "n",
+    "meaning_alternatives": "1. A connection between structural components for electrical continuity",
+    "ste_example": "DO A RESISTANCE CHECK OF THE PRIMARY BONDS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "n",
+    "meaning_alternatives": "2. A firm connection with another material",
+    "ste_example": "MAKE SURE THAT THE BOND BETWEEN THE HONEYCOMB CORE AND THE SKIN IS CORRECT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "v, BONDS, BONDED, BONDED",
+    "meaning_alternatives": "1. To make an electrical bond",
+    "ste_example": "THE STATIC DISCHARGER IS ELECTRICALLY BONDED TO THE FRAME.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "v, BONDS, BONDED, BONDED",
+    "meaning_alternatives": "2. To attach firmly or become firmly attached with another material",
+    "ste_example": "IF THE FILLER BONDS TO THE TOOL, MAKE THE TOOL MOIST WITH COLD WATER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "v, BONDS, BONDED, BONDED",
+    "meaning_alternatives": "2. To attach firmly or become firmly attached with another material",
+    "ste_example": "WHEN YOU BOND THE MATERIALS, APPLY A THIRD LAYER OF ADHESIVE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "both",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "THE TWO (TN)",
+    "ste_example": "ATTACH THE TWO ENDS OF THE HOSE.\n",
+    "non_ste_example": "Attach both ends of the hose."
+  },
+  {
+    "word": "BOTTOM",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That is lowermost",
+    "ste_example": "REMOVE THE BOTTOM BOLT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BOTTOM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The lowermost position",
+    "ste_example": "THE DRAIN PLUG IS AT THE BOTTOM OF THE UNIT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "bottom",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TOUCH (v)",
+    "ste_example": "OPEN THE DOOR UNTIL IT TOUCHES THE FLOOR.\n",
+    "non_ste_example": "Open the door until it bottoms on the floor."
+  },
+  {
+    "word": "bounds",
+    "part_of_speech": "n",
+    "meaning_alternatives": "LIMIT (n)",
+    "ste_example": "MAKE SURE THAT THE CLEARANCE IS IN THE LIMITS.\n",
+    "non_ste_example": "Make sure that the clearance is in bounds."
+  },
+  {
+    "word": "brace",
+    "part_of_speech": "v",
+    "meaning_alternatives": "HOLD (v)",
+    "ste_example": "SUPPORT STRUTS HOLD THE FLOOR STRUCTURE IN POSITION.\n",
+    "non_ste_example": "Support struts brace the floor structure."
+  },
+  {
+    "word": "brace",
+    "part_of_speech": "v",
+    "meaning_alternatives": "STRONG (adj)",
+    "ste_example": "REINFORCEMENT PLATES MAKE THE LAP JOINTS STRONGER.\n",
+    "non_ste_example": "Reinforcement plates brace the lap joints."
+  },
+  {
+    "word": "branch",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DIVIDE (v)",
+    "ste_example": "THE PRESSURE LINES DIVIDE IN DIFFERENT DIRECTIONS.\n",
+    "non_ste_example": "The pressure lines branch in different directions."
+  },
+  {
+    "word": "breadth",
+    "part_of_speech": "n",
+    "meaning_alternatives": "WIDTH (n)",
+    "ste_example": "THE WIDTH OF THE MATERIAL MUST BE LARGER THAN 10 mm.\n",
+    "non_ste_example": "The breadth of the material must be larger than 10 mm."
+  },
+  {
+    "word": "break",
+    "part_of_speech": "n",
+    "meaning_alternatives": "STOP (v)",
+    "ste_example": "IF THE TRANSMISSION STOPS, CANCEL THE TEST.\n",
+    "non_ste_example": "If there is a break in the transmission, cancel the test."
+  },
+  {
+    "word": "BREAK",
+    "part_of_speech": "v, BREAKS, BROKE",
+    "meaning_alternatives": "To cause to separate or become separated into parts by force",
+    "ste_example": "BREAK THE BOND OF THE SEALANT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BRIGHTLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "In a bright manner",
+    "ste_example": "FROM DIM TO BRIGHT.\nTHE LIGHTS COME ON BRIGHTLY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "brilliance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "INTENSITY (n)",
+    "ste_example": "SET THE INTENSITY TO THE MINIMUM.\n",
+    "non_ste_example": "Set the brilliance to the minimum."
+  },
+  {
+    "word": "build",
+    "part_of_speech": "n",
+    "meaning_alternatives": "STRUCTURE (n)",
+    "ste_example": "THE WING STRUCTURE GIVES MAXIMUM FUEL CAPACITY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "build",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ASSEMBLE (v)",
+    "ste_example": "ASSEMBLE THE UNIT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "bump",
+    "part_of_speech": "v",
+    "meaning_alternatives": "HIT (v)",
+    "ste_example": "THE FUELING HOSE MUST NOT HIT THE EDGE OF THE TANK.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BURN",
+    "part_of_speech": "v, BURNS, BURNED, BURNED",
+    "meaning_alternatives": "1. To cause or undergo combustion",
+    "ste_example": "THE TURBINE BURNS FUEL.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "bring",
+    "part_of_speech": "v",
+    "meaning_alternatives": "MOVE (v)",
+    "ste_example": "MOVE THE PANEL INTO POSITION.\n",
+    "non_ste_example": "Bring the panel into place."
+  },
+  {
+    "word": "bring",
+    "part_of_speech": "v",
+    "meaning_alternatives": "PUT (v)",
+    "ste_example": "PUT THE PANEL IN POSITION.\n",
+    "non_ste_example": "Bring the panel into place."
+  },
+  {
+    "word": "briskly",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "QUICKLY (adv)",
+    "ste_example": "RUB THE SURFACE QUICKLY WITH A SOFT, DRY CLOTH.\n",
+    "non_ste_example": "Rub the surface briskly with a soft, dry cloth."
+  },
+  {
+    "word": "broadcast",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TRANSMIT (v)",
+    "ste_example": "TRANSMIT THE DATA ON THE TWO CHANNELS.\n",
+    "non_ste_example": "Broadcast the data on both channels."
+  },
+  {
+    "word": "brush",
+    "part_of_speech": "v",
+    "meaning_alternatives": "BRUSH (TN)",
+    "ste_example": "CLEAN THE FILTER ELEMENT WITH A BRUSH.\n",
+    "non_ste_example": "Brush the filter element to clean it."
+  },
+  {
+    "word": "brush",
+    "part_of_speech": "v",
+    "meaning_alternatives": "USE A BRUSH",
+    "ste_example": "USE A BRUSH TO CLEAN THE FILTER ELEMENT.\n",
+    "non_ste_example": "Brush the filter element to clean it."
+  },
+  {
+    "word": "brush on",
+    "part_of_speech": "v",
+    "meaning_alternatives": "BRUSH (TN)",
+    "ste_example": "APPLY THE PAINT WITH A BRUSH.\n",
+    "non_ste_example": "Brush the paint on."
+  },
+  {
+    "word": "BUBBLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A small quantity of gas in a liquid or a solid",
+    "ste_example": "ADJUST THE CLINOMETER UNTIL THE BUBBLE IS IN THE CENTER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "build",
+    "part_of_speech": "n",
+    "meaning_alternatives": "STRUCTURE (n)",
+    "ste_example": "THE WING STRUCTURE GIVES MAXIMUM FUEL CAPACITY.\n",
+    "non_ste_example": "The build of the wing allows maximum fuel storage."
+  },
+  {
+    "word": "build",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ASSEMBLE (v)",
+    "ste_example": "ASSEMBLE THE UNIT.\n",
+    "non_ste_example": "Build the unit."
+  },
+  {
+    "word": "bump",
+    "part_of_speech": "v",
+    "meaning_alternatives": "HIT (v)",
+    "ste_example": "THE FUELING HOSE MUST NOT HIT THE EDGE OF THE TANK.\n",
+    "non_ste_example": "The fueling hose must not bump the edge of the tank."
+  },
+  {
+    "word": "BURN",
+    "part_of_speech": "v, BURNS, BURNED, BURNED",
+    "meaning_alternatives": "1. To cause or undergo combustion",
+    "ste_example": "THE TURBINE BURNS FUEL.\nTHE SEALANT BURNS AT 109 DEG. F.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "BURN",
+    "part_of_speech": "v, BURNS, BURNED, BURNED",
+    "meaning_alternatives": "2. To cause injury or damage through heat",
+    "ste_example": "HOT SURFACES CAN BURN YOU.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "burst",
+    "part_of_speech": "v",
+    "meaning_alternatives": "BREAK (v)",
+    "ste_example": "IF THE DISK BREAKS, STOP THE SUPPLY.\n",
+    "non_ste_example": "If the disk bursts, switch off the supply."
+  },
+  {
+    "word": "BUT",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "On the contrary",
+    "ste_example": "TIGHTEN THE NUTS, BUT DO NOT TORQUE THEM AT THIS TIME.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "butt",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TOUCH (v)",
+    "ste_example": "THE WIRE MUST TOUCH THE REAR OF THE CONTACT.\n",
+    "non_ste_example": "The wire must butt against the rear of the contact."
+  },
+  {
+    "word": "BY",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "Mathematical function word",
+    "ste_example": "DIVIDE THE VALUE BY TWO.\nINCREASE THE TEMPERATURE BY 10 DEGREES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "by means of",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "WITH (prep)",
+    "ste_example": "PRESSURIZE THE SYSTEM TO 150 bar WITH THE HAND PUMP.\n",
+    "non_ste_example": "By means of the hand pump, pressurize the system to 150 bar."
+  },
+  {
+    "word": "BYPASS",
+    "part_of_speech": "v, BYPASSES, BYPASSED, BYPASSED",
+    "meaning_alternatives": "To change a circuit so that it goes past something instead of through it",
+    "ste_example": "IN THIS CONFIGURATION, THE HYDRAULIC PRESSURE BYPASSES THE VALVE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CALCULATE",
+    "part_of_speech": "v, CALCULATES, CALCULATED, CALCULATED",
+    "meaning_alternatives": "To find a result by mathematics",
+    "ste_example": "CALCULATE THE PERCENTAGE WITH THE APPLICABLE FORMULA.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "calculation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CALCULATE (v)",
+    "ste_example": "THE SYSTEM CALCULATES DATA THAT ARE APPLICABLE ONLY TO A TYPE B UNIT.\n",
+    "non_ste_example": "Data from the system calculations apply only to a Type B unit."
+  },
+  {
+    "word": "CALIBRATE",
+    "part_of_speech": "v, CALIBRATES, CALIBRATED, CALIBRATED",
+    "meaning_alternatives": "To measure and adjust the precision of something",
+    "ste_example": "CALIBRATE THE THERMOMETER TO THE CELSIUS SCALE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CALIBRATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The procedure that calibrates",
+    "ste_example": "WRITE THE RESULTS OF THE CALIBRATION ON THE CORRECTION CHART.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "call",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL THE RAMP AGENT TO REMOVE THE CHOCKS.\n",
+    "non_ste_example": "Call the ramp agent to remove the chocks."
+  },
+  {
+    "word": "CAN",
+    "part_of_speech": "v CAN, COULD",
+    "meaning_alternatives": "Auxiliary modal verb that means to be possible, to be able to, or to be permitted to",
+    "ste_example": "A MIXTURE OF FUEL AND OXYGEN CAN CAUSE AN EXPLOSION.\nYOU CAN CLEAN THE DRAIN HOLES WITH THE CLEANING TOOL.\nYOU CAN OPERATE THE VEHICLE AFTER THE INSPECTION IS COMPLETED.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CAN",
+    "part_of_speech": "v CAN, COULD",
+    "meaning_alternatives": "Do not use COULD (v) to show possibility",
+    "ste_example": "IF YOU DO NOT OBEY THIS WARNING, AN EXPLOSION CAN OCCUR.\n",
+    "non_ste_example": "If you do not obey this warning, an explosion could occur."
+  },
+  {
+    "word": "CANCEL",
+    "part_of_speech": "v, CANCELS, CANCELED, CANCELED",
+    "meaning_alternatives": "1. To do the necessary steps to stop a process",
+    "ste_example": "IF YOU ACCIDENTALLY PUSH THE SWITCH, CANCEL THE START SEQUENCE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CANCEL",
+    "part_of_speech": "v, CANCELS, CANCELED, CANCELED",
+    "meaning_alternatives": "2. To remove the validity of something",
+    "ste_example": "THIS NEW REVISION AUTOMATICALLY CANCELS THE PREVIOUS ONE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CANNOT",
+    "part_of_speech": "v",
+    "meaning_alternatives": "Auxiliary modal verb that means to not be able to",
+    "ste_example": "THE WHEEL CANNOT MOVE WHEN THE LOCK IS ENGAGED.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "cap",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SEAL (v)",
+    "ste_example": "SEAL ALL THE HOSES.\n",
+    "non_ste_example": "Cap all the hoses."
+  },
+  {
+    "word": "cap",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CAP (TN)",
+    "ste_example": "PUT CAPS ON THE CONNECTORS.\n",
+    "non_ste_example": "Cap the connectors."
+  },
+  {
+    "word": "cap",
+    "part_of_speech": "v",
+    "meaning_alternatives": "COVER (TN)",
+    "ste_example": "PUT A COVER ON THE INLET PORT.\n",
+    "non_ste_example": "Cap the inlet port."
+  },
+  {
+    "word": "capability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "FUNCTION (n)",
+    "ste_example": "THESE FUNCTIONS OPEN THE APPLICABLE GRAPHIC DEVICE.\n",
+    "non_ste_example": "These capabilities open the applicable graphic device."
+  },
+  {
+    "word": "capability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CAN (v)",
+    "ste_example": "THE COMPUTER CAN CALCULATE THE RESULT AUTOMATICALLY.\n",
+    "non_ste_example": "The computer has the capability to calculate the result automatically."
+  },
+  {
+    "word": "capable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "APPROVED (adj)",
+    "ste_example": "AN APPROVED PERSON MUST DO THE IMPORTANT CHECKS.\n",
+    "non_ste_example": "Vital checks are to be carried out by a capable person."
+  },
+  {
+    "word": "capable",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "CAN (v)",
+    "ste_example": "THE POWER UNIT CAN SUPPLY 28 V DC.\n",
+    "non_ste_example": "The power unit is capable of producing 28 V DC."
+  },
+  {
+    "word": "CAPACITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The maximum quantity that something can hold or make",
+    "ste_example": "THE CAPACITY OF THE TANK IS 564 LITERS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "care",
+    "part_of_speech": "n",
+    "meaning_alternatives": "PRECAUTION (n)",
+    "ste_example": "WHEN YOU DO WORK WITH HIGH VOLTAGES, OBEY THE SAFETY PRECAUTIONS.\n",
+    "non_ste_example": "You must take care when you work with high voltages."
+  },
+  {
+    "word": "care",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CAREFUL (adj)",
+    "ste_example": "BE CAREFUL WHEN YOU INSTALL THE NUTS.\n",
+    "non_ste_example": "Take care when installing the nuts."
+  },
+  {
+    "word": "care",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CAREFULLY (adv)",
+    "ste_example": "REMOVE THE GEARBOX CAREFULLY.\n",
+    "non_ste_example": "Remove the gearbox with great care."
+  },
+  {
+    "word": "CAREFUL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "With precaution",
+    "ste_example": "BE CAREFUL WHEN YOU REMOVE THE COVER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CAREFULLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "In a careful manner",
+    "ste_example": "CAREFULLY APPLY A BEAD OF SEALING COMPOUND.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "carry",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TRANSMIT (v)",
+    "ste_example": "THE CABLE TRANSMITS THE ELECTRICAL ENERGY FROM THE IGNITION EXCITER TO THE IGNITER.\n",
+    "non_ste_example": "The cable carries the electrical energy from the ignition exciter to the igniter."
+  },
+  {
+    "word": "carry",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TRANSPORT (TN)",
+    "ste_example": "THIS VEHICLE IS FOR THE TRANSPORT OF FIVE PASSENGERS.\n",
+    "non_ste_example": "This vehicle is meant to carry five passengers."
+  },
+  {
+    "word": "carry out",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DO (v)",
+    "ste_example": "DO THE LEAK TEST.\n",
+    "non_ste_example": "Carry out the leak test."
+  },
+  {
+    "word": "CATCH",
+    "part_of_speech": "v, CATCHES, CAUGHT, CAUGHT",
+    "meaning_alternatives": "To stop or prevent the movement of something",
+    "ste_example": "THE LUG ON THE PANEL OPENING CATCHES THE BOTTOM OF THE DRAWER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CATCH",
+    "part_of_speech": "v, CATCHES, CAUGHT, CAUGHT",
+    "meaning_alternatives": "To stop or prevent the movement of something",
+    "ste_example": "DO NOT LET THE TOOL CATCH ON THE PANEL.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CATCH",
+    "part_of_speech": "v, CATCHES, CAUGHT, CAUGHT",
+    "meaning_alternatives": "COLLECT (v)",
+    "ste_example": "COLLECT THE LEAKAGE IN A GRADUATED BEAKER.\n",
+    "non_ste_example": "Catch the leakage in a graduated beaker."
+  },
+  {
+    "word": "categorize",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CATEGORY (TN)",
+    "ste_example": "THE TESTING EQUIPMENT DIVIDES THE FAULTS INTO CATEGORIES.\n",
+    "non_ste_example": "The testing equipment categorizes the faults."
+  },
+  {
+    "word": "CAUSE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "Something that brings about a result",
+    "ste_example": "DO THE TROUBLESHOOTING PROCEDURE TO FIND THE CAUSE OF THE MALFUNCTION.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CAUSE",
+    "part_of_speech": "v, CAUSES, CAUSED, CAUSED",
+    "meaning_alternatives": "To be the cause of",
+    "ste_example": "METAL OBJECTS CAN CAUSE MAGNETIC INTERFERENCE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "caution",
+    "part_of_speech": "v",
+    "meaning_alternatives": "TELL (v)",
+    "ste_example": "TELL ALL PERSONNEL NOT TO SMOKE NEAR FUEL TANKS.\n",
+    "non_ste_example": "Caution all personnel not to smoke near fuel tanks."
+  },
+  {
+    "word": "cautiously",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "CAREFULLY (adv)",
+    "ste_example": "CAREFULLY FEEL THE HEATER WITH YOUR HANDS TO MAKE SURE THAT IT OPERATES.\n",
+    "non_ste_example": "Cautiously feel the heater with your hands to make sure that it operates."
+  },
+  {
+    "word": "cavity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "HOLE (n)",
+    "ste_example": "FILL THE HOLE WITH RESIN.\n",
+    "non_ste_example": "Fill the cavity with resin."
+  },
+  {
+    "word": "cavity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "SPACE (n)",
+    "ste_example": "FILL THE SPACE BETWEEN THE PATCH AND THE ADJACENT STRUCTURE WITH SEALANT.\n",
+    "non_ste_example": "Fill the cavity between the patch and the adjacent structure with sealant."
+  },
+  {
+    "word": "cease",
+    "part_of_speech": "v",
+    "meaning_alternatives": "STOP (v)",
+    "ste_example": "THE WARNING STOPS AT 17 DEG.\n",
+    "non_ste_example": "The warning ceases at 17 deg."
+  },
+  {
+    "word": "center",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CENTER (TN)",
+    "ste_example": "ALIGN THE PISTON WITH THE CENTER OF THE SLEEVE.\n",
+    "non_ste_example": "Center the piston in the sleeve."
+  },
+  {
+    "word": "centralize",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CENTER (TN)",
+    "ste_example": "SET THE CONTROLS TO THE CENTER POSITION.\n",
+    "non_ste_example": "Centralize the controls."
+  },
+  {
+    "word": "certain",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SURE (adj)",
+    "ste_example": "IF YOU ARE NOT SURE THAT THE RESULTS ARE CORRECT, DO THE TEST AGAIN.\n",
+    "non_ste_example": "If you are not certain that the results are correct, do the test again."
+  },
+  {
+    "word": "certain",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SOME (adj)",
+    "ste_example": "SOME FUNCTIONS ARE NOT AVAILABLE.\n",
+    "non_ste_example": "Certain functions are not available."
+  },
+  {
+    "word": "certain",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SPECIFIED (adj)",
+    "ste_example": "THE SPECIFIED FUNCTIONS ARE NOT AVAILABLE.\n",
+    "non_ste_example": "Certain functions are not available."
+  },
+  {
+    "word": "certify",
+    "part_of_speech": "v",
+    "meaning_alternatives": "WRITE (v)",
+    "ste_example": "WRITE THE CHANGE IN THE LOGBOOK.\n",
+    "non_ste_example": "Certify the change in the logbook."
+  },
+  {
+    "word": "certify",
+    "part_of_speech": "v",
+    "meaning_alternatives": "APPROVAL (n)",
+    "ste_example": "GET APPROVAL FROM YOUR SUPERVISOR FOR THE REPAIR.\n",
+    "non_ste_example": "Get the supervisor to certify the repair."
+  },
+  {
+    "word": "chafe",
+    "part_of_speech": "v",
+    "meaning_alternatives": "RUB (v)",
+    "ste_example": "DO NOT LET THE WIRES RUB.\n",
+    "non_ste_example": "Do not let the wires chafe."
+  },
+  {
+    "word": "chafed",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "WORN (adj)",
+    "ste_example": "EXAMINE THE TUBING FOR WORN AREAS.\n",
+    "non_ste_example": "Examine the tubing for chafed areas."
+  },
+  {
+    "word": "chance (by chance)",
+    "part_of_speech": "n",
+    "meaning_alternatives": "RISK (n)",
+    "ste_example": "IF THERE IS A RISK OF FUEL LEAKAGE, PUT A CONTAINER BELOW THE UNIT.\n",
+    "non_ste_example": "If there is a chance of fuel leakage, put a container below the unit."
+  },
+  {
+    "word": "chance (by chance)",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ACCIDENTALLY (adv)",
+    "ste_example": "IF THE LEVER MOVED ACCIDENTALLY, DO THE TEST AGAIN.\n",
+    "non_ste_example": "If, by chance, the lever moved, do the test again."
+  },
+  {
+    "word": "CHANGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "That which occurs when something changes",
+    "ste_example": "THE COLOR CHANGE SHOWS THAT THE TEMPERATURE IS TOO HIGH.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CHANGE",
+    "part_of_speech": "v, CHANGES, CHANGED, CHANGED",
+    "meaning_alternatives": "To become or to cause to become different",
+    "ste_example": "IF THE HUMIDITY CHANGES FREQUENTLY, PUT A COVER ON THE UNIT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CHANGE",
+    "part_of_speech": "v, CHANGES, CHANGED, CHANGED",
+    "meaning_alternatives": "To become or to cause to become different",
+    "ste_example": "CHANGE THE COLOR OF THE DISPLAY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CHANGE",
+    "part_of_speech": "v, CHANGES, CHANGED, CHANGED",
+    "meaning_alternatives": "REPLACE (v)",
+    "ste_example": "REPLACE THE DAMAGED VALVE.\n",
+    "non_ste_example": "Change the damaged valve."
+  },
+  {
+    "word": "channel",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CHANNEL (TN)",
+    "ste_example": "INSTALL THE WIRES IN THE CHANNEL ALONG THE HOUSING.\n",
+    "non_ste_example": "Channel the wires along the housing."
+  },
+  {
+    "word": "characteristic",
+    "part_of_speech": "n",
+    "meaning_alternatives": "PROPERTY (n)",
+    "ste_example": "THE PROPERTIES OF THESE SEALANTS PREVENT CORROSION.\n",
+    "non_ste_example": "The characteristics of these sealants prevent corrosion."
+  },
+  {
+    "word": "characteristic",
+    "part_of_speech": "n",
+    "meaning_alternatives": "QUALITY (n)",
+    "ste_example": "DO NOT USE THIS MATERIAL BECAUSE IT DOES NOT HAVE THE NECESSARY QUALITIES.\n",
+    "non_ste_example": "Do not use this material because it doesn't have the necessary characteristics."
+  },
+  {
+    "word": "CHARGE",
+    "part_of_speech": "v, CHARGES, CHARGED, CHARGED",
+    "meaning_alternatives": "To accumulate or add electrical energy",
+    "ste_example": "CHARGE THE BATTERY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CHARGE",
+    "part_of_speech": "v, CHARGES, CHARGED, CHARGED",
+    "meaning_alternatives": "To accumulate or add electrical energy",
+    "ste_example": "MAKE SURE THAT THE BATTERY CHARGES.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CHARGE",
+    "part_of_speech": "v, CHARGES, CHARGED, CHARGED",
+    "meaning_alternatives": "FILL (v)",
+    "ste_example": "FILL THE TANK WITH 10 LITERS OF METHANOL.\n",
+    "non_ste_example": "Charge the tank with 10 liters of methanol."
+  },
+  {
+    "word": "CHARGE",
+    "part_of_speech": "v, CHARGES, CHARGED, CHARGED",
+    "meaning_alternatives": "PRESSURIZE (v)",
+    "ste_example": "PRESSURIZE THE ACCUMULATOR WITH NITROGEN.\n",
+    "non_ste_example": "Charge the accumulator with nitrogen."
+  },
+  {
+    "word": "CHECK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The procedure you do to make sure that something operates",
+    "ste_example": "DO A CHECK OF THE HYDRAULIC SYSTEM.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "check",
+    "part_of_speech": "v",
+    "meaning_alternatives": "MAKE SURE (v)",
+    "ste_example": "MAKE SURE THAT IT IS SAFE TO SUPPLY ELECTRICAL POWER.\n",
+    "non_ste_example": "Check that it is safe to supply electrical power."
+  },
+  {
+    "word": "check",
+    "part_of_speech": "v",
+    "meaning_alternatives": "MEASURE (v)",
+    "ste_example": "MEASURE THE DISTANCE BETWEEN THE SURFACES.\n",
+    "non_ste_example": "Check the distance between the surfaces."
+  },
+  {
+    "word": "check",
+    "part_of_speech": "v",
+    "meaning_alternatives": "EXAMINE (v)",
+    "ste_example": "EXAMINE THE CASTING FOR CORROSION.\n",
+    "non_ste_example": "Check the casting for corrosion."
+  },
+  {
+    "word": "check",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CHECK (n)",
+    "ste_example": "DO A LEAKAGE CHECK OF THE VALVE.\n",
+    "non_ste_example": "Check the valve for leakage."
+  },
+  {
+    "word": "CHEMICAL",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Related to a chemical",
+    "ste_example": "REMOVE THE CORROSION WITH AN APPROVED CHEMICAL COMPOUND.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CHEMICALLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "Related to a chemical",
+    "ste_example": "REMOVE CORROSION CHEMICALLY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "chip",
+    "part_of_speech": "n",
+    "meaning_alternatives": "PARTICLE (n)",
+    "ste_example": "EXAMINE THE FILTER ELEMENT FOR METAL PARTICLES.\n",
+    "non_ste_example": "Examine the filter element for metal chips."
+  },
+  {
+    "word": "chip",
+    "part_of_speech": "v",
+    "meaning_alternatives": "DAMAGED (adj)",
+    "ste_example": "IF THE ENAMEL IS DAMAGED, REPLACE THE UNIT.\n",
+    "non_ste_example": "If the enamel is chipped, replace the unit."
+  },
+  {
+    "word": "chock",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CHOCK (TN)",
+    "ste_example": "PUT CHOCKS AGAINST THE WHEELS.\n",
+    "non_ste_example": "Chock the wheels."
+  },
+  {
+    "word": "choice",
+    "part_of_speech": "n",
+    "meaning_alternatives": "SELECTION (n)",
+    "ste_example": "MAKE A SELECTION FROM THE AVAILABLE SHIMS TO GET THE CORRECT THICKNESS.\n",
+    "non_ste_example": "Make a choice from the available shims to get the correct thickness."
+  },
+  {
+    "word": "choice",
+    "part_of_speech": "n",
+    "meaning_alternatives": "ALTERNATIVE (adj)",
+    "ste_example": "TABLE 1 GIVES ALTERNATIVE ADHESIVES WHICH YOU CAN USE.\n",
+    "non_ste_example": "In Table 1, there is a choice of adhesives which you are allowed to use."
+  },
+  {
+    "word": "choose",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SELECT (v)",
+    "ste_example": "SELECT THE HYDRAULIC SYSTEM THAT YOU WILL PRESSURIZE.\n",
+    "non_ste_example": "Choose the hydraulic system that you will pressurize."
+  },
+  {
+    "word": "choose",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ALTERNATIVE (adj)",
+    "ste_example": "TABLE 1 GIVES A LIST OF ALTERNATIVE ADHESIVES.\n",
+    "non_ste_example": "Table 1 lists the adhesives which you can choose."
+  },
+  {
+    "word": "circa",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "APPROXIMATELY (adv)",
+    "ste_example": "PUT A CONTAINER (APPROXIMATELY 5 LITERS) BELOW THE WASTE WATER OUTLET.\n",
+    "non_ste_example": "Put a container (circa 5 liters) under the waste water outlet."
+  },
+  {
+    "word": "circle",
+    "part_of_speech": "v",
+    "meaning_alternatives": "AROUND (prep)",
+    "ste_example": "THE POINTER MOVES AROUND THE DIAL.\n",
+    "non_ste_example": "The pointer circles the dial."
+  },
+  {
+    "word": "CIRCULAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That has the shape of a circle",
+    "ste_example": "POLISH THE WINDOW WITH A CIRCULAR MOVEMENT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "circulate",
+    "part_of_speech": "v",
+    "meaning_alternatives": "SUPPLY (v)",
+    "ste_example": "SUPPLY AIR AT 24 \uf0b0C TO THE AREA.\n",
+    "non_ste_example": "Circulate air at 24 \uf0b0C in the area."
+  },
+  {
+    "word": "clamp",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ATTACH (v) (WITH A CLAMP [TN], OR CLAMPS [TN])",
+    "ste_example": "ATTACH THE ADJACENT CABLES WITH CLAMPS.\n",
+    "non_ste_example": "Clamp the adjoining cables together."
+  },
+  {
+    "word": "clamp",
+    "part_of_speech": "v",
+    "meaning_alternatives": "PUT (v) (A CLAMP [TN] OR CLAMPS [TN])",
+    "ste_example": "PUT CLAMPS ON THE CABLE TO HOLD IT IN POSITION.\n",
+    "non_ste_example": "Clamp the cable in position."
+  },
+  {
+    "word": "classification",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CLASS (TN)",
+    "ste_example": "THERE ARE FOUR GENERAL CLASSES OF FASTENERS.\n",
+    "non_ste_example": "Fasteners can be separated into four general classifications."
+  },
+  {
+    "word": "classification",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CATEGORY (TN)",
+    "ste_example": "YOU CAN DIVIDE THE FASTENERS INTO FOUR GENERAL CATEGORIES.\n",
+    "non_ste_example": "Fasteners can be separated into four general classifications."
+  },
+  {
+    "word": "CLEAN",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "That does not include dirt or unwanted material",
+    "ste_example": "MAKE SURE THAT THE AREA IS CLEAN.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLEAN",
+    "part_of_speech": "v, CLEANS, CLEANED, CLEANED",
+    "meaning_alternatives": "To remove dirt or unwanted materials",
+    "ste_example": "CLEAN THE GASKET CONTACT SURFACE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "cleanliness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "CLEAN (adj)",
+    "ste_example": "CONDITIONS FOR A SATISFACTORY BOND ARE:\nTEMPERATURE\nPRESSURE.\n",
+    "non_ste_example": "A satisfactory bond depends on the cleanliness of the surface, the temperature, and the pressure."
+  },
+  {
+    "word": "CLEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "1. Without blockage or interference",
+    "ste_example": "MAKE SURE THAT THE PITOT AIR INLET IS CLEAR.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "2. Easy to understand and without ambiguity",
+    "ste_example": "ALWAYS GIVE CLEAR INSTRUCTIONS ABOUT SAFETY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLEAR",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "TRANSPARENT (adj)",
+    "ste_example": "PUT THE UNIT IN A TRANSPARENT PLASTIC BAG.\n",
+    "non_ste_example": "Put the unit in a clear plastic bag."
+  },
+  {
+    "word": "clear",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CLEAN (v)",
+    "ste_example": "CLEAN THE DRAIN HOLE.\n",
+    "non_ste_example": "Clear the drain hole."
+  },
+  {
+    "word": "clear",
+    "part_of_speech": "v",
+    "meaning_alternatives": "a different construction.",
+    "ste_example": "LIFT THE SEAT UNTIL IT IS AWAY FROM THE TRACK LOCKS.\n",
+    "non_ste_example": "Lift the seat so that it clears the track locks."
+  },
+  {
+    "word": "CLEARANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "The space between two objects that must be clear to make sure that they do not touch",
+    "ste_example": "MAKE SURE THAT THERE IS CLEARANCE BETWEEN THE LEVER AND THE ROLLER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLEARLY",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "In a clear and not ambiguous manner",
+    "ste_example": "MAKE SURE THAT YOU CAN HEAR THE SIGNALS CLEARLY AT ALL STATIONS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLICK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A short, sharp sound",
+    "ste_example": "TURN THE ADJUSTER FIVE CLICKS CLOCKWISE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "click",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CLICK (n)",
+    "ste_example": "WHEN THE SOLENOID MAKES A CLICK, THE VALVE IS OPEN.\n",
+    "non_ste_example": "When the solenoid clicks, the valve is open."
+  },
+  {
+    "word": "clip",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CUT (v)",
+    "ste_example": "CUT THE WIRE TO THE CORRECT LENGTH.\n",
+    "non_ste_example": "Clip the wire to the correct length."
+  },
+  {
+    "word": "clip",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ATTACH (v) (WITH A CLIP [TN] OR CLIPS [TN])",
+    "ste_example": "ATTACH THE CONDUIT TO THE STRUCTURE WITH CLIPS.\n",
+    "non_ste_example": "The conduit should be clipped to the structure."
+  },
+  {
+    "word": "CLOCKWISE",
+    "part_of_speech": "adv",
+    "meaning_alternatives": "In the direction in which the hands of a clock turn, when seen from the front",
+    "ste_example": "TURN THE NOZZLE 40 DEG. CLOCKWISE.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLOGGED",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "Blocked with unwanted material.",
+    "ste_example": "IF THE FILTER IS CLOGGED, REPLACE IT.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "close",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "NEAR (prep)",
+    "ste_example": "DO NOT USE SOLVENTS NEAR FLAMES OR SPARKS.\n",
+    "non_ste_example": "Do not use solvents in close contact with flames or sparks."
+  },
+  {
+    "word": "CLOSE",
+    "part_of_speech": "v, CLOSES, CLOSED, CLOSED",
+    "meaning_alternatives": "1. To move together, or to move to a position that stops or prevents materials from going in or out",
+    "ste_example": "CLOSE THE INSTRUMENT PANEL.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLOSE",
+    "part_of_speech": "v, CLOSES, CLOSED, CLOSED",
+    "meaning_alternatives": "1. To move together, or to move to a position that stops or prevents materials from going in or out",
+    "ste_example": "MAKE SURE THAT THE DOORS CLOSE FULLY.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "CLOSE",
+    "part_of_speech": "v, CLOSES, CLOSED, CLOSED",
+    "meaning_alternatives": "2. To operate a circuit breaker to make an electrical circuit",
+    "ste_example": "MAKE SURE THAT THE CIRCUIT BREAKER IS CLOSED.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "COIL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A sequence of loops",
+    "ste_example": "MAKE SURE THAT THE COILS OF THE OXYGEN HOSE DO NOT RUB TOGETHER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "coil",
+    "part_of_speech": "v",
+    "meaning_alternatives": "WIND (v)",
+    "ste_example": "WIND THE CABLES CAREFULLY.\n",
+    "non_ste_example": "Coil the cables carefully."
+  },
+  {
+    "word": "coincide",
+    "part_of_speech": "v",
+    "meaning_alternatives": "ALIGN (v)",
+    "ste_example": "THE FASTENERS MUST ALIGN WITH THE HOLES IN THE TRACK.\n",
+    "non_ste_example": "The fasteners must coincide with the holes in the track."
+  },
+  {
+    "word": "coincident",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "SYNCHRONIZED (adj)",
+    "ste_example": "MAKE SURE THAT THE MOVEMENT OF THE TWO SURFACES IS SYNCHRONIZED.\n",
+    "non_ste_example": "Make sure that the movement of the two surfaces is coincident."
+  },
+  {
+    "word": "coincident",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "ALIGN (v)",
+    "ste_example": "MAKE SURE THAT THE TWO SURFACES ALIGN.\n",
+    "non_ste_example": "Make sure that the two surfaces are coincident."
+  },
+  {
+    "word": "COLD",
+    "part_of_speech": "adj (COLDER, COLDEST)",
+    "meaning_alternatives": "At low temperature",
+    "ste_example": "MAKE SURE THAT COLD AIR COMES OUT OF THE OUTLETS.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "collapse",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CLOSE (v)",
+    "ste_example": "CLOSE THE BOX.\n",
+    "non_ste_example": "Collapse the box."
+  },
+  {
+    "word": "collapse",
+    "part_of_speech": "v",
+    "meaning_alternatives": "FALL (v)",
+    "ste_example": "THE BOARDING BRIDGE FELL.\n",
+    "non_ste_example": "The boarding bridge collapsed."
+  },
+  {
+    "word": "COLLECT",
+    "part_of_speech": "v, COLLECTS, COLLECTED, COLLECTED",
+    "meaning_alternatives": "To come, or cause to come, together in one location",
+    "ste_example": "FLUID COLLECTS IN THE BOTTOM OF THE COWLING.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "COLLECT",
+    "part_of_speech": "v, COLLECTS, COLLECTED, COLLECTED",
+    "meaning_alternatives": "To come, or cause to come, together in one location",
+    "ste_example": "COLLECT ALL LOOSE ITEMS AND PUT THEM IN THE CONTAINER.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "COLOR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "A property of light",
+    "ste_example": "THE COLOR CHANGES FROM BLUE TO RED.\n",
+    "non_ste_example": null
+  },
+  {
+    "word": "color code",
+    "part_of_speech": "v",
+    "meaning_alternatives": "IDENTIFY (v)",
+    "ste_example": "IDENTIFY THE ASSEMBLY WITH THE CORRECT COLOR.\n",
+    "non_ste_example": "The assembly must be color coded."
+  },
+  {
+    "word": "color code",
+    "part_of_speech": "v",
+    "meaning_alternatives": "CODE (n)",
+    "ste_example": "PUT A COLOR CODE ON EACH OF THE ASSEMBLIES.\n",
+    "non_ste_example": "Color code the assemblies."
+  },
+  {
+    "word": "colored",
+    "part_of_speech": "adj",
+    "meaning_alternatives": "COLOR (n)",
+    "ste_example": "THE SCALE HAS TWO AREAS OF DIFFERENT COLOR.\n",
+    "non_ste_example": "The scale is divided into two colored areas."
+  }
+]

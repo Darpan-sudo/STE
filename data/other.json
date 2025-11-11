@@ -1,0 +1,226 @@
+[
+  {
+    "word": "A",
+    "part_of_speech": "art",
+    "meaning_alternatives": "'Function word: indefinite article'",
+    "ste_example": "|",
+    "non_ste_example": "'THE CONTROL UNIT IS The control unit is'"
+  },
+  {
+    "word": "AN",
+    "part_of_speech": "art",
+    "meaning_alternatives": "'Function word: indefinite article'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "any",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'ONE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove any of the four bolts.'"
+  },
+  {
+    "word": "EACH",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Every one of two or more objects or persons, seen together as a group but identified separately'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'EACH OTHER'",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Each of two or more in reciprocal action or relation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "either",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'ONE (TN) OR THE OTHER'",
+    "ste_example": "|",
+    "non_ste_example": "'There are two solenoids. You can supply electrical power to either.'"
+  },
+  {
+    "word": "IT",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'1. That refers to a thing that was previously mentioned'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "IT",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'2. That refers to an explicit or implicit state of affairs or circumstances'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "neither",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'TWO (TN) … NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'Neither of the units must operate.'"
+  },
+  {
+    "word": "NONE",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Not one, not anyone'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ONE",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'That refers to a single person or object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OTHER",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'That which is not the same as that given before'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PROTRUDES",
+    "part_of_speech": "'PROTRUDED, PROTRUDED'",
+    "meaning_alternatives": "'out from an adjacent surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SAME",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Agrees in all details'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOME",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Related to a quantity not specified'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOMETHING",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'A thing that is not determined or specified'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THAT",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that shows the person or thing referred to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THE",
+    "part_of_speech": "art",
+    "meaning_alternatives": "'Function word: definite article'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THEM",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that shows the persons or things referred to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THERE",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that starts a sentence or a subordinate clause'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THESE",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that shows the persons or things referred to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THEY",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that shows the persons or things referred to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THIS",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that shows the person or thing referred to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THOSE",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Function word that shows the persons or things referred to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "WE",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'The manufacturer, company, or organization that releases the'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "WHICH",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'The thing or things that'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "whichever",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'THAT (pron)'",
+    "ste_example": "|",
+    "non_ste_example": "'Different adhesives are permitted. Use whichever is available.'"
+  },
+  {
+    "word": "WHO",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'The person or personnel that'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "whoever",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'WHO (pron)'",
+    "ste_example": "|",
+    "non_ste_example": "'Whoever is in this area must use a respirator.'"
+  },
+  {
+    "word": "whose",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'Use a different construction.'",
+    "ste_example": "|",
+    "non_ste_example": "'The generators produce a three-phase voltage whose frequency is proportional to the generator rotor speed.'"
+  },
+  {
+    "word": "YOU",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'The reader or the user'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "yourself",
+    "part_of_speech": "pron",
+    "meaning_alternatives": "'YOU (pron)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not use your hands to prevent movement of the LP compressor. If you do, you can cause injury to yourself and damage to the equipment.'"
+  }
+]

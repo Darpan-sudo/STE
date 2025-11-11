@@ -1,0 +1,640 @@
+[
+  {
+    "word": "abaft",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'AFT OF (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'installed abaft the flight compartment.'"
+  },
+  {
+    "word": "ABOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Concerned with'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ABOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'APPROXIMATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Drain about 2 liters of fuel from the tank.'"
+    
+  },
+  {
+    "word": "ABOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'AROUND (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Rotate the shaft about its axis.'"
+  },
+  {
+    "word": "ABOVE",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In (or to) a position farther up than something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ACROSS",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'From one side to the other side'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ADJACENT TO",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'To be near to an object, with no other object of the same type between the two'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AFTER",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'That follows a specified time, sequence, or operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AFT OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'At a position nearer to the rear'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AGAINST",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In contact with'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "among",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'IN (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there are metal particles among the samples, replace the pump.'"
+  },
+  {
+    "word": "AS",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In the manner of, to the same quantity, equally'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AWAY FROM",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In or to a different position or direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BECAUSE OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'As a result of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BEFORE",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'That precedes a specified time, sequence, or operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BEHIND",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In a position at the rear of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BELOW",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In (or to) a position farther down than something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "beside",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ADJACENT TO'",
+    "ste_example": "|",
+    "non_ste_example": "'The fuel pump is beside the structural support.'"
+  },
+  {
+    "word": "BETWEEN",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Related to something before and after in time or position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "beyond",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace all components that are worn beyond their maximum limits.'"
+  },
+  {
+    "word": "BY",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Mathematical function word'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'by means of'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'WITH (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'By means of the hand pump, pressurize the system to 150 bar.'"
+  },
+  {
+    "word": "circa",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'APPROXIMATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put a container (circa 5 liters) under the waste water outlet.'"
+  },
+  {
+    "word": "DOWN",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'To a position below'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DOWNSTREAM OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In the direction of the flow'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'due to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'BECAUSE OF (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Due to the small diameter of the hole, the flow is low.'"
+  },
+  {
+    "word": "'due to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'BECAUSE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The shaft moved due to the actuator action.'"
+  },
+  {
+    "word": "DURING",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In or for a specified time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "except",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'a different construction. Be accurate.'",
+    "ste_example": "|",
+    "non_ste_example": "'Keep all parts except those that are broken.'"
+  },
+  {
+    "word": "except",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'a different construction. Be accurate.'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all screws except the one on the left side of the flange.'"
+  },
+  {
+    "word": "excluding",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'WITHOUT (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The weight of the unit, excluding the motor, is 10 kg.'"
+  },
+  {
+    "word": "FOR",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows purpose, intent, time, result, or the object of an action'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FORWARD OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'At a position nearer to the front'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FROM",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows a point of departure for movement, time, distance, action, or separation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "IN",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows location, position, condition, time, or limits'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'IN FRONT OF'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In a position ahead of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INBOARD OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'At a position nearer to the longitudinal axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "including",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'THRU (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Repeat from test 4 up to and including test 8.'"
+  },
+  {
+    "word": "including",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'WITH (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Return the defective cover, including the oil samples, to the repair center.'"
+  },
+  {
+    "word": "inside",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'IN (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'There must be lubricant inside the hole.'"
+  },
+  {
+    "word": "inside",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'INTO (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before you place the tools inside the storage box, make sure they have suitable protective covers.'"
+  },
+  {
+    "word": "'instead of'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ALTERNATIVE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'You can use a clean plastic bag instead of the specified container.'"
+  },
+  {
+    "word": "INTO",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'1. Movement to something and access to it'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INTO",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'2. Function word that shows change, condition, result'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MINUS",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'With the subtraction of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NEAR",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Approaching in space or condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'next to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ADJACENT TO (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The pump is next to the central rib.'"
+  },
+  {
+    "word": "OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows: from, belonging to, having, or containing'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OFF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Not in contact with'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ON",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows contact, support, direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OPPOSITE",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Across from'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'OUT OF'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'1. Through or from the inside to the outside'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'OUT OF'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'2. Not in'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OUTBOARD OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'At a position farther from the longitudinal axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "outside",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'NEAR (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you do work in a fuel tank, a second person must be outside the tank at all times.'"
+  },
+  {
+    "word": "over",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ABOVE (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the hydraulic fluid level is not over the FULL mark.'"
+  },
+  {
+    "word": "over",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ALONG (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The weight must be evenly spread over the stabilizer span.'"
+  },
+  {
+    "word": "over",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ON (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the stop sleeve over the sliding member.'"
+  },
+  {
+    "word": "over",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not install shims over 0.1 mm thick.'"
+  },
+  {
+    "word": "past",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'AROUND (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you install the seal incorrectly, leaks can occur past the valve.'"
+  },
+  {
+    "word": "past",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'THROUGH (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'An incorrect installation of the seal will let fluid go past it.'"
+  },
+  {
+    "word": "PLUS",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'With the addition of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'prior to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'BEFORE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Drain the system prior to disconnecting the hoses.'"
+  },
+  {
+    "word": "'process (in the process of )'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'DURING (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply sufficient heat to the unit in the process of doing this repair.'"
+  },
+  {
+    "word": "'process (in the process of )'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'WHILE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply sufficient heat to the unit in the process of doing this repair.'"
+  },
+  {
+    "word": "'rear of'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'AFT OF'",
+    "ste_example": "|",
+    "non_ste_example": "'The pump is located on rib 3, rear of the front spar.'"
+  },
+  {
+    "word": "'rear of'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'BEHIND (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The pump is located on rib 3, rear of the front spar.'"
+  },
+  {
+    "word": "'subsequent to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'AFTER (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the handling tool subsequent to the installation of the component.'"
+  },
+  {
+    "word": "THROUGH",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows movement into one end or side and out of the other'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "throughout",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'DURING (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the doors are closed throughout the test.'"
+  },
+  {
+    "word": "THRU",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'From a point in a sequence to another'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TO",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows: - The direction of, point of arrival or time, connection, result, cause - That the word that follows is an infinitive'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "toward",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'TO (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The arrow must point toward the rear.'"
+  },
+  {
+    "word": "toward",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'DIRECTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Manually push the Ram Air Turbine toward the retracted position.'"
+  },
+  {
+    "word": "under",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'BELOW (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Install the cable through the guide tube under the cabin floor.'"
+  },
+  {
+    "word": "under",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'IN (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'This result can occur under different conditions.'"
+  },
+  {
+    "word": "under",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'LESS THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the pressure is under 30 psi.'"
+  },
+  {
+    "word": "underneath",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'BELOW (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Place the container underneath the drain valve.'"
+  },
+  {
+    "word": "UNTIL",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Up to the time of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "upon",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'ON (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the ohmmeter upon a flat surface.'"
+  },
+  {
+    "word": "upon",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'WHEN (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Upon UP selection, the hydraulic pressure must decrease.'"
+  },
+  {
+    "word": "UPSTREAM OF",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'In a direction opposite to the flow'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'up to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'UNTIL (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Up to this step the unit ignores all output signals.'"
+  },
+  {
+    "word": "'up to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'THRU (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do all steps up to and including step 4.'"
+  },
+  {
+    "word": "'up to'",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'MAXIMUM (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'You can install up to ten washers.'"
+  },
+  {
+    "word": "via",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'THROUGH (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Get access via No. 6 break-in panel.'"
+  },
+  {
+    "word": "WITH",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Function word that shows association or relationship, help or sharing, a means or instrument'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "within",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'IN (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'A filter prevents contamination of the components within the system.'"
+  },
+  {
+    "word": "within",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'IN ... OR LESS'",
+    "ste_example": "|",
+    "non_ste_example": "'Light L4 illuminates within 5 seconds.'"
+  },
+  {
+    "word": "within",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'IN LESS THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the warning light illuminates within 3 seconds.'"
+  },
+  {
+    "word": "WITHOUT",
+    "part_of_speech": "prep",
+    "meaning_alternatives": "'Not with'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  }
+]

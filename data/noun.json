@@ -1,0 +1,3723 @@
+[
+  {
+    "word": "ability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'One generator has the ability to supply power for all the systems.'"
+  },
+  {
+    "word": "abnormality",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DEFECT (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the seal for abnormalities.'"
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NONE (pron)'",
+    "ste_example": "|",
+    "non_ste_example": "'In the absence of damage to the brackets, continue the procedure.'"
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NOT (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'In the absence of damage to the brackets, continue the procedure.'"
+  },
+  {
+    "word": "absence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NO (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'In the absence of contamination in the fuel sample, continue the procedure.'"
+  },
+  {
+    "word": "absorption",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ABSORB (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the rate of absorption of the moisture by the silica gel.'"
+  },
+  {
+    "word": "acceptance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ACCEPT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before acceptance of the unit, do the specified test procedure.'"
+  },
+  {
+    "word": "ACCESS",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The ability to go into or near'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ACCIDENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An occurrence that causes injury or damage'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "accuracy",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PRECISION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The accuracy of the adjustment can vary.'"
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STEP (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do the following actions:'"
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PROCEDURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'This action must not be done in the hangar:'"
+  },
+  {
+    "word": "action",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TASK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this action outdoors.'"
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TASK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'These maintenance activities can be done by a subcontractor.'"
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PROCEDURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this activity at the ambient temperature.'"
+  },
+  {
+    "word": "activity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'WORK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this activity in a clean area.'"
+  },
+  {
+    "word": "actuation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'OPERATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Monitor the actuation of the steering motor.'"
+  },
+  {
+    "word": "addition",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ADD (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Adjust the clearance by the addition of special shims, as necessary.'"
+  },
+  {
+    "word": "adhesion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BOND (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the surface to ensure there will be good adhesion.'"
+  },
+  {
+    "word": "ADJUSTMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The effect of adjusting'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "advance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FORWARD (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The advance of the control lever must be slow and continuous.'"
+  },
+  {
+    "word": "AGENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One of a group of materials made to do a specified task'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "agitation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SHAKE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'After agitation, do not use the solution for one hour.'"
+  },
+  {
+    "word": "AID",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Help that is given'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AIRFLOW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A flow of air'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "alignment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ALIGN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that the keyway is at the top and in alignment with the peg.'"
+  },
+  {
+    "word": "alteration",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CHANGE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The alteration to this repair procedure must get approval of the Design Authority.'"
+  },
+  {
+    "word": "ALTERNATIVE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One of two or more objects or processes that have the same or almost the same properties or functions'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "amendment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CHANGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The Design Authority must approve the amendments that you make to the Repair Scheme.'"
+  },
+  {
+    "word": "amendment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CHANGE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If an amendment to the Repair Scheme is necessary, get the approval of the Design Authority.'"
+  },
+  {
+    "word": "amount",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'QUANTITY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the amount of fuel in the tank is not more than 500 liters.'"
+  },
+  {
+    "word": "annotation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'WRITE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make an annotation of the temperature on the Engine Log Card.'"
+  },
+  {
+    "word": "annotation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RECORD (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make an annotation of the temperature on the Engine Log Card.'"
+  },
+  {
+    "word": "aperture",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'OPENING (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Get access to the control unit through the aperture in the side of the tank.'"
+  },
+  {
+    "word": "application",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'APPLY (v)'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "application",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'APPLY (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The application of sealant must be carried out with a wooden spatula.'"
+  },
+  {
+    "word": "APPROVAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which permits a person or a thing to do something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AREA",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A specified surface or location'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ARROW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A mark that has a point to show direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "article",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'OBJECT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that there are no loose articles in the engine air intakes.'"
+  },
+  {
+    "word": "ASSEMBLY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Items that are connected for a specified function'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "assessment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ESTIMATE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Carry out an assessment of the damage.'"
+  },
+  {
+    "word": "assessment",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CALCULATE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an assessment of the number of shims that are necessary.'"
+  },
+  {
+    "word": "assistance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AID (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'For this step, you must have the assistance of one more person.'"
+  },
+  {
+    "word": "assistance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HELP (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'For this step, you must have the assistance of one person.'"
+  },
+  {
+    "word": "AUTHORITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An official organization that gives approval to something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "back",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REAR (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The control unit is at the back.'"
+  },
+  {
+    "word": "backup",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EMERGENCY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The one-shot battery is a backup for the DC electrical supply.'"
+  },
+  {
+    "word": "backup",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AUXILIARY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Use some screws as a backup to assemble the unit temporarily.'"
+  },
+  {
+    "word": "base",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BOTTOM (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the two spigots at the base of the unit engage.'"
+  },
+  {
+    "word": "beginning",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'START (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'You can get slow movement at the beginning.'"
+  },
+  {
+    "word": "beginning",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SOURCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Find the beginning of the fuel leak.'"
+  },
+  {
+    "word": "beginning",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'START (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'At the beginning of the lever movement, the microswitch will operate.'"
+  },
+  {
+    "word": "BLOCKAGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which prevents correct operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A connection between structural components for electrical continuity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BOND",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. A firm connection with another material'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BOTTOM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The lowermost position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "bounds",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LIMIT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the clearance is in bounds.'"
+  },
+  {
+    "word": "breadth",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'WIDTH (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The breadth of the material must be larger than 10 mm.'"
+  },
+  {
+    "word": "break",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STOP (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is a break in the transmission, cancel the test.'"
+  },
+  {
+    "word": "brilliance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INTENSITY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Set the brilliance to the minimum.'"
+  },
+  {
+    "word": "build",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STRUCTURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BUBBLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A small quantity of gas in a liquid or a solid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "build",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STRUCTURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The build of the wing allows maximum fuel storage.'"
+  },
+  {
+    "word": "calculation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CALCULATE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Data from the system calculations apply only to a Type B unit.'"
+  },
+  {
+    "word": "CALIBRATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The procedure that calibrates'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "capability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FUNCTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'These capabilities open the applicable graphic device.'"
+  },
+  {
+    "word": "capability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The computer has the capability to calculate the result automatically.'"
+  },
+  {
+    "word": "CAPACITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The maximum quantity that something can hold or make'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "care",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PRECAUTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'You must take care when you work with high voltages.'"
+  },
+  {
+    "word": "care",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAREFUL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Take care when installing the nuts.'"
+  },
+  {
+    "word": "care",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAREFULLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the gearbox with great care.'"
+  },
+  {
+    "word": "CAUSE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that brings about a result'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "cavity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HOLE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fill the cavity with resin.'"
+  },
+  {
+    "word": "cavity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SPACE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fill the cavity between the patch and the adjacent structure with sealant.'"
+  },
+  {
+    "word": "'chance (by chance)'",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RISK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is a chance of fuel leakage, put a container below the unit.'"
+  },
+  {
+    "word": "'chance (by chance)'",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ACCIDENTALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'If, by chance, the lever moved, do the test again.'"
+  },
+  {
+    "word": "CHANGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which occurs when something changes'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "characteristic",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PROPERTY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The characteristics of these sealants prevent corrosion.'"
+  },
+  {
+    "word": "characteristic",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'QUALITY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "\"Do not use this material because it doesn't have the necessary characteristics.\""
+  },
+  {
+    "word": "CHECK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The procedure you do to make sure that something operates'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "chip",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PARTICLE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the filter element for metal chips.'"
+  },
+  {
+    "word": "choice",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SELECTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make a choice from the available shims to get the correct thickness.'"
+  },
+  {
+    "word": "choice",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ALTERNATIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'In Table 1, there is a choice of adhesives which you are allowed to use.'"
+  },
+  {
+    "word": "classification",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CLASS (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fasteners can be separated into four general classifications.'"
+  },
+  {
+    "word": "classification",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CATEGORY (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fasteners can be separated into four general classifications.'"
+  },
+  {
+    "word": "cleanliness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CLEAN (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A satisfactory bond depends on the cleanliness of the surface, the temperature, and the pressure.'"
+  },
+  {
+    "word": "CLEARANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The space between two objects that must be clear to make sure that they do not touch'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CLICK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A short, sharp sound'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COIL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A sequence of loops'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COLOR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A property of light'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COMMUNICATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "null",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the server and the PC can communicate.'"
+  },
+  {
+    "word": "COMMUNICATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The exchange of information through a common system of symbols, signs, or sounds'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "commencement",
+    "part_of_speech": "n",
+    "meaning_alternatives": "START (v)",
+    "ste_example": "AFTER THE TEST STARTS, MONITOR THE RESULTS ON THE SCREEN.",
+    "non_ste_example": "After the test commencement, monitor the results on the screen."
+  },
+  {
+    "word": "comparison",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'COMPARE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make a comparison of the two readings.'"
+  },
+  {
+    "word": "completion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'END (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'See 72-00-00, Testing 001 upon completion of this procedure.'"
+  },
+  {
+    "word": "completion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'COMPLETE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Completion of the task will require two hours.'"
+  },
+  {
+    "word": "COMPONENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A part, subassembly, or unit that has a specified function'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONCENTRATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The strength of something contained in a mixture'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "conclusion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'END (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'At the conclusion of the test, you must switch to NORMAL.'"
+  },
+  {
+    "word": "conclusion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RESULT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the conclusions of the test are unsatisfactory, replace the unit.'"
+  },
+  {
+    "word": "CONDENSATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result when a gas changes into a liquid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONDITION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. Something that is necessary for what occurs'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONDITION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. The state of an item'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONDITION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IF (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'On the condition that there is no wind, do the test outdoors.'"
+  },
+  {
+    "word": "conflict",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DIFFERENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is a conflict between the two indicators, repeat the test.'"
+  },
+  {
+    "word": "conflict",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AGREE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is a conflict between the two indicators, repeat the test.'"
+  },
+  {
+    "word": "conformance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AGREE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The indications must be in conformance with those in Table 2.'"
+  },
+  {
+    "word": "conformity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AGREE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The accuracy of the gauges must be in conformity with the applicable quality standard.'"
+  },
+  {
+    "word": "CONNECTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which connects or is connected'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "consequence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BECAUSE OF (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'As a consequence of this defect, the unit will not operate.'"
+  },
+  {
+    "word": "CONTAINER",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that holds fluids, materials, or objects'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "contaminant",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONTAMINATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'This filter removes all contaminants from the air supply.'"
+  },
+  {
+    "word": "CONTAMINATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Unwanted change of the original condition of a material because of chemical or physical'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONTOUR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The outer line of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CONTROL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that controls'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "COPY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An object made the same as another object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CORNER",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The point or the angle made when lines, sides, or edges touch'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CORRECTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A change to make something correct'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "correctness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The correctness of this adjustment is important.'"
+  },
+  {
+    "word": "correctness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The correctness of this adjustment is important.'"
+  },
+  {
+    "word": "curvature",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BEND (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The curvature of the pipe must have a 30 mm radius.'"
+  },
+  {
+    "word": "curvature",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CURVE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The radius of the curvature must be a minimum of 8 mm.'"
+  },
+  {
+    "word": "curvature",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RADIUS (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Bend the pipe to the correct curvature.'"
+  },
+  {
+    "word": "CURVE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RADIUS (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "\"The radius of the curvature must be a minimum of 8 mm.\\nBend the pipe to the correct curvature.\""
+  },
+  {
+    "word": "CURVE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The shape of something which is bent but which has no angles'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "CYCLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One complete sequence of operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DAMAGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result of an occurrence that causes deterioration of the condition of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "danger",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RISK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'There is a danger of fire.'"
+  },
+  {
+    "word": "danger",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hydraulic fluid is a danger to your health.'"
+  },
+  {
+    "word": "DATA",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. Known facts'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DATA",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. Numbers and symbols used by computers'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DATA",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'You can also use the singular.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DATE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The time at which an event occurs'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DECISION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result after you think about a problem'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "decontamination",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REMOVE CONTAMINATION'",
+    "ste_example": "|",
+    "non_ste_example": "'Do the decontamination of the instruments and medical equipment.'"
+  },
+  {
+    "word": "decontamination",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CLEAN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The decontamination of the aircraft shall be done in an authorized area.'"
+  },
+  {
+    "word": "decrease",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DECREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'There must be a decrease in pressure of more than 2 bar.'"
+  },
+  {
+    "word": "decrement",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INCREMENT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Turn the adjuster anticlockwise in decrements of 60 deg.'"
+  },
+  {
+    "word": "deflection",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MOVEMENT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all rigging pins and equipment preventing free deflection of control surfaces.'"
+  },
+  {
+    "word": "deflection",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'POSITION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that deflection is 23 deg.'"
+  },
+  {
+    "word": "deflection",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TRAVEL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that deflection is 23 deg.'"
+  },
+  {
+    "word": "delay",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INTERVAL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'A delay of 5 minutes is necessary before continuing with the test.'"
+  },
+  {
+    "word": "delay",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IMMEDIATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The jaws of the uplock unit must open with no delay.'"
+  },
+  {
+    "word": "delivery",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SUPPLY (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Hydraulic fluid delivery to the unit is ensured by a centrifugal pump.'"
+  },
+  {
+    "word": "deposit",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PARTICLE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there are metal deposits in the oil filter, check the filter element for wear.'"
+  },
+  {
+    "word": "deposit",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONTAMINATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Flush the pipes to remove deposits.'"
+  },
+  {
+    "word": "DEPTH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The distance from the top down, from the surface down, from the front surface to the rear surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "detail",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INSTRUCTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure gives details on how to attach the pylon.'"
+  },
+  {
+    "word": "DETERIORATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A worse condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DEVICE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something used to do a task'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIFFERENCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which is different between two quantities, numbers, or functions'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "difficulty",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NOT EASY'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is difficulty in removing the bolt, apply penetrant oil.'"
+  },
+  {
+    "word": "difficulty",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NOT EASILY'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is difficulty in removing the bolt, apply penetrant oil.'"
+  },
+  {
+    "word": "DIMENSION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result when something is measured in one direction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "DIRECTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The line on which something moves or is pointed'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "discrepancy",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DIFFERENCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the discrepancy is greater than 5 mm, check the adjustment.'"
+  },
+  {
+    "word": "DISPLAY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A visual indication'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "disposition",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LOCATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the disposition of the fire extinguishers before you start the engine.'"
+  },
+  {
+    "word": "disposition",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'POSITION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that the switch disposition is correct.'"
+  },
+  {
+    "word": "DISTANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The dimension between two points or objects'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "distribution",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SUPPLY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The fuel distribution is from the collector tanks.'"
+  },
+  {
+    "word": "duration",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DURING (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not make adjustments for the duration of this test.'"
+  },
+  {
+    "word": "earth",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'GROUND (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the electric supply goes to earth.'"
+  },
+  {
+    "word": "ease",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EASILY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The handle must move with ease.'"
+  },
+  {
+    "word": "ease",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EASY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The handle must move with ease.'"
+  },
+  {
+    "word": "efflux",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EXHAUST (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that there are safety barriers around the engine efflux area.'"
+  },
+  {
+    "word": "effort",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FORCE (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not use too much effort to tighten the bolts.'"
+  },
+  {
+    "word": "effort",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TRY (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'First, make an effort to turn the shaft with your hands.'"
+  },
+  {
+    "word": "ejection",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EJECT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Push the applicable button for disk drive ejection.'"
+  },
+  {
+    "word": "EMERGENCY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A condition that occurs suddenly and is dangerous'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "END",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Where time, distance, or sequence are completed'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ENTRANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An opening to go into a space'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ENTRY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A record of an occurrence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EQUIPMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The objects or tools used for operation and maintenance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EQUIVALENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that has the same properties, functions, or values'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ERROR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The difference from that which is correct or accurate'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ESTIMATE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A calculated, approximate result'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "evaluation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EXAMINE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an evaluation of the damage.'"
+  },
+  {
+    "word": "evaluation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ANALYSIS (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an evaluation of the test results.'"
+  },
+  {
+    "word": "event",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IF (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'In the event of a sudden dropping of pressure, close the valve.'"
+  },
+  {
+    "word": "evidence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INTERVAL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an inspection every 20 000 flight hours.'"
+  },
+  {
+    "word": "evidence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INDICATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there is evidence of a leak, replace the valve.'"
+  },
+  {
+    "word": "evidence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SIGN (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Evidence of a leak of hot air from a joint is that the temperature reading drops.'"
+  },
+  {
+    "word": "evidence",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SHOW (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the insulation blankets with evidence of chafing.'"
+  },
+  {
+    "word": "examination",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EXAMINE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an examination of the blades for cracks.'"
+  },
+  {
+    "word": "examination",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FIND (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the examination reveals corrosion, it must be removed with the specified material.'"
+  },
+  {
+    "word": "EXAMPLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something from a group which has the same qualities as the group'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "exception",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'a different construction. Be accurate.'",
+    "ste_example": "|",
+    "non_ste_example": "'Keep all parts with the exception of those that are broken.'"
+  },
+  {
+    "word": "exception",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'a different construction. Be accurate.'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all screws with the exception of the one on the left side of the flange.'"
+  },
+  {
+    "word": "excess",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TOO MUCH'",
+    "ste_example": "|",
+    "non_ste_example": "'An excess of paint will give a poor finish.'"
+  },
+  {
+    "word": "excess",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MORE THAN'",
+    "ste_example": "|",
+    "non_ste_example": "'The hydraulic pressure must not be in excess of 200 bar.'"
+  },
+  {
+    "word": "EXHAUST",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The gas from an engine'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EXIT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An opening to go out of a space'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EXPLOSION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The effect when an explosive material quickly releases its energy'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EXTENSION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. The action when something extends'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "EXTENSION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. The result when something extends'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "extent",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DEPTH (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the extent of the crack.'"
+  },
+  {
+    "word": "extent",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LENGTH (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the extent of the crack.'"
+  },
+  {
+    "word": "extent",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'WIDTH (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the extent of the crack.'"
+  },
+  {
+    "word": "exterior",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EXTERNAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the exterior of the container.'"
+  },
+  {
+    "word": "FACE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The front surface of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FACE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'This word is a technical noun when it refers to a part of the body.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "facility",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Be accurate. Use the name of the facility as a technical noun.'",
+    "ste_example": "|",
+    "non_ste_example": "'You need a special facility to weigh the aircraft.'"
+  },
+  {
+    "word": "FACT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that occurred or is correct'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "factor",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAUSE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Corrosion can be caused by several factors.'"
+  },
+  {
+    "word": "failure",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IF … NOT'",
+    "ste_example": "|",
+    "non_ste_example": "'Failure to comply with these instructions, will result in a risk of injury.'"
+  },
+  {
+    "word": "fall",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DECREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'When there is a fall in pressure, the indicator shows a leak.'"
+  },
+  {
+    "word": "fashion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PROCEDURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Carry out the task in this fashion.'"
+  },
+  {
+    "word": "filing",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PARTICLE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all the metal filings.'"
+  },
+  {
+    "word": "film",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LAYER (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Spread a film of compound on the surface of the disc.'"
+  },
+  {
+    "word": "finding",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RESULT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Report the findings of the analysis to the quality department.'"
+  },
+  {
+    "word": "FINISH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result of a finishing procedure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FIRE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The light and/or heat from a material when it burns'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FIT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The relation between two related parts, a limit of tolerance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLAME",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Burning gas'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLANGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An end surface at an angle'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "flatness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FLAT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'A correct bond depends on the surface flatness.'"
+  },
+  {
+    "word": "flaw",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DAMAGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that there are no flaws in the surface finish.'"
+  },
+  {
+    "word": "flaw",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DEFECTIVE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that there are no flaws in the surface finish.'"
+  },
+  {
+    "word": "FLIGHT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The time an aircraft is in the air'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLOW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A continuous movement of fluid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FLUID",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Liquid or gas'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "fold",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FOLD (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make a fold in the material.'"
+  },
+  {
+    "word": "'FOR EXAMPLE'",
+    "part_of_speech": "null",
+    "meaning_alternatives": "'Used to introduce something chosen as a typical case'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "form",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SHAPE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The seal is in the form of an ellipse.'"
+  },
+  {
+    "word": "FRONT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The front part or the front surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "FUNCTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Action or activity that a person or thing does'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "gain",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INCREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The system’s efficiency showed a gain after the last modification.'"
+  },
+  {
+    "word": "gap",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CLEARANCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the gap between the impeller and the body.'"
+  },
+  {
+    "word": "gap",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DISTANCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Measure the gap between the rotary actuator and the stop bolt.'"
+  },
+  {
+    "word": "gap",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SPACE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Put the blade of a small screwdriver into the gap between the cover and the housing.'"
+  },
+  {
+    "word": "GAS",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A fluid that has no shape or volume and that can expand'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "glitch",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ERROR (n)'",
+    "ste_example": "|",
+    "IF THERE IS AN ERROR IN THE SYSTEM, THE SCREEN SHOWS": "“NO GO.”",
+    "non_ste_example": "'If there is a glitch in the system, the screen shows: NO GO.'"
+  },
+  {
+    "word": "glitch",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FAILURE (TN)'",
+    "ste_example": "|",
+    "IF THERE IS A FAILURE IN THE SYSTEM, THE SCREEN SHOWS": "“NO GO.”",
+    "non_ste_example": "'If there is a glitch in the system, the screen shows: NO GO.'"
+  },
+  {
+    "word": "glitch",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'UNSERVICEABLE (adj)'",
+    "ste_example": "|",
+    "IF THE SYSTEM IS UNSERVICEABLE, THE SCREEN SHOWS": "“NO GO.”",
+    "non_ste_example": "'If there is a glitch in the system, the screen shows: NO GO.'"
+  },
+  {
+    "word": "gloss",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SHINY (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Polish the surface to a high gloss.'"
+  },
+  {
+    "word": "gradient",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SLOPE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you park the vehicle on a gradient, put chocks on the wheels.'"
+  },
+  {
+    "word": "grip",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HOLD (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure you have a tight grip of the jack body while turning it.'"
+  },
+  {
+    "word": "GROOVE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A long channel that is not wide'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "GROUND",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The surface of the earth'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "GROUP",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Objects that are related'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "hazard",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DANGEROUS (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Trichloroethylene is a health hazard.'"
+  },
+  {
+    "word": "HEAD",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The top of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "HEAT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The condition or quality of being hot'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "HEIGHT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The vertical distance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "help",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AID (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'You must get medical help immediately.'"
+  },
+  {
+    "word": "hesitation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SMOOTHLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the solenoid operates without hesitation.'"
+  },
+  {
+    "word": "hesitation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'The valve must operate without hesitation.'"
+  },
+  {
+    "word": "hesitation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IMMEDIATELY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you open the circuit breaker, the light must come on without hesitation.'"
+  },
+  {
+    "word": "hold",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HOLD (v)'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "HOLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An empty space in a solid object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "IDENTIFICATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that identifies an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "impact",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HIT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Avoid impact between metal objects and the mating surface.'"
+  },
+  {
+    "word": "implementation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DO (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The implementation of the procedure in this Service Bulletin is mandatory.'"
+  },
+  {
+    "word": "impression",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'THINK (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you have the impression that a tire has low pressure, do the steps that follow:'"
+  },
+  {
+    "word": "impurity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'UNWANTED MATERIAL'",
+    "ste_example": "|",
+    "non_ste_example": "'Filter the hydraulic oil to remove impurities.'"
+  },
+  {
+    "word": "impurity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONTAMINATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Impurities may cause a failure.'"
+  },
+  {
+    "word": "INCIDENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An important occurrence that can cause damage or have dangerous results'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "incline",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SLOPE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'You can adjust the incline of the ramp.'"
+  },
+  {
+    "word": "incorporation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INCLUDE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Incorporation of a second diode increased the reliability of the motor.'"
+  },
+  {
+    "word": "increase",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INCREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'There must be an increase in temperature.'"
+  },
+  {
+    "word": "INCREMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One of a sequence of regular operations done one after the other, to increase or decrease an adjustable quantity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INDICATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that is shown'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INFORMATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Data collected and made available for a specified function'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ingress",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'GO INTO'",
+    "ste_example": "|",
+    "non_ste_example": "'Water ingress will damage the component.'"
+  },
+  {
+    "word": "injection",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PUT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The injection of the corrosion preventive oil into the pump must be done with a syringe.'"
+  },
+  {
+    "word": "INJURY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Damage to a person'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INPUT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The data, power, or energy put into equipment or a system'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "inside",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INNER (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Paint the inside surface of the pump assembly.'"
+  },
+  {
+    "word": "INSPECTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The procedure which compares an object with its standard or specification'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INSTALLATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The procedure which installs an item'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INSTRUCTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A command that you must obey'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INSTRUMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An item which measures and/or shows'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INSULATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A material that helps to prevent the movement of energy'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INTENSITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The quantity of strength, force, or energy'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INTERFACE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The connection between two systems or components'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "interference",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HIT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Placing the upper drag strut upside down causes interference with the lower drag strut.'"
+  },
+  {
+    "word": "interference",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CATCH (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that there is no interference between the rods and the flaps.'"
+  },
+  {
+    "word": "interference",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TOUCH (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that there is no interference between the locking wire and the lever.'"
+  },
+  {
+    "word": "interference",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'This word can be a technical noun or part of a technical noun.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "interior",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INTERNALLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the interior of the tank.'"
+  },
+  {
+    "word": "interior",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INTERNAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Apply a small quantity of lubricant to the interior of the valve housing.'"
+  },
+  {
+    "word": "INTERVAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A distance or gap between two points in space or time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "INVESTIGATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An official and accurate inquiry or research'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "irregularity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DAMAGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'There must be no irregularities in the surface finish.'"
+  },
+  {
+    "word": "irregularity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DEFECT (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'There must be no irregularities in the surface finish.'"
+  },
+  {
+    "word": "irregularity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IRREGULAR (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you get irregularities in the results, do the test again.'"
+  },
+  {
+    "word": "irregularity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'UNUSUAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you get irregularities in the results, do the test again.'"
+  },
+  {
+    "word": "isolation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ISOLATE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Isolation of system No. 1 is necessary to do the leakage checks.'"
+  },
+  {
+    "word": "ITEM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A thing that is determined or specified'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "job",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'WORK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this job in a clean area.'"
+  },
+  {
+    "word": "job",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TASK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do this job in a clean area.'"
+  },
+  {
+    "word": "JOINT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The area at which two surfaces or edges touch, or are attached'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "kind",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TYPE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Two kinds of sealing compound can be used.'"
+  },
+  {
+    "word": "lack",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NOT SUFFICIENT'",
+    "ste_example": "|",
+    "non_ste_example": "'Damage can occur to the pump if there is a lack of oil in the reservoir.'"
+  },
+  {
+    "word": "LAMINATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Layers of one or more materials bonded together'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LAYER",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A material applied to a surface or put on, or below, a second material'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LEAK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A crack, gap or hole which lets fluid or light go into or come out of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LEAKAGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The quantity of material that goes through a leak'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LENGTH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. The distance from one end to the other end'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LENGTH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. The longer or longest of the three dimensions of an object'",
+    "ste_example": "|",
+    "THE DIMENSIONS OF THE UNIT ARE": "- LENGTH 300 mm - WIDTH 90 mm - THICKNESS 60 mm.",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIFE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The time during which you can use an item or object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIGHTING",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which gives light to'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LIMIT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A specified maximum or minimum quantity, number, time, or distance'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "limitation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LIMIT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'When you lift the aircraft on jacks, observe these center of gravity limitations:'"
+  },
+  {
+    "word": "LIQUID",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A material that is not a gas or a solid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LOCATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A place or site that you can find'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "LOOP",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A circular shape made in a flexible material'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MAINTENANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The servicing and/or the repair of something to keep it in the correct condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MALFUNCTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Incorrect operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MANUAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A publication that gives data related to a special subject'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MATERIAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A substance from which an item is made, or an item that is necessary to do a task.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "matter",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MATERIAL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the glossy matter from the surface of the blade.'"
+  },
+  {
+    "word": "MAXIMUM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The largest dimension, quantity, number, or value'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "METHOD",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A special type of procedure used to get a specified result'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MIDDLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A point that is at or near the center'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "MINIMUM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The smallest dimension, quantity, number, or value'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "mix",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MIXTURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The potlife of the mix is approximately 4 hours.'"
+  },
+  {
+    "word": "MODE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A special condition of operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "motion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MOVEMENT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that the stabilizer motion continues.'"
+  },
+  {
+    "word": "MOVEMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A change of position or location'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NAME",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The identification you give to a person or an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NOISE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An unwanted sound'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NOSE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The front end or part, a part that protrudes'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NOTCH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An area in the shape of a “V”'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NUMBER",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A symbol or word that identifies an integer and/or decimal'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "NUMBER",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. An amount that you can count or calculate'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OBJECT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that you can see or touch'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "obstruction",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BLOCKAGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the drain holes for obstruction.'"
+  },
+  {
+    "word": "OPENING",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An aperture or hole in a surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "OPERATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which occurs when something operates or is operated'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "opportunity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'be accurate.'",
+    "ste_example": "|",
+    "non_ste_example": "'Replace the unit at the first opportunity.'"
+  },
+  {
+    "word": "option",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ALTERNATIVE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'For this task, you have these options:'"
+  },
+  {
+    "word": "option",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'POSSIBLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you have the option, do the inspection in daylight.'"
+  },
+  {
+    "word": "option",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'If you have the option, do the inspection in daylight.'"
+  },
+  {
+    "word": "order",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SEQUENCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do the weighing procedure in the following order:'"
+  },
+  {
+    "word": "origin",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SOURCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The origin of the problem is in the fuel system.'"
+  },
+  {
+    "word": "OUTPUT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The data, power, energy that comes out of equipment or a system'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "outside",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EXTERNAL (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fold the edging against the outside of the insulation blankets.'"
+  },
+  {
+    "word": "outside",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'OUTER (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Fold the edging against the outside of the insulation blankets.'"
+  },
+  {
+    "word": "OVERLAP",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The area in which a part of one surface is on a part of a second surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PAIR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Two objects that are the same or almost the same, and/or that you use together'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PART",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A constituent of an object, machine, component, assembly, or equipment'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PART",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. A piece or section of a whole'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "passage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FLOW (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The passage of fluid through the valve must be continuous.'"
+  },
+  {
+    "word": "passage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HOLE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Carefully put the tube through the passage.'"
+  },
+  {
+    "word": "passage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'OPENING (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Carefully put the tube through the passage.'"
+  },
+  {
+    "word": "PASTE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A wet, flexible mixture or compound'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PATCH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A piece of material that you use to repair a surface or hole'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "people",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PERSON (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Keep all people out of the work area.'"
+  },
+  {
+    "word": "people",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PERSONNEL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Tell your people about these new regulations.'"
+  },
+  {
+    "word": "PERFORMANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The ability of a part, a mechanism, or system to do its necessary function when you compare it with a standard or specification'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PERFORMANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DO (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'After performance of the test, go to paragraph C.'"
+  },
+  {
+    "word": "PERIOD",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A quantity of time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PLAY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Free movement, the length or dimension of this movement'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "POINT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A sharp or tapered end'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "POINT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. An accurate location'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "portion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PIECE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all portions of the damaged insulation.'"
+  },
+  {
+    "word": "portion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PART (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Isolate the defective portion of the circuit.'"
+  },
+  {
+    "word": "portion",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'POSSIBLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "POSITION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The attitude or setting of something that you can adjust, or the place or site where you put something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PRECAUTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which you do to prevent injury and/or damage'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PRECISION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The quality of being accurate'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "preparation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PREPARE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Mixture preparation must be accomplished 20 minutes before use.'"
+  },
+  {
+    "word": "priority",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'IMPORTANT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure has high priority.'"
+  },
+  {
+    "word": "priority",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BEFORE (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'The inner tank filling procedure has priority over the outer tank filling procedure.'"
+  },
+  {
+    "word": "priority",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'FIRST (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'During the following repair procedure, the upper flange has priority.'"
+  },
+  {
+    "word": "probability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RISK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Obey the safety precautions to decrease the probability of fire.'"
+  },
+  {
+    "word": "PROBLEM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that is difficult and for which you must find the correct answer'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PROCEDURE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Steps that are in a sequence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "process",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PROCEDURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'These two assembly processes are almost the same.'"
+  },
+  {
+    "word": "process",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'This word is a technical noun when it means a sequence of changes that occur and cause a result.'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "product",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Be accurate. If it is possible, use the name of the product.'",
+    "ste_example": "|",
+    "non_ste_example": "'When you clean this unit, use the correct product. This product is dangerous.'"
+  },
+  {
+    "word": "propagation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INCREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Crack propagation can cause the part to break.'"
+  },
+  {
+    "word": "propagation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'give the dimensions or limits.'",
+    "ste_example": "|",
+    "non_ste_example": "'Crack propagation can cause the rejection of the part.'"
+  },
+  {
+    "word": "propagation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'give the dimensions or limits.'",
+    "ste_example": "|",
+    "non_ste_example": "'Crack propagation can cause the rejection of the part.'"
+  },
+  {
+    "word": "PROPERTY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A characteristic or attribute of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PROPORTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The ratio of something to something else'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "PROPORTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'RELATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The temperature decreases in proportion to the altitude.'"
+  },
+  {
+    "word": "proximity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NEAR (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not do maintenance work in proximity to a running engine.'"
+  },
+  {
+    "word": "QUALITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Condition, property, or type'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "QUANTITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A specified amount or number'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "QUANTITY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NUMBER (n).'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RANGE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The limits within which something operates'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RATE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A measurement of how frequently or how quickly something occurs'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "REAR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The rear part or rear surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "reason",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CAUSE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Find the reason for the wrong indication.'"
+  },
+  {
+    "word": "reason",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BECAUSE OF (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'For health reasons, only use potable water.'"
+  },
+  {
+    "word": "RECESS",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An indentation in a surface'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "reconstruction",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REPAIR (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Record all reconstruction of the skin surface.'"
+  },
+  {
+    "word": "reconstruction",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REPAIR (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'This procedure is for the reconstruction of the surface.'"
+  },
+  {
+    "word": "reference",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REFER (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Reference is made to Chapter 20 for the standard torque values.'"
+  },
+  {
+    "word": "REFLECTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that occurs when energy comes against a surface which sends it back'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "regulation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ADJUSTMENT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The regulation of temperature is automatic.'"
+  },
+  {
+    "word": "regulation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONTROL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The regulation of temperature is automatic.'"
+  },
+  {
+    "word": "regulation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONTROL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The regulation of temperature in the compartment is effected by a sensor.'"
+  },
+  {
+    "word": "reinstallation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INSTALLATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'This reinstallation must be performed by qualified personnel.'"
+  },
+  {
+    "word": "rejection",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REJECT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Rejection is mandatory if the test proves the component to be defective.'"
+  },
+  {
+    "word": "RELATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The connection between two or more things caused by their functions, values, or conditions'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "remnant",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REMAINING (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove sealant remnants from the floor covering.'"
+  },
+  {
+    "word": "REMOVAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A procedure which removes an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "REPAIR",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The act of repairing or the result when something is repaired'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "REPLACEMENT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The item you install when you replace an item'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "REPORT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The information that is recorded about a subject or occurrence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "request",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TELL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make a request for external fire support.'"
+  },
+  {
+    "word": "request",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'WRITE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Any request for assistance should be'"
+  },
+  {
+    "word": "residue",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REMAINING (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove the grease residues.'"
+  },
+  {
+    "word": "rest",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'REMAINING (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The rest of these instructions only apply to approved personnel.'"
+  },
+  {
+    "word": "RESULT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that occurs when you do something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "RETRACTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result when something retracts'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "return",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'GO (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'After the return of the ailerons to neutral, check that they are flush with the flaps.'"
+  },
+  {
+    "word": "review",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INSPECTION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do a review of the damaged area.'"
+  },
+  {
+    "word": "review",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'EXAMINE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do a review of the damaged area.'"
+  },
+  {
+    "word": "rise",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'INCREASE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'When a fire starts, the temperature rise causes the detector to operate.'"
+  },
+  {
+    "word": "RISK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The possibility that something that is dangerous occurs'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "rotation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TURN (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure the free rotation of the fan.'"
+  },
+  {
+    "word": "roughness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ROUGH (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the area of the bond has sufficient roughness.'"
+  },
+  {
+    "word": "route",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ROUTING (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure you do not change the wire routes.'"
+  },
+  {
+    "word": "ROUTING",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The specified direction that cables, pipes, wires, and other parts of a system must go along'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ROW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A number of objects in a line'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SAFETY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A condition that is safe'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SAMPLE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A piece or quantity of something that you use for an inspection or test procedure to show that it has specified qualities'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SEAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that prevents access or leaks'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "security",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CORRECTLY (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the security of the components.'"
+  },
+  {
+    "word": "seepage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LEAKAGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Clean the areas where there is hydraulic fluid seepage.'"
+  },
+  {
+    "word": "SELECTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The action or result of choosing'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SEPARATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The action or result of separating'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SEQUENCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The relation of items that follow one after the other in a list or the relation of steps or events that occur one after the other in time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SERRATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One or more notches or teeth as in a saw'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "serviceability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SERVICEABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The serviceability of the tire is not affected by any cut smaller than 10 mm.'"
+  },
+  {
+    "word": "SERVICING",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The steps necessary to prepare something for operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SET",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A group of related items that you (can) use for the same purpose'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "setting",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ADJUSTMENT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not change the setting of the switches.'"
+  },
+  {
+    "word": "setting",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'POSITION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check flaps for eight deg. setting.'"
+  },
+  {
+    "word": "setting",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SET (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Setting of the rod length is achieved in the factory.'"
+  },
+  {
+    "word": "SHAPE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The contour of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SHEET",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A piece of material that is thin in relation to its length and width'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SHOCK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The sudden effect of energy on a person or object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SIDE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. The specified surface or area of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SIDE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. A location or direction that has a relationship to a center or a line of division'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "sight",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'VIEW (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Turn the knob to make the display go out of sight.'"
+  },
+  {
+    "word": "SIGN",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The indication of a possible condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "situation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONDITION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The algorithm adapts to the new situation.'"
+  },
+  {
+    "word": "size",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DIMENSION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'These parts are of different sizes.'"
+  },
+  {
+    "word": "slack",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TENSION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check for slack in the control cables.'"
+  },
+  {
+    "word": "slackness",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TENSION (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure there is no slackness in the cables.'"
+  },
+  {
+    "word": "SLOPE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A surface that is not level'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SLOT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A long opening that is not wide'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SMOKE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A gas that has particles of burned material and that you can see'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "snap",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CLICK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Ensure that there is a snap when you fit the spring clip.'"
+  },
+  {
+    "word": "SOLID",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Material that is not a gas or a liquid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOLUTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A liquid that includes a dissolved material'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOLUTION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. The answer to a problem'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOUND",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that you can hear'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOURCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. Something that supplies energy or data'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SOURCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. The point where something starts'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SPACE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A distance, area, or volume'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "spacing",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'DISTANCE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The rivet spacing is given in Fig. 401.'"
+  },
+  {
+    "word": "SPARK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A hot, bright particle of a material that burns'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "speck",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PARTICLE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove all specks of dust from the lens.'"
+  },
+  {
+    "word": "speech",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'VOICE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If the speech is not audible, replace the unit.'"
+  },
+  {
+    "word": "SPEED",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The rate of movement'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "spillage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CONTAMINATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Find the area of the mercury spillage.'"
+  },
+  {
+    "word": "spillage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SPILL (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'After acid spillage, clean the area.'"
+  },
+  {
+    "word": "spot",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MARK (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'A red spot on the pin identifies the lubrication point.'"
+  },
+  {
+    "word": "spot",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STAIN (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Remove any spots from the carpet with soap and warm water.'"
+  },
+  {
+    "word": "SPRAY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A jet of very small drops of liquid'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "stability",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before jacking up the vehicle, make sure that its stability is ensured.'"
+  },
+  {
+    "word": "stabilization",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check that oil pressure drops after stabilization of temperature.'"
+  },
+  {
+    "word": "stage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'STEP (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not remove the pin at this stage.'"
+  },
+  {
+    "word": "START",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The beginning of a movement or operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "STEP",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A specified part of a procedure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "STRIP",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A piece of material that is long and thin, but not wide'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "STRIPE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A line on a surface which is a different color'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "stroke",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'TRAVEL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Bleed the braking system by applying full strokes to the hand pump handle.'"
+  },
+  {
+    "word": "STRUCTURE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A construction'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "STRUCTURE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. The arrangement of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUBASSEMBLY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An assembly that is a part of a larger assembly'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "substance",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MATERIAL (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The primer contains a substance that prevents corrosion.'"
+  },
+  {
+    "word": "substitute",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ALTERNATIVE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Equivalent substitutes may be used for these items.'"
+  },
+  {
+    "word": "'such as'",
+    "part_of_speech": "null",
+    "meaning_alternatives": "'FOR EXAMPLE'",
+    "ste_example": "|",
+    "non_ste_example": "'When you remove the stud, use applicable tools such as a plastic mallet and a punch.'"
+  },
+  {
+    "word": "SUM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The result when you add'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SUPPLY",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Something that is supplied'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "support",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SUPPORT (TN)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make certain there is adequate support for the item before disconnecting it.'"
+  },
+  {
+    "word": "support",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'HOLD (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make certain that someone provides adequate support during component disconnection.'"
+  },
+  {
+    "word": "SURFACE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One or more of the faces of something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SYMBOL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A written sign that identifies a quantity, operation, item, or condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SYMPTOM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A sign of a condition'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SYSTEM",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An assembly of related parts to do a specified operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TASK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Assigned work or procedure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "technique",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'METHOD (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'This technique gives the best results.'"
+  },
+  {
+    "word": "TEST",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The procedure where an object or system is operated to make sure that its performance and/or function is correct'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THICKNESS",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The smallest of the three dimensions'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TIME",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. A duration that you can measure'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TIME",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. An occurrence'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "tip",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'POINT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Before you make the hole, make sure the tip of the drill bit is sharp.'"
+  },
+  {
+    "word": "TOLERANCE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A permitted difference from a standard'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TOOL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'An object used to make or do something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TOP",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The uppermost position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TOTAL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The full quantity'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "trace",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SIGN (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the area surrounding the drain holes for traces of corrosion.'"
+  },
+  {
+    "word": "transfer",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'MOVEMENT (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the rate of fuel transfer from the wing tanks to the center tank is equal.'"
+  },
+  {
+    "word": "transfer",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'SUPPLY (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure the rate of fuel transfer from the wing tanks to the center tank is equal.'"
+  },
+  {
+    "word": "transition",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CHANGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'The transition from full-rate operation to half-rate operation must occur immediately.'"
+  },
+  {
+    "word": "TRAVEL",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The movement of an item'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TURN",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'One full cycle of movement around an axis'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "TYPE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A specified group'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "underside",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'BOTTOM (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Examine the four attaching holes on the underside.'"
+  },
+  {
+    "word": "UNIT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. Equipment that does a function'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNIT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. A quantity that is a standard of measurement'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "usage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'USE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The usage of incorrect thinners can cause problems during operation.'"
+  },
+  {
+    "word": "usage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'OPERATION (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Keep your hands away from the blade when the motor is in use.'"
+  },
+  {
+    "word": "usage",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'USE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'The use of protective gloves is mandatory during this task.'"
+  },
+  {
+    "word": "utilization",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'USE (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Read the oxygen mask instructions for its utilization.'"
+  },
+  {
+    "word": "validity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'CORRECT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Check the validity of the test results.'"
+  },
+  {
+    "word": "validity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'APPLICABLE (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The validity of this step is restricted to the application of the paint topcoat.'"
+  },
+  {
+    "word": "VALUE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'A quantity that is calculated or given'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ventilation",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'AIRFLOW (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that the ventilation is sufficient.'"
+  },
+  {
+    "word": "VIBRATION",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'Regular movement from a center position'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "vicinity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'NEAR (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Make sure that solvents are not in the vicinity of the engine exhaust.'"
+  },
+  {
+    "word": "vicinity",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'ADJACENT (adj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do an inspection of the damage and of the immediate vicinity.'"
+  },
+  {
+    "word": "VIEW",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The ability to see something'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "VOICE",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The sound you make when you speak'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "VOLUME",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'1. The space that an object fills'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "VOLUME",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'2. How loud a sound is'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "way",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'PROCEDURE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not use other ways to replace the unit.'"
+  },
+  {
+    "word": "weep",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'LEAKAGE (n)'",
+    "ste_example": "|",
+    "non_ste_example": "'If there are fuel weeps from the couplings, reject the unit.'"
+  },
+  {
+    "word": "WEIGHT",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The force caused when gravity acts on the mass of an object'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "WIDTH",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'The smaller of two dimensions, the second-largest of three dimensions'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "WORK",
+    "part_of_speech": "n",
+    "meaning_alternatives": "'That which you do when you use physical strength, or mental power'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  }
+]

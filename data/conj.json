@@ -1,0 +1,254 @@
+[
+  {
+    "word": "AFTER",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'That follows a specified time, sequence, or operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "ALTHOUGH",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'In spite of the fact that'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "AND",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Function word used to connect words, phrases, or clauses'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'BECAUSE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The pump did not operate as the shaft was broken.'"
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'WHILE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'As you do each step of the valve test, make sure that there is no leakage.'"
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'AS FOLLOWS'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'AS NECESSARY'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "as",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'AS SHOWN'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'AS ... AS'",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Construction used to show comparison or relation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BECAUSE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'As a result of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BEFORE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'That precedes a specified time, sequence, or operation'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "BUT",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'On the contrary'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "either",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'OR (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'You can use either a red pen or a green pen.'"
+  },
+  {
+    "word": "IF",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'In the event that, on the condition that, in case of'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'long (as long as)'",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'WHILE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'As long as the DC supply is ON, the fan must operate.'"
+  },
+  {
+    "word": "nor",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'NOT (adv)'",
+    "ste_example": "|",
+    "non_ste_example": "'In these conditions, neither the mechanical nor the electrical pitch trim systems will operate.'"
+  },
+  {
+    "word": "once",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'WHEN (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Once the unit is on its mounting, lock it.'"
+  },
+  {
+    "word": "OR",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Function word that shows a choice'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "'provided (that)'",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'IF (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Provided that a replacement part is available, replace the damaged shield.'"
+  },
+  {
+    "word": "'providing (that)'",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'IF (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Providing that a new part is installed, you can continue the operation of the machine.'"
+  },
+  {
+    "word": "SINCE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Function word that shows: “from some time in the past until a later time or now”'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "SINCE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'BECAUSE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Since Alodine is a dangerous material, be careful when you use it.'"
+  },
+  {
+    "word": "'so (that)'",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'UNTIL (prep)'",
+    "ste_example": "|",
+    "non_ste_example": "'Adjust the length of rod so that a minimum gap of 0.1 in. is obtained.'"
+  },
+  {
+    "word": "'so (that)'",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'PREVENT (v)'",
+    "ste_example": "|",
+    "non_ste_example": "'Lock the wheel so that it does not move.'"
+  },
+  {
+    "word": "THAN",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Function word that you use with comparative adjectives or adverbs'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "THAT",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Function word that starts a subordinate clause'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "till",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'UNTIL (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Move the lever till it hits the stop.'"
+  },
+  {
+    "word": "UNLESS",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Except if'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "UNTIL",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'Up to the time that'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "WHEN",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'At the time that or during'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "whenever",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'WHEN (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Stop the test whenever the pressure is more than 7000 kPa.'"
+  },
+  {
+    "word": "WHERE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'At, to, or in which location'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "whether",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'IF (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'This limit applies whether the aircraft is on the landing gear or on jacks.'"
+  },
+  {
+    "word": "WHILE",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'At the same time'",
+    "ste_example": "|",
+    "non_ste_example": "null"
+  },
+  {
+    "word": "whilst",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'WHILE (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'Do not open the housing whilst the electrical power is connected.'"
+  },
+  {
+    "word": "yet",
+    "part_of_speech": "conj",
+    "meaning_alternatives": "'BUT (conj)'",
+    "ste_example": "|",
+    "non_ste_example": "'The nuts should be tightened, yet loose enough to remove by hand.'"
+  }
+]
